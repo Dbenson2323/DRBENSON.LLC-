@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T07:17:13.534Z",
+  "generatedAt": "2026-11-28T19:48:48.540Z",
   "news": [
     {
       "market": "chicago",
@@ -1842,33 +1842,6 @@
           {
             "role": "Tenant",
             "name": "S&C Electric"
-          }
-        ]
-      }
-    },
-    {
-      "market": "chicago",
-      "assetClass": "multifamily",
-      "title": "Northmarq Provides $24.7M Refinancing for Chicago Apartment Community",
-      "blurb": "CHICAGO — Northmarq has provided $24.7 million in refinancing for Reside on Jackson, a 93-unit apartment community in Chicago. Kevin McCarthy of Northmarq arranged the Fannie Mae financing on behalf of the borrower, Newcastle Investors. Built in 2016, the property offers a mix of one- and two-bedroom units. Amenities…",
-      "url": "https://rebusinessonline.com/northmarq-provides-24-7m-refinancing-for-chicago-apartment-community/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-10-14T12:55:26.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Refinancing",
-        "amount": "$24.7M",
-        "amountValue": 24700000,
-        "pricePerUnit": "$266K / unit",
-        "size": "93 units",
-        "parties": [
-          {
-            "role": "Broker",
-            "name": "Northmarq"
-          },
-          {
-            "role": "Borrower",
-            "name": "Newcastle Investors"
           }
         ]
       }
