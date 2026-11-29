@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T06:49:33.192Z",
+  "generatedAt": "2026-11-29T20:16:03.612Z",
   "news": [
     {
       "market": "chicago",
@@ -1811,37 +1811,6 @@
           {
             "role": "Developer",
             "name": "Endeavor Health"
-          }
-        ]
-      }
-    },
-    {
-      "market": "chicago",
-      "assetClass": "industrial",
-      "title": "LSL Industries, S&C Electric Sign Industrial Leases Totaling 376,503 SF in Glenview, Illinois",
-      "blurb": "GLENVIEW, ILL. — Owner Dermody has inked two new leases at The Logistics Campus in Glenview. LSL Industries LLC has leased 81,225 square feet of Building 4, and S&C Electric Co. has fully leased Building 5, a 295,278-square-foot facility. Positioned just north of Chicago O’Hare International Airport, The…",
-      "url": "https://rebusinessonline.com/lsl-industries-sc-electric-sign-industrial-leases-totaling-376503-sf-in-glenview-illinois/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-10-15T13:16:24.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Lease",
-        "amount": null,
-        "amountValue": null,
-        "pricePerUnit": null,
-        "size": "376,503 SF",
-        "parties": [
-          {
-            "role": "Owner",
-            "name": "Dermody"
-          },
-          {
-            "role": "Tenant",
-            "name": "LSL Industries LLC"
-          },
-          {
-            "role": "Tenant",
-            "name": "S&C Electric"
           }
         ]
       }
