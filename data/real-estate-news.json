@@ -1,6 +1,122 @@
 {
-  "generatedAt": "2026-11-30T07:33:35.279Z",
+  "generatedAt": "2026-12-01T01:37:38.051Z",
   "news": [
+    {
+      "market": "miami",
+      "assetClass": "office",
+      "title": "Gatsby Florida Breaks Ground on 225,000 SF Office Building in Palm Beach Gardens",
+      "blurb": "PALM BEACH GARDENS, FLA. — Gatsby Florida has broken ground on The Palm, a 225,000-square-foot, eight-story office building located at 11200 RCA Center Drive in Palm Beach Gardens. The developer recently obtained $118.6 million in construction financing for the project, which is the city’s first ground-up office…",
+      "deal": {
+        "version": 2,
+        "type": "Development",
+        "amount": "$118.6M",
+        "amountValue": 118600000,
+        "pricePerUnit": null,
+        "size": "225,000 SF",
+        "parties": [
+          {
+            "role": "Developer",
+            "name": "Gatsby Florida"
+          },
+          {
+            "role": "Contractor",
+            "name": "Hedrick Brothers Construction"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/gatsby-florida-breaks-ground-on-225000-sf-office-building-in-palm-beach-gardens/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-11-30T15:22:27.000Z"
+    },
+    {
+      "market": "denver",
+      "assetClass": "general",
+      "title": "Faris Lee Brokers $7M Sale of Westview Plaza in Longmont, Colorado",
+      "blurb": "LONGMONT, COLO. — Faris Lee Investments has brokered the sale of Westview Plaza, a 117,561-square-foot retail property in Longmont, a northern suburb of Denver. The property traded for $7 million. The names of the seller and buyer were not released. Westview Plaza features a grocery component and a Goodwill store.…",
+      "deal": {
+        "version": 2,
+        "type": "Sale",
+        "amount": "$7M",
+        "amountValue": 7000000,
+        "pricePerUnit": "$60 / SF",
+        "size": "117,561 SF",
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "Faris Lee Investments"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/faris-lee-brokers-7m-sale-of-westview-plaza-in-longmont-colorado/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-11-30T15:18:26.000Z"
+    },
+    {
+      "market": "chicago",
+      "assetClass": "industrial",
+      "title": "NAI Hiffman Brokers Sale of 78,651 SF Industrial Building in Lake Zurich, Illinois",
+      "blurb": "LAKE ZURICH, ILL. — NAI Hiffman has brokered the sale of a 78,651-square-foot industrial building at 1400 Rose Road in Lake Zurich to Frameless Hardware Co. (FHC). The transaction marks FHC’s entry into Illinois, where it will open a distribution and fulfillment center serving the Midwest market. The new location is…",
+      "deal": {
+        "version": 2,
+        "type": "Sale",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": "78,651 SF",
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "NAI Hiffman"
+          },
+          {
+            "role": "Broker",
+            "name": "Entre Real Estate"
+          },
+          {
+            "role": "Buyer",
+            "name": "Frameless Hardware Co"
+          },
+          {
+            "role": "Seller",
+            "name": "Pamelex LLC"
+          },
+          {
+            "role": "Developer",
+            "name": "FHC"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/nai-hiffman-brokers-sale-of-78651-sf-industrial-building-in-lake-zurich-illinois/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-11-30T14:37:19.000Z"
+    },
+    {
+      "market": "chicago",
+      "assetClass": "general",
+      "title": "Stream Secures New 44,902 SF Office Headquarters Lease for Lauterbach & Amen in Naperville, Illinois",
+      "blurb": "NAPERVILLE, ILL. — Stream Realty Partners has secured a long-term office sublease at The Shuman in Naperville on behalf of accounting firm Lauterbach & Amen. The transaction marks the firm’s first headquarters relocation in over a decade and will more than double its existing office footprint. Lauterbach & Amen will…",
+      "deal": {
+        "version": 2,
+        "type": "Lease",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": "44,902 SF",
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "Stream"
+          },
+          {
+            "role": "Broker",
+            "name": "Avison Young"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/stream-secures-new-44902-sf-office-headquarters-lease-for-lauterbach-amen-in-naperville-illinois/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-11-30T14:36:42.000Z"
+    },
     {
       "market": "chicago",
       "assetClass": "general",
@@ -1784,33 +1900,6 @@
           {
             "role": "Buyer",
             "name": "Draper and Kramer Inc."
-          }
-        ]
-      }
-    },
-    {
-      "market": "chicago",
-      "assetClass": "general",
-      "title": "Rush, Endeavor Health Unveil Plans to Merge in Metro Chicago",
-      "blurb": "CHICAGO — Rush University System for Health and Endeavor Health have unveiled plans to merge, creating a system of 12 hospitals and more than 400 care sites. An incremental $1 billion investment, funded by Endeavor, will advance community impact, academics and research, and quality and care innovation in communities…",
-      "url": "https://rebusinessonline.com/rush-endeavor-health-unveil-plans-to-merge-in-metro-chicago/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-10-16T13:31:49.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Merger",
-        "amount": "$1B",
-        "amountValue": 1000000000,
-        "pricePerUnit": null,
-        "size": null,
-        "parties": [
-          {
-            "role": "Developer",
-            "name": "Rush"
-          },
-          {
-            "role": "Developer",
-            "name": "Endeavor Health"
           }
         ]
       }
