@@ -1,6 +1,79 @@
 {
-  "generatedAt": "2026-12-01T01:37:38.051Z",
+  "generatedAt": "2026-12-02T01:52:13.374Z",
   "news": [
+    {
+      "market": "denver",
+      "assetClass": "general",
+      "title": "MMCC Arranges $4.4M in Acquisition Financing for Medical Office Property in Westminster, Colorado",
+      "blurb": "WESTMINSTER, COLO. — Marcus & Millichap Capital Corp. (MMCC) has arranged $4.4 million in acquisition financing for a medical office property in Westminster. Located at 8419 Decatur St., the property features 18,278 square feet of medical office space. Garrett Fierstein of MMCC’s Orlando office secured the loan…",
+      "deal": {
+        "version": 2,
+        "type": "Financing",
+        "amount": "$4.4M",
+        "amountValue": 4400000,
+        "pricePerUnit": null,
+        "size": null,
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "MMCC"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/mmcc-arranges-4-4m-in-acquisition-financing-for-medical-office-property-in-westminster-colorado/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-01T15:50:45.000Z"
+    },
+    {
+      "market": "miami",
+      "assetClass": "multifamily",
+      "title": "Group P6 Obtains $140M Construction Loan for Apartment Tower Next to Aventura Mall in South Florida",
+      "blurb": "AVENTURA, FLA. — Boca Raton, Fla.-based Group P6 has obtained a $140 million construction loan for Spoke Aventura, a 21-story apartment tower situated adjacent to Aventura Mall and the Brightline Aventura station. Arrow Real Estate Advisors arranged the financing through RXR. Group P6 is developing the 363-unit…",
+      "deal": {
+        "version": 2,
+        "type": "Financing",
+        "amount": "$140M",
+        "amountValue": 140000000,
+        "pricePerUnit": null,
+        "size": "21 stories",
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "Arrow Real Estate Advisors"
+          },
+          {
+            "role": "Borrower",
+            "name": "Group P6"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/group-p6-obtains-140m-construction-loan-for-apartment-tower-next-to-aventura-mall-in-south-florida/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-01T13:33:00.000Z"
+    },
+    {
+      "market": "miami",
+      "assetClass": "general",
+      "title": "Clarion Partners Acquires Two Seniors Housing Properties in Florida, Tennessee",
+      "blurb": "JACKSONVILLE, FLA. AND SMYRNA, TENN. — New York City-based Clarion Partners has acquired two seniors housing properties located in Jacksonville and Smyrna, a suburb of Nashville. The properties include Mandarin Grove, a 114-unit property in Jacksonville that was built in 2018, and Traditions of Smyrna, a 153-unit…",
+      "deal": {
+        "version": 2,
+        "type": "Sale",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": null,
+        "parties": [
+          {
+            "role": "Buyer",
+            "name": "Clarion Partners"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/clarion-partners-acquires-two-seniors-housing-properties-in-florida-tennessee/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-01T13:32:00.000Z"
+    },
     {
       "market": "miami",
       "assetClass": "office",
