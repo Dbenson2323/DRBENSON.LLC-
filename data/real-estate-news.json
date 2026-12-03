@@ -1,6 +1,69 @@
 {
-  "generatedAt": "2026-12-02T01:52:13.374Z",
+  "generatedAt": "2026-12-03T06:48:17.348Z",
   "news": [
+    {
+      "market": "chicago",
+      "assetClass": "general",
+      "title": "Eisenberg Foundation Raises $750,000 at Annual Dinner in Chicago",
+      "blurb": "CHICAGO — The Harold E. Eisenberg Foundation raised a record-breaking $750,000 at its 27th Annual Dinner, which took place Nov. 5 at the Hilton Chicago. The event brought together Chicago’s real estate and business communities, cancer survivors, physicians and supporters to advance the fight against gastrointestinal…",
+      "deal": {
+        "version": 2,
+        "type": null,
+        "amount": "$750K",
+        "amountValue": 750000,
+        "pricePerUnit": null,
+        "size": null,
+        "parties": []
+      },
+      "url": "https://rebusinessonline.com/eisenberg-foundation-raises-750000-at-annual-dinner-in-chicago/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-02T15:09:24.000Z"
+    },
+    {
+      "market": "miami",
+      "assetClass": "industrial",
+      "title": "Cushman & Wakefield Arranges $83.4M Loan for Industrial Portfolio in South Florida",
+      "blurb": "FORT LAUDERDALE, FLA. — Cushman & Wakefield has arranged an $83.4 million loan for a portfolio of small-bay industrial facilities in South Florida’s Broward County. Jason Hochman and Ron Granite of Cushman & Wakefield arranged the “post-acquisition loan” through M&T Bank on behalf of the borrower, NorthBridge…",
+      "deal": {
+        "version": 2,
+        "type": "Financing",
+        "amount": "$83.4M",
+        "amountValue": 83400000,
+        "pricePerUnit": null,
+        "size": null,
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "Cushman & Wakefield"
+          },
+          {
+            "role": "Borrower",
+            "name": "NorthBridge Partners"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/cushman-wakefield-arranges-83-4m-loan-for-industrial-portfolio-in-south-florida/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-02T14:48:20.000Z"
+    },
+    {
+      "market": "miami",
+      "assetClass": "multifamily",
+      "title": "Equus Capital Partners Sells 304-Unit Ispira Apartments in Naples, Florida",
+      "blurb": "NAPLES, FLA. — An affiliate of Equus Capital Partners Ltd. has sold Inspira, a 304-unit luxury apartment community located within Lely Resort, a master-planned community in southeast Naples. A discretionary equity fund managed by Equus sold the asset to an undisclosed buyer. The sales price was also not disclosed.…",
+      "deal": {
+        "version": 2,
+        "type": "Sale",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": "304 units",
+        "parties": []
+      },
+      "url": "https://rebusinessonline.com/equus-capital-partners-sells-304-unit-ispira-apartments-in-naples-florida/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-02T14:41:34.000Z"
+    },
     {
       "market": "denver",
       "assetClass": "general",
