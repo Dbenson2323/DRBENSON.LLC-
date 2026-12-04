@@ -1,6 +1,114 @@
 {
-  "generatedAt": "2026-12-03T06:48:17.348Z",
+  "generatedAt": "2026-12-04T07:41:30.443Z",
   "news": [
+    {
+      "market": "chicago",
+      "assetClass": "general",
+      "title": "Continuum Advisors Brokers Sale of 1,062-Unit Life Plan Community Portfolio in Metro Chicago",
+      "blurb": "LINCOLNSHIRE AND NAPERVILLE, ILL. — Continuum Advisors has brokered the sale of Sedgebrook and Monarch Landing, two Life Plan Communities totaling 1,062 units in suburban Chicago. The transaction is among the largest sales on record for entrance-fee Continuing Care Retirement Communities (CCRCs). California-based…",
+      "deal": {
+        "version": 2,
+        "type": "Sale",
+        "amount": "$26M",
+        "amountValue": 26000000,
+        "pricePerUnit": null,
+        "size": "1,062 units",
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "Continuum Advisors"
+          },
+          {
+            "role": "Seller",
+            "name": "Senior Care Development LLC"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/continuum-advisors-brokers-sale-of-1062-unit-life-plan-community-portfolio-in-metro-chicago/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-03T14:38:55.000Z"
+    },
+    {
+      "market": "chicago",
+      "assetClass": "general",
+      "title": "Venture One Breaks Ground on 1.2 MSF Returns Facility for Amazon in Cherry Valley, Illinois",
+      "blurb": "CHERRY VALLEY, ILL. — Developer Venture One Real Estate has broken ground on a 1.2 million-square-foot build-to-suit returns facility for Amazon at Rock 39 Business Park in Cherry Valley near Rockford. The 323-acre business park is located at the intersection of I-39 and Baxter Road. The project team includes Premier…",
+      "deal": {
+        "version": 2,
+        "type": "Development",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": "1.2M SF",
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "CBRE"
+          },
+          {
+            "role": "Developer",
+            "name": "Venture One Real Estate"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/venture-one-breaks-ground-on-1-2-msf-returns-facility-for-amazon-in-cherry-valley-illinois/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-03T14:35:53.000Z"
+    },
+    {
+      "market": "chicago",
+      "assetClass": "industrial",
+      "title": "RDI Group Signs 251,909 SF Industrial Lease in Itasca, Illinois",
+      "blurb": "ITASCA, ILL. — RDI Group, an Itasca-based industrial equipment manufacturer, has signed a full-building industrial lease at 1455 W. Thorndale Ave. in Itasca. The company will relocate and expand its operations at the 251,909-square-foot property. Joe Bronson, Eric Tresslar, Paddy Dwyer and Pat Clifford of NAI Hiffman…",
+      "deal": {
+        "version": 2,
+        "type": "Lease",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": "251,909 SF",
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "NAI Hiffman"
+          },
+          {
+            "role": "Owner",
+            "name": "High Street Logistics Properties LLC"
+          },
+          {
+            "role": "Tenant",
+            "name": "RDI Group"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/rdi-group-signs-251909-sf-industrial-lease-in-itasca-illinois/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-03T14:34:56.000Z"
+    },
+    {
+      "market": "denver",
+      "assetClass": "general",
+      "title": "LV Collective to Break Ground on 537-Bed Student Housing Development Near University of Colorado",
+      "blurb": "BOULDER, COLO. — LV Collective is set to break ground on Rambler Boulder, a 537-bed development that will be located at 1100 28th St. near the University of Colorado campus in Boulder. Construction financing for the project, which is scheduled for completion in fall 2029, was provided by Heitman. The development team…",
+      "deal": {
+        "version": 2,
+        "type": "Development",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": "537 beds",
+        "parties": [
+          {
+            "role": "Developer",
+            "name": "LV Collective"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/lv-collective-to-break-ground-on-537-bed-student-housing-development-near-university-of-colorado/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-03T14:33:00.000Z"
+    },
     {
       "market": "chicago",
       "assetClass": "general",
@@ -1940,102 +2048,6 @@
           {
             "role": "Developer",
             "name": "908 Group"
-          }
-        ]
-      }
-    },
-    {
-      "market": "miami",
-      "assetClass": "retail",
-      "title": "MCB Real Estate Buys 81,272 SF Grocery-Anchored Shopping Center in Largo, Florida",
-      "blurb": "LARGO, FLA. — MCB Real Estate has acquired Keene Plaza, an 81,272-square-foot shopping center located at 2150 E. Bay Drive in Largo, roughly 23 miles northeast of Tampa. The seller and sales price were not disclosed. Sprouts Farmers Market and BioLife Plasma Services anchor the retail property, which features a mix…",
-      "url": "https://rebusinessonline.com/mcb-real-estate-buys-81272-sf-grocery-anchored-shopping-center-in-largo-florida/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-10-19T13:35:27.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": null,
-        "amountValue": null,
-        "pricePerUnit": null,
-        "size": "81,272 SF",
-        "parties": [
-          {
-            "role": "Buyer",
-            "name": "MCB Real Estate"
-          }
-        ]
-      }
-    },
-    {
-      "market": "denver",
-      "assetClass": "general",
-      "title": "AC Development Completes First Phase of 14-Acre Mixed-Use Development in Golden, Colorado",
-      "blurb": "GOLDEN, COLO. — AC Development, the Coor’s family development company, has completed The Pottery, an office building that is the first phase of Clayworks, a 14-acre redevelopment of the former CoorsTek ceramics manufacturing site in Golden. The project team for The Pottery includes AC Development as developer, Tryba…",
-      "url": "https://rebusinessonline.com/ac-development-completes-first-phase-of-14-acre-mixed-use-development-in-golden-colorado/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-10-19T13:19:14.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Development",
-        "amount": null,
-        "amountValue": null,
-        "pricePerUnit": null,
-        "size": "14 acres",
-        "parties": [
-          {
-            "role": "Developer",
-            "name": "AC Development"
-          }
-        ]
-      }
-    },
-    {
-      "market": "chicago",
-      "assetClass": "industrial",
-      "title": "Silver Creek Development Sells 2 MSF Industrial Facility in Illinois to Michelin North America for $151M",
-      "blurb": "WILMINGTON, ILL. — Silver Creek Development has sold a 2 million-square-foot industrial facility and adjacent land parcel to Michelin North America for $151 million. Located at 29900 S. Graaskamp Blvd. in Wilmington, about 60 miles southwest of downtown Chicago, the regional distribution property sits on a 91-acre…",
-      "url": "https://rebusinessonline.com/silver-creek-development-sells-2-msf-industrial-facility-in-illinois-to-michelin-north-america-for-151m/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-10-19T13:14:43.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": "$151M",
-        "amountValue": 151000000,
-        "pricePerUnit": "$76 / SF",
-        "size": "2M SF",
-        "parties": [
-          {
-            "role": "Buyer",
-            "name": "Michelin North America"
-          },
-          {
-            "role": "Seller",
-            "name": "Silver Creek Development"
-          }
-        ]
-      }
-    },
-    {
-      "market": "chicago",
-      "assetClass": "multifamily",
-      "title": "Draper and Kramer Acquires 268-Unit Apartment Community in Evanston, Illinois",
-      "blurb": "EVANSTON, ILL. — Draper and Kramer Inc. has acquired a 268-unit luxury apartment community in Evanston. The 15-story property, Albion Evanston, will be rebranded as Eva. Draper and Kramer will also assume property management of the community, which was 98.5 percent leased and 98 percent occupied at the time of…",
-      "url": "https://rebusinessonline.com/draper-and-kramer-acquires-268-unit-apartment-community-in-evanston-illinois/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-10-19T13:13:51.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": null,
-        "amountValue": null,
-        "pricePerUnit": null,
-        "size": "268 units",
-        "parties": [
-          {
-            "role": "Buyer",
-            "name": "Draper and Kramer Inc."
           }
         ]
       }
