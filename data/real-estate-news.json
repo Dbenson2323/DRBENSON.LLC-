@@ -1,6 +1,83 @@
 {
-  "generatedAt": "2026-12-04T07:41:30.443Z",
+  "generatedAt": "2026-12-04T20:36:52.728Z",
   "news": [
+    {
+      "market": "sanfrancisco",
+      "assetClass": "multifamily",
+      "title": "IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties",
+      "blurb": "HAYWARD, CALIF. — IPA Capital Markets has arranged $37.6 million in acquisition financing for a two apartment properties totaling 196 units in Hayward, about 26 miles from San Francisco Bay Area’s East Bay region. The financing was secured on behalf of an undisclosed national multifamily investor, owner and operator.…",
+      "deal": {
+        "version": 2,
+        "type": "Financing",
+        "amount": "$37.6M",
+        "amountValue": 37600000,
+        "pricePerUnit": "$192K / unit",
+        "size": "196 units",
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "IPA Capital Markets"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/ipa-arranges-37-6m-in-acquisition-financing-for-two-bay-area-multifamily-properties/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-04T15:30:54.000Z"
+    },
+    {
+      "market": "chicago",
+      "assetClass": "multifamily",
+      "title": "JLL Secures $109.9M in Financing for Multifamily Development in Plainfield, Illinois",
+      "blurb": "PLAINFIELD, ILL. — JLL Capital Markets has secured $109.9 million in joint venture equity and financing for Cornerstone at Settlers Park, a 332-unit multifamily community in Plainfield. The project marks the largest suburban Chicago multifamily development under construction, according to JLL. Estimated for…",
+      "deal": {
+        "version": 2,
+        "type": "Financing",
+        "amount": "$109.9M",
+        "amountValue": 109900000,
+        "pricePerUnit": "$331K / unit",
+        "size": "332 units",
+        "parties": [
+          {
+            "role": "Borrower",
+            "name": "JLL"
+          },
+          {
+            "role": "Borrower",
+            "name": "Marquette Cos."
+          },
+          {
+            "role": "Developer",
+            "name": "Floor"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/jll-secures-109-9m-in-equity-financing-for-multifamily-development-in-plainfield-illinois/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-04T14:55:26.000Z"
+    },
+    {
+      "market": "chicago",
+      "assetClass": "industrial",
+      "title": "Prologis Breaks Ground on 454,328 SF Industrial Project in Glendale Heights, Illinois",
+      "blurb": "GLENDALE HEIGHTS, ILL. — Prologis has broken ground on Army Trail Exchange, a two-building industrial development totaling 454,328 square feet at 367 E. Army Trail Road in Glendale Heights. Chris Nelson and Jeff Janda of Lee & Associates of Illinois have been named the leasing representatives for the project, which…",
+      "deal": {
+        "version": 2,
+        "type": "Development",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": "454,328 SF",
+        "parties": [
+          {
+            "role": "Developer",
+            "name": "Prologis"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/prologis-breaks-ground-on-454328-sf-industrial-project-in-glendale-heights-illinois/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-04T14:54:41.000Z"
+    },
     {
       "market": "chicago",
       "assetClass": "general",
@@ -1998,56 +2075,6 @@
           {
             "role": "Seller",
             "name": "Mainstreet Capital Partners"
-          }
-        ]
-      }
-    },
-    {
-      "market": "chicago",
-      "assetClass": "general",
-      "title": "Habitat, Cabrera Capital Break Ground on LeClaire Courts Mixed-Use Redevelopment in Chicago",
-      "blurb": "CHICAGO — Habitat and Cabrera Capital, in partnership with the Chicago Housing Authority (CHA), have broken ground on the first residential phase of the redevelopment of the LeClaire Courts public housing community, which was completed in the 1950s and demolished in 2011. Replacing a 32-acre site in Chicago’s…",
-      "url": "https://rebusinessonline.com/habitat-cabrera-capital-break-ground-on-leclaire-courts-mixed-use-redevelopment-in-chicago/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-10-20T14:19:27.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Renovation",
-        "amount": null,
-        "amountValue": null,
-        "pricePerUnit": null,
-        "size": null,
-        "parties": [
-          {
-            "role": "Developer",
-            "name": "Habitat"
-          },
-          {
-            "role": "Developer",
-            "name": "Cabrera Capital"
-          }
-        ]
-      }
-    },
-    {
-      "market": "miami",
-      "assetClass": "general",
-      "title": "908 Group Breaks Ground on 684-Bed Student Housing Project Near University of Florida",
-      "blurb": "GAINESVILLE, FLA. — 908 Group has broken ground on Chapter House UF, a 684-bed student housing development located at 920 S.W. Depot Ave. in Gainesville near the University of Florida campus. The project is being developed in partnership with Batson-Cook Development Co. and an undisclosed, Fortune 100 insurance…",
-      "url": "https://rebusinessonline.com/908-group-breaks-ground-on-684-bed-student-housing-project-near-university-of-florida/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-10-20T12:33:00.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Development",
-        "amount": null,
-        "amountValue": null,
-        "pricePerUnit": null,
-        "size": "684 beds",
-        "parties": [
-          {
-            "role": "Developer",
-            "name": "908 Group"
           }
         ]
       }
