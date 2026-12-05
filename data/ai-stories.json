@@ -1,6 +1,611 @@
 {
-  "generatedAt": "2026-12-04T21:25:03.361Z",
+  "generatedAt": "2026-12-05T21:10:56.792Z",
   "stories": [
+    {
+      "id": "s1382208150",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "blurb": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "journalism",
+      "category": "AI News",
+      "publishedAt": "2026-12-05T20:22:40.000Z",
+      "factualScore": 69,
+      "qualityScore": 61,
+      "overallScore": 66,
+      "factualVerdict": "Mixed",
+      "confidence": "Medium",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          },
+          {
+            "points": 2,
+            "label": "Concrete event",
+            "detail": "Reports something that happened (a release, deal, filing)"
+          }
+        ],
+        "quality": [
+          {
+            "points": -8,
+            "label": "Very thin summary",
+            "detail": "Only 19 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          }
+        ],
+        "wordsAnalyzed": 30
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "document",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686"
+    },
+    {
+      "id": "s1516834322",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "blurb": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "journalism",
+      "category": "AI News",
+      "publishedAt": "2026-12-05T18:51:03.000Z",
+      "factualScore": 65,
+      "qualityScore": 61,
+      "overallScore": 63,
+      "factualVerdict": "Mixed",
+      "confidence": "Low",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": -4,
+            "label": "Too little text",
+            "detail": "Not enough detail to support the claims"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          },
+          {
+            "points": 2,
+            "label": "Attributed claims",
+            "detail": "Says who the information comes from"
+          }
+        ],
+        "quality": [
+          {
+            "points": -8,
+            "label": "Very thin summary",
+            "detail": "Only 10 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          }
+        ],
+        "wordsAnalyzed": 21
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "globe",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800"
+    },
+    {
+      "id": "s885361419",
+      "title": "Jensen Huang does not recall",
+      "blurb": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "journalism",
+      "category": "AI News",
+      "publishedAt": "2026-12-05T16:45:11.000Z",
+      "factualScore": 77,
+      "qualityScore": 71,
+      "overallScore": 75,
+      "factualVerdict": "Mostly factual",
+      "confidence": "Medium",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": 4,
+            "label": "Attributed claims",
+            "detail": "Says who the information comes from"
+          },
+          {
+            "points": 3,
+            "label": "Some numbers",
+            "detail": "2 figures cited"
+          }
+        ],
+        "quality": [
+          {
+            "points": 4,
+            "label": "Easy to read",
+            "detail": "Reading ease 69"
+          },
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": -3,
+            "label": "Brief summary",
+            "detail": "Only 23 words"
+          }
+        ],
+        "wordsAnalyzed": 28
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "globe",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687"
+    },
+    {
+      "id": "s903448634",
+      "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+      "blurb": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs. The post Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework appeared first on MarkTechPost .",
+      "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+      "sourceName": "MarkTechPost",
+      "sourceType": "journalism",
+      "category": "Open Source & Tools",
+      "publishedAt": "2026-12-05T15:18:20.000Z",
+      "factualScore": 75,
+      "qualityScore": 79,
+      "overallScore": 77,
+      "factualVerdict": "Mostly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": 3,
+            "label": "Some numbers",
+            "detail": "1 figure cited"
+          },
+          {
+            "points": 2,
+            "label": "Concrete event",
+            "detail": "Reports something that happened (a release, deal, filing)"
+          }
+        ],
+        "quality": [
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": 3,
+            "label": "Solid summary",
+            "detail": "50 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "78% unique words"
+          },
+          {
+            "points": 1,
+            "label": "Readable",
+            "detail": "Reading ease 33"
+          }
+        ],
+        "wordsAnalyzed": 60
+      },
+      "gradient": [
+        "#22C55E",
+        "#0EA5E9"
+      ],
+      "icon": "code",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8922-7-scaled.png"
+    },
+    {
+      "id": "s514027500",
+      "title": "amalkaji-mca/Tech-Mastery-2026-2030: A four-year journey (2026–2030) from programming beginner to technology engineer. Exploring programming languages, software engineering, web and app development, cybersecurity, data science, machine learning, artificial intelligence, cloud computing, and real-world projects through daily learning and hands-on practice.",
+      "blurb": "A four-year journey (2026–2030) from programming beginner to technology engineer. Exploring programming languages, software engineering, web and app development, cybersecurity, data science, machine learning, artificial intelligence, cloud computing, and real-world projects through daily learning and hands-on practice.",
+      "url": "https://github.com/amalkaji-mca/Tech-Mastery-2026-2030",
+      "sourceName": "GitHub Trending",
+      "sourceType": "opensource",
+      "category": "AI News",
+      "publishedAt": "2026-12-05T14:18:50.000Z",
+      "factualScore": 75,
+      "qualityScore": 48,
+      "overallScore": 64,
+      "factualVerdict": "Mostly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Open-source project",
+        "factualStart": 72,
+        "qualityStart": 60,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          }
+        ],
+        "quality": [
+          {
+            "points": -5,
+            "label": "Very hard to read",
+            "detail": "Reading ease 5"
+          },
+          {
+            "points": -3,
+            "label": "Brief summary",
+            "detail": "Only 38 words"
+          },
+          {
+            "points": -3,
+            "label": "Overlong headline",
+            "detail": "40 words"
+          },
+          {
+            "points": -3,
+            "label": "Vague",
+            "detail": "Few names, products or figures"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "89% unique words"
+          }
+        ],
+        "wordsAnalyzed": 78
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "globe",
+      "image": "https://avatars.githubusercontent.com/u/354462820?v=4"
+    },
+    {
+      "id": "s595704386",
+      "title": "Primegrochain/topaz-photo-ai-editor-free: Topaz Photo AI Editor Free is an artificial intelligence image enhancement utility designed for sharpening blurry details, removing digital noise, and upscaling photo resolution. Photographers and digital editors use this software to restore low-light shots, recover facial clarity, and optimize image quality before export.",
+      "blurb": "Topaz Photo AI Editor Free is an artificial intelligence image enhancement utility designed for sharpening blurry details, removing digital noise, and upscaling photo resolution. Photographers and digital editors use this software to restore low-light shots, recover facial clarity, and optimize image quality before export.",
+      "url": "https://github.com/Primegrochain/topaz-photo-ai-editor-free",
+      "sourceName": "GitHub Trending",
+      "sourceType": "opensource",
+      "category": "AI News",
+      "publishedAt": "2026-12-05T12:27:00.000Z",
+      "factualScore": 77,
+      "qualityScore": 57,
+      "overallScore": 69,
+      "factualVerdict": "Mostly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Open-source project",
+        "factualStart": 72,
+        "qualityStart": 60,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          },
+          {
+            "points": 2,
+            "label": "Concrete event",
+            "detail": "Reports something that happened (a release, deal, filing)"
+          }
+        ],
+        "quality": [
+          {
+            "points": -5,
+            "label": "Very hard to read",
+            "detail": "Reading ease -4"
+          },
+          {
+            "points": 3,
+            "label": "Solid summary",
+            "detail": "44 words"
+          },
+          {
+            "points": -3,
+            "label": "Overlong headline",
+            "detail": "46 words"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "89% unique words"
+          }
+        ],
+        "wordsAnalyzed": 90
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "eye",
+      "image": "https://avatars.githubusercontent.com/u/351905714?v=4"
+    },
+    {
+      "id": "s663989199",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "blurb": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "sourceName": "OpenAI",
+      "sourceType": "official",
+      "category": "AI News",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "factualScore": 77,
+      "qualityScore": 70,
+      "overallScore": 74,
+      "factualVerdict": "Mostly factual",
+      "confidence": "Medium",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Lab / company announcement",
+        "factualStart": 74,
+        "qualityStart": 68,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          }
+        ],
+        "quality": [
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": -3,
+            "label": "Brief summary",
+            "detail": "Only 21 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": -2,
+            "label": "Dense prose",
+            "detail": "Reading ease 24 — heavy jargon"
+          }
+        ],
+        "wordsAnalyzed": 32
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "globe",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&amp;h=900&amp;fit=fill"
+    },
+    {
+      "id": "s1462539710",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "blurb": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "journalism",
+      "category": "AI News",
+      "publishedAt": "2026-12-05T01:29:08.000Z",
+      "factualScore": 71,
+      "qualityScore": 61,
+      "overallScore": 67,
+      "factualVerdict": "Mostly factual",
+      "confidence": "Medium",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": 4,
+            "label": "Attributed claims",
+            "detail": "Says who the information comes from"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          }
+        ],
+        "quality": [
+          {
+            "points": -8,
+            "label": "Very thin summary",
+            "detail": "Only 19 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          }
+        ],
+        "wordsAnalyzed": 32
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "globe",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796"
+    },
+    {
+      "id": "s112812938",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "blurb": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "journalism",
+      "category": "Industry & Business",
+      "publishedAt": "2026-12-05T00:14:47.000Z",
+      "factualScore": 69,
+      "qualityScore": 64,
+      "overallScore": 67,
+      "factualVerdict": "Mixed",
+      "confidence": "Medium",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": -6,
+            "label": "Speculative language",
+            "detail": "2 hedges like “could,” “reportedly,” “expected to”"
+          },
+          {
+            "points": 3,
+            "label": "Some numbers",
+            "detail": "1 figure cited"
+          },
+          {
+            "points": 2,
+            "label": "Attributed claims",
+            "detail": "Says who the information comes from"
+          }
+        ],
+        "quality": [
+          {
+            "points": -3,
+            "label": "Brief summary",
+            "detail": "Only 29 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": -3,
+            "label": "Vague",
+            "detail": "Few names, products or figures"
+          },
+          {
+            "points": 1,
+            "label": "Readable",
+            "detail": "Reading ease 40"
+          }
+        ],
+        "wordsAnalyzed": 36
+      },
+      "gradient": [
+        "#0EA5E9",
+        "#A855F7"
+      ],
+      "icon": "rocket",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800"
+    },
+    {
+      "id": "s2067784495",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "blurb": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "journalism",
+      "category": "AI News",
+      "publishedAt": "2026-12-04T22:07:35.000Z",
+      "factualScore": 73,
+      "qualityScore": 67,
+      "overallScore": 71,
+      "factualVerdict": "Mostly factual",
+      "confidence": "Medium",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": 3,
+            "label": "Some numbers",
+            "detail": "2 figures cited"
+          }
+        ],
+        "quality": [
+          {
+            "points": -8,
+            "label": "Very thin summary",
+            "detail": "Only 17 words"
+          },
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 2,
+            "label": "Explains why",
+            "detail": "Connects cause and effect or compares alternatives"
+          }
+        ],
+        "wordsAnalyzed": 29
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "chip",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788"
+    },
     {
       "id": "s2052393919",
       "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
@@ -826,6 +1431,68 @@
       ],
       "icon": "globe",
       "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png"
+    },
+    {
+      "id": "s476164178",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "blurb": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "sourceName": "OpenAI",
+      "sourceType": "official",
+      "category": "AI News",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "factualScore": 72,
+      "qualityScore": 76,
+      "overallScore": 74,
+      "factualVerdict": "Mostly factual",
+      "confidence": "Medium",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Lab / company announcement",
+        "factualStart": 74,
+        "qualityStart": 68,
+        "factual": [
+          {
+            "points": -5,
+            "label": "Self-promotion",
+            "detail": "A company describing its own product; claims aren't independently checked"
+          },
+          {
+            "points": 3,
+            "label": "Some numbers",
+            "detail": "2 figures cited"
+          }
+        ],
+        "quality": [
+          {
+            "points": 4,
+            "label": "Easy to read",
+            "detail": "Reading ease 58"
+          },
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": -3,
+            "label": "Brief summary",
+            "detail": "Only 23 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          }
+        ],
+        "wordsAnalyzed": 34
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "globe",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&amp;h=900&amp;fit=fill"
     },
     {
       "id": "s775394577",
@@ -4255,6 +4922,73 @@
       ],
       "icon": "rocket",
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61089-rrb-super-intelligence-si-for_SSA03413-scaled.jpg"
+    },
+    {
+      "id": "s102503799",
+      "title": "How do you scale employee-built AI agents across the business? Lessons from BDO USA",
+      "blurb": "Learn how BDO USA empowers employees to build agents, measure their impact, and turn promising ideas into enterprise-wide solutions. The post How do you scale employee-built AI agents across the business? Lessons from BDO USA appeared first on The Microsoft Cloud Blog .",
+      "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/03/how-do-you-scale-employee-built-ai-agents-across-the-business-lessons-from-bdo-usa/",
+      "sourceName": "Microsoft AI Blog",
+      "sourceType": "official",
+      "category": "AI News",
+      "publishedAt": "2026-12-03T16:00:00.000Z",
+      "factualScore": 66,
+      "qualityScore": 81,
+      "overallScore": 72,
+      "factualVerdict": "Mixed",
+      "confidence": "Medium",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Lab / company announcement",
+        "factualStart": 74,
+        "qualityStart": 68,
+        "factual": [
+          {
+            "points": -5,
+            "label": "Self-promotion",
+            "detail": "A company describing its own product; claims aren't independently checked"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          }
+        ],
+        "quality": [
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": 3,
+            "label": "Solid summary",
+            "detail": "42 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "86% unique words"
+          },
+          {
+            "points": 1,
+            "label": "Readable",
+            "detail": "Reading ease 50"
+          }
+        ],
+        "wordsAnalyzed": 56
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "globe",
+      "image": "https://www.microsoft.com/en-us/microsoft-cloud/blog/wp-content/uploads/2026/12/scale-employee-built-AI-agents-4.jpg"
     },
     {
       "id": "s1158554887",
@@ -8381,7 +9115,7 @@
         "#22D3EE"
       ],
       "icon": "chip",
-      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8989-4-scaled.png"
+      "image": null
     },
     {
       "id": "s1638056249",
@@ -8897,7 +9631,7 @@
     {
       "id": "s1949807790",
       "title": "Joint statement on transition to post-quantum cryptography",
-      "blurb": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "blurb": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "sourceName": "OpenAI",
       "sourceType": "official",
@@ -8934,7 +9668,7 @@
           {
             "points": -3,
             "label": "Brief summary",
-            "detail": "Only 21 words"
+            "detail": "Only 22 words"
           },
           {
             "points": 3,
@@ -8947,7 +9681,7 @@
             "detail": "Reading ease 23 — heavy jargon"
           }
         ],
-        "wordsAnalyzed": 28
+        "wordsAnalyzed": 29
       },
       "gradient": [
         "#14B8A6",
@@ -10679,6 +11413,58 @@
       ],
       "icon": "rocket",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&amp;h=900&amp;fit=fill"
+    },
+    {
+      "id": "s1667097437",
+      "title": "davidbiris/Deep-Learning-Approaches-for-Detecting-Text-Generated-by-Artificial-Intelligence: new AI project",
+      "blurb": "davidbiris/Deep-Learning-Approaches-for-Detecting-Text-Generated-by-Artificial-Intelligence: new AI project",
+      "url": "https://github.com/davidbiris/Deep-Learning-Approaches-for-Detecting-Text-Generated-by-Artificial-Intelligence",
+      "sourceName": "GitHub Trending",
+      "sourceType": "opensource",
+      "category": "AI News",
+      "publishedAt": "2026-12-01T16:23:18.000Z",
+      "factualScore": 71,
+      "qualityScore": 52,
+      "overallScore": 63,
+      "factualVerdict": "Mostly factual",
+      "confidence": "Low",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Open-source project",
+        "factualStart": 72,
+        "qualityStart": 60,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": -4,
+            "label": "Too little text",
+            "detail": "Not enough detail to support the claims"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          }
+        ],
+        "quality": [
+          {
+            "points": -8,
+            "label": "Very thin summary",
+            "detail": "Headline only"
+          }
+        ],
+        "wordsAnalyzed": 5
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "globe",
+      "image": "https://avatars.githubusercontent.com/u/74399758?v=4"
     },
     {
       "id": "s868219200",
@@ -22898,982 +23684,6 @@
         "#14B8A6"
       ],
       "icon": "eye",
-      "image": null
-    },
-    {
-      "id": "s628531541",
-      "title": "BriConstrain: Geometrically Constrained Decoding for Autoregressive Brick Assembly Generation",
-      "blurb": "Language models can generate LEGO$^\\circledR$ assemblies from text, but their builds often contain parts that collide or attach to nothing. The usual approach of rejecting and resampling invalid placements discards decoded tokens without guaranteeing a valid build. We present BriConstrain, a constrained decoding method that restricts a pretrained language…",
-      "url": "https://arxiv.org/abs/2611.33135v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-11-24T18:54:38.000Z",
-      "factualScore": 87,
-      "qualityScore": 82,
-      "overallScore": 85,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "5 figures or measurements cited"
-          },
-          {
-            "points": -5,
-            "label": "Opinion language",
-            "detail": "Subjective framing (“should,” “I think,” “the truth about”)"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 2,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "267 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 2,
-            "label": "Explains why",
-            "detail": "Connects cause and effect or compares alternatives"
-          },
-          {
-            "points": 1,
-            "label": "Readable",
-            "detail": "Reading ease 33"
-          }
-        ],
-        "wordsAnalyzed": 276
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "rocket",
-      "image": null
-    },
-    {
-      "id": "s628529619",
-      "title": "A Bias in Disguise: Tiny Gradient Edits Stop a Small Language Model's Thinking Loops and Complement a Frontier Model's Weight Edit",
-      "blurb": "Qwen3.5-0.8B rarely finishes reasoning in thinking mode: at a 4,096-token budget only 1 or 2 of 500 MATH-500 answers close their think block (two seeds), and accuracy is 15.4%. A recent demonstration had GPT-6 Astra edit 131,072 of the model's weights without gradients and reported MATH-500 rising from 7.9% to 48.1% at a 32,768-token budget. We provide the…",
-      "url": "https://arxiv.org/abs/2611.33133v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-11-24T18:53:22.000Z",
-      "factualScore": 94,
-      "qualityScore": 83,
-      "overallScore": 90,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "40 figures or measurements cited"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 4,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "256 words"
-          },
-          {
-            "points": 4,
-            "label": "Easy to read",
-            "detail": "Reading ease 62"
-          },
-          {
-            "points": 4,
-            "label": "Specific",
-            "detail": "Names people, products and figures"
-          },
-          {
-            "points": -3,
-            "label": "Overlong headline",
-            "detail": "21 words"
-          },
-          {
-            "points": 2,
-            "label": "Explains why",
-            "detail": "Connects cause and effect or compares alternatives"
-          }
-        ],
-        "wordsAnalyzed": 277
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "brain",
-      "image": null
-    },
-    {
-      "id": "s628526736",
-      "title": "Exploratory Midtraining for Robot Policies",
-      "blurb": "Robot policies predominantly learn from human-collected data emphasizing competent behavior, limiting coverage of the low-level behaviors needed to support autonomous improvement. We study how a form of midtraining can be used to build coverage over diverse low-level behaviors that connect challenging states of the robot and its environment to states from…",
-      "url": "https://arxiv.org/abs/2611.33130v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "Robotics",
-      "publishedAt": "2026-11-24T18:52:34.000Z",
-      "factualScore": 91,
-      "qualityScore": 70,
-      "overallScore": 83,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 3,
-            "label": "Some numbers",
-            "detail": "1 figure cited"
-          },
-          {
-            "points": 2,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          },
-          {
-            "points": 2,
-            "label": "Attributed claims",
-            "detail": "Says who the information comes from"
-          },
-          {
-            "points": 2,
-            "label": "Checkable artifact",
-            "detail": "Points to code, weights, a paper or data you can inspect"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "209 words"
-          },
-          {
-            "points": -5,
-            "label": "Very hard to read",
-            "detail": "Reading ease 3"
-          },
-          {
-            "points": -3,
-            "label": "Vague",
-            "detail": "Few names, products or figures"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "72% unique words"
-          }
-        ],
-        "wordsAnalyzed": 214
-      },
-      "gradient": [
-        "#F97316",
-        "#EAB308"
-      ],
-      "icon": "robot",
-      "image": null
-    },
-    {
-      "id": "s628500789",
-      "title": "SAG-Mem-1.0 Technical Report",
-      "blurb": "Long-term conversational memory requires retrieving complementary facts scattered across dialogue sessions, including intermediate evidence with limited similarity to the original question. Existing approaches often rely on derived memory representations or persistent relational structures, introducing construction costs and potentially losing source…",
-      "url": "https://arxiv.org/abs/2611.33124v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-11-24T18:51:29.000Z",
-      "factualScore": 94,
-      "qualityScore": 69,
-      "overallScore": 84,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "6 figures or measurements cited"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 4,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          },
-          {
-            "points": 2,
-            "label": "Checkable artifact",
-            "detail": "Points to code, weights, a paper or data you can inspect"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "216 words"
-          },
-          {
-            "points": -5,
-            "label": "Very hard to read",
-            "detail": "Reading ease -4"
-          },
-          {
-            "points": -4,
-            "label": "Vague headline",
-            "detail": "Too short to say what happened"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "74% unique words"
-          }
-        ],
-        "wordsAnalyzed": 219
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "document",
-      "image": null
-    },
-    {
-      "id": "s628475803",
-      "title": "MetaFORGE: A Meta-Learning Framework for Harness Optimization in Automated Code Generation for Parallel Computing",
-      "blurb": "Large language models (LLMs) can generate parallel programs, but their correctness and performance depend strongly on the instructions that guide generation. We present \\textsc{MetaFORGE}, an execution-grounded meta-learning framework that iteratively optimizes persistent natural-language skill specifications for MPI C code generation. \\textsc{MetaFORGE}…",
-      "url": "https://arxiv.org/abs/2611.33119v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-11-24T18:49:19.000Z",
-      "factualScore": 89,
-      "qualityScore": 74,
-      "overallScore": 83,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 4,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          },
-          {
-            "points": 3,
-            "label": "Some numbers",
-            "detail": "1 figure cited"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "171 words"
-          },
-          {
-            "points": -5,
-            "label": "Very hard to read",
-            "detail": "Reading ease -6"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          }
-        ],
-        "wordsAnalyzed": 185
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "code",
-      "image": null
-    },
-    {
-      "id": "s628474842",
-      "title": "Neural Implicit Representation for Bathymetry Estimation using Sidescan Sonar Imagery",
-      "blurb": "Bathymetry measurement and estimation is critical for understanding the structure of underwater environments. While multibeam echosounders (MBES) provide accurate depth measurements, their deployment on surface vessels limits spatial resolution in deep water. Sidescan sonar (SSS), in contrast, can be deployed on autonomous underwater vehicles (AUVs) to…",
-      "url": "https://arxiv.org/abs/2611.33118v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "Open Source & Tools",
-      "publishedAt": "2026-11-24T18:49:18.000Z",
-      "factualScore": 87,
-      "qualityScore": 80,
-      "overallScore": 84,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          },
-          {
-            "points": 2,
-            "label": "Checkable artifact",
-            "detail": "Points to code, weights, a paper or data you can inspect"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "141 words"
-          },
-          {
-            "points": -5,
-            "label": "Very hard to read",
-            "detail": "Reading ease -3"
-          },
-          {
-            "points": 4,
-            "label": "Explains why",
-            "detail": "Connects cause and effect or compares alternatives"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "72% unique words"
-          }
-        ],
-        "wordsAnalyzed": 151
-      },
-      "gradient": [
-        "#22C55E",
-        "#0EA5E9"
-      ],
-      "icon": "brain",
-      "image": null
-    },
-    {
-      "id": "s628473881",
-      "title": "Read My Lips: Context-aware Lip Reading Using Language and Audio-Visual Models",
-      "blurb": "Real-world speech is often partially observable: audio may be missing or corrupted by noise and competing speakers, while the speaker's lips remain visible. Recovering speech requires combining what can be heard, seen, and inferred from context. We introduce RML (Read My Lips), a collaborative method combining a lip reader, a language model, and an…",
-      "url": "https://arxiv.org/abs/2611.33117v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-11-24T18:48:44.000Z",
-      "factualScore": 76,
-      "qualityScore": 79,
-      "overallScore": 77,
-      "factualVerdict": "Mostly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          },
-          {
-            "points": -3,
-            "label": "Speculative language",
-            "detail": "1 hedge like “could,” “reportedly,” “expected to”"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "138 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": -2,
-            "label": "Dense prose",
-            "detail": "Reading ease 19 — heavy jargon"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "72% unique words"
-          }
-        ],
-        "wordsAnalyzed": 149
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "brain",
-      "image": null
-    },
-    {
-      "id": "s628468115",
-      "title": "Draft Calibration for Speculative Decoding: Accelerating LLM Serving by Matching Draft and Target Distributions",
-      "blurb": "Speculative decoding accelerates large language model (LLM) inference by employing a lightweight draft model to propose draft tokens and allowing the target model to verify the new tokens in parallel to improve inference-time compute utilization. The speedup relies on the acceptance probability of draft tokens in target verification, which is directly…",
-      "url": "https://arxiv.org/abs/2611.33111v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-11-24T18:41:59.000Z",
-      "factualScore": 86,
-      "qualityScore": 78,
-      "overallScore": 83,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 4,
-            "label": "Checkable artifact",
-            "detail": "Points to code, weights, a paper or data you can inspect"
-          },
-          {
-            "points": 3,
-            "label": "Some numbers",
-            "detail": "1 figure cited"
-          },
-          {
-            "points": -3,
-            "label": "Speculative language",
-            "detail": "1 hedge like “could,” “reportedly,” “expected to”"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "209 words"
-          },
-          {
-            "points": -5,
-            "label": "Very hard to read",
-            "detail": "Reading ease 14"
-          },
-          {
-            "points": 4,
-            "label": "Explains why",
-            "detail": "Connects cause and effect or compares alternatives"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          }
-        ],
-        "wordsAnalyzed": 223
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "document",
-      "image": null
-    },
-    {
-      "id": "s628443129",
-      "title": "Temporal Conditioning for Human Behavioral Cloning in Chess",
-      "blurb": "Behavioral cloning models in chess typically predict human moves from board states while ignoring temporal inputs such as the remaining clock. However, time pressure is a major determinant of human decision-making quality, and temporal state is a missing dimension of human behavioral modeling. This paper introduces a time-aware transformer that extends a…",
-      "url": "https://arxiv.org/abs/2611.33106v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "Research Papers",
-      "publishedAt": "2026-11-24T18:40:51.000Z",
-      "factualScore": 87,
-      "qualityScore": 71,
-      "overallScore": 81,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 4,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          },
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          },
-          {
-            "points": 2,
-            "label": "Checkable artifact",
-            "detail": "Points to code, weights, a paper or data you can inspect"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "168 words"
-          },
-          {
-            "points": -5,
-            "label": "Very hard to read",
-            "detail": "Reading ease 12"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": -3,
-            "label": "Vague",
-            "detail": "Few names, products or figures"
-          }
-        ],
-        "wordsAnalyzed": 176
-      },
-      "gradient": [
-        "#6366F1",
-        "#14B8A6"
-      ],
-      "icon": "brain",
-      "image": null
-    },
-    {
-      "id": "s628439285",
-      "title": "Reinforcement Learning Can Be Recovered From Its Own Rollouts",
-      "blurb": "Broadly speaking, reinforcement learning (RL) post-training converts compute into model capabilities by training on model-generated data. Typically, the rollouts are discarded after each update, and the knowledge acquired during RL resides in the model weights. In this work, we investigate how much of this knowledge is retained in the rollouts themselves.…",
-      "url": "https://arxiv.org/abs/2611.33102v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "AI News",
-      "publishedAt": "2026-11-24T18:38:06.000Z",
-      "factualScore": 81,
-      "qualityScore": 80,
-      "overallScore": 81,
-      "factualVerdict": "Mostly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "193 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 1,
-            "label": "Readable",
-            "detail": "Reading ease 36"
-          }
-        ],
-        "wordsAnalyzed": 202
-      },
-      "gradient": [
-        "#14B8A6",
-        "#22D3EE"
-      ],
-      "icon": "globe",
-      "image": null
-    },
-    {
-      "id": "s628438324",
-      "title": "GREMLIN: Generating Random Environments for Meta-Learning with Interacting Networks",
-      "blurb": "Can randomly parameterized neural environments supply useful experience for learning a reinforcement learning algorithm? We investigate this question using DiscoRL's rule-discovery framework, replacing human-designed training games with sixteen selected neural environments. Each game combines bounded vector dynamics with a random strategy-based reward and…",
-      "url": "https://arxiv.org/abs/2611.33101v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "Open Source & Tools",
-      "publishedAt": "2026-11-24T18:37:37.000Z",
-      "factualScore": 89,
-      "qualityScore": 76,
-      "overallScore": 84,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 3,
-            "label": "Some numbers",
-            "detail": "2 figures cited"
-          },
-          {
-            "points": 2,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "103 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": -3,
-            "label": "Shouty formatting",
-            "detail": "All-caps words or excess punctuation"
-          },
-          {
-            "points": -2,
-            "label": "Dense prose",
-            "detail": "Reading ease 23 — heavy jargon"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "79% unique words"
-          }
-        ],
-        "wordsAnalyzed": 112
-      },
-      "gradient": [
-        "#22C55E",
-        "#0EA5E9"
-      ],
-      "icon": "brain",
-      "image": null
-    },
-    {
-      "id": "s877527042",
-      "title": "Mutiur03/CSE3210_Artificial_Intelligence_Lab: new AI project",
-      "blurb": "Mutiur03/CSE3210_Artificial_Intelligence_Lab: new AI project",
-      "url": "https://github.com/Mutiur03/CSE3210_Artificial_Intelligence_Lab",
-      "sourceName": "GitHub Trending",
-      "sourceType": "opensource",
-      "category": "AI News",
-      "publishedAt": "2026-11-24T18:35:39.000Z",
-      "factualScore": 71,
-      "qualityScore": 55,
-      "overallScore": 65,
-      "factualVerdict": "Mostly factual",
-      "confidence": "Low",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Open-source project",
-        "factualStart": 72,
-        "qualityStart": 60,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": -4,
-            "label": "Too little text",
-            "detail": "Not enough detail to support the claims"
-          },
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          }
-        ],
-        "quality": [
-          {
-            "points": -8,
-            "label": "Very thin summary",
-            "detail": "Headline only"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          }
-        ],
-        "wordsAnalyzed": 8
-      },
-      "gradient": [
-        "#14B8A6",
-        "#22D3EE"
-      ],
-      "icon": "globe",
-      "image": "https://avatars.githubusercontent.com/u/173971250?v=4"
-    },
-    {
-      "id": "s627789649",
-      "title": "Delegent: A Multi-Agent Harness That Reduces Cost without Sacrificing Performance",
-      "blurb": "Agents built on frontier language models are expensive. At every step, the frontier model re-reads its entire context and executes every subtask regardless of its difficulty. This paper explores the simple thesis that much of this cost can be removed by delegating easy subtasks to a small language model, or SLM, that runs on hardware one already owns. To…",
-      "url": "https://arxiv.org/abs/2611.33098v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-11-24T18:34:40.000Z",
-      "factualScore": 92,
-      "qualityScore": 83,
-      "overallScore": 88,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "6 figures or measurements cited"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 4,
-            "label": "Checkable artifact",
-            "detail": "Points to code, weights, a paper or data you can inspect"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "241 words"
-          },
-          {
-            "points": 4,
-            "label": "Easy to read",
-            "detail": "Reading ease 51"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          }
-        ],
-        "wordsAnalyzed": 251
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "chip",
       "image": null
     }
   ]
