@@ -1,6 +1,594 @@
 {
-  "generatedAt": "2026-12-05T21:10:56.792Z",
+  "generatedAt": "2026-12-06T21:08:20.281Z",
   "stories": [
+    {
+      "id": "s1890658554",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "blurb": "This was probably inevitable.",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "journalism",
+      "category": "AI News",
+      "publishedAt": "2026-12-06T21:03:40.000Z",
+      "factualScore": 63,
+      "qualityScore": 61,
+      "overallScore": 62,
+      "factualVerdict": "Mixed",
+      "confidence": "Low",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": -4,
+            "label": "Too little text",
+            "detail": "Not enough detail to support the claims"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          }
+        ],
+        "quality": [
+          {
+            "points": -8,
+            "label": "Very thin summary",
+            "detail": "Only 4 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          }
+        ],
+        "wordsAnalyzed": 14
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "globe",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645"
+    },
+    {
+      "id": "s1353690707",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "blurb": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "journalism",
+      "category": "AI News",
+      "publishedAt": "2026-12-06T20:29:22.000Z",
+      "factualScore": 63,
+      "qualityScore": 65,
+      "overallScore": 64,
+      "factualVerdict": "Mixed",
+      "confidence": "Low",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": -4,
+            "label": "Too little text",
+            "detail": "Not enough detail to support the claims"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          }
+        ],
+        "quality": [
+          {
+            "points": -8,
+            "label": "Very thin summary",
+            "detail": "Only 13 words"
+          },
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          }
+        ],
+        "wordsAnalyzed": 23
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "brain",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024"
+    },
+    {
+      "id": "s1213896007",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "blurb": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "journalism",
+      "category": "AI News",
+      "publishedAt": "2026-12-06T16:32:36.000Z",
+      "factualScore": 64,
+      "qualityScore": 65,
+      "overallScore": 64,
+      "factualVerdict": "Mixed",
+      "confidence": "Medium",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": -5,
+            "label": "Opinion language",
+            "detail": "Subjective framing (“should,” “I think,” “the truth about”)"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          },
+          {
+            "points": 2,
+            "label": "Attributed claims",
+            "detail": "Says who the information comes from"
+          }
+        ],
+        "quality": [
+          {
+            "points": -8,
+            "label": "Very thin summary",
+            "detail": "Only 19 words"
+          },
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          }
+        ],
+        "wordsAnalyzed": 31
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "brain",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675"
+    },
+    {
+      "id": "s1461333996",
+      "title": "RimEgretPeace/google-gemini-ultra: Google Gemini Ultra is an artificial intelligence assistant and multimodal productivity platform designed for advanced reasoning, coding, and processing complex text, image, and video inputs. Developers, researchers, and creators use this service to analyze large datasets, generate media, and automate intricate workflows.",
+      "blurb": "Google Gemini Ultra is an artificial intelligence assistant and multimodal productivity platform designed for advanced reasoning, coding, and processing complex text, image, and video inputs. Developers, researchers, and creators use this service to analyze large datasets, generate media, and automate intricate workflows.",
+      "url": "https://github.com/RimEgretPeace/google-gemini-ultra",
+      "sourceName": "GitHub Trending",
+      "sourceType": "opensource",
+      "category": "LLMs & Chatbots",
+      "publishedAt": "2026-12-06T15:25:01.000Z",
+      "factualScore": 79,
+      "qualityScore": 57,
+      "overallScore": 70,
+      "factualVerdict": "Mostly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Open-source project",
+        "factualStart": 72,
+        "qualityStart": 60,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          },
+          {
+            "points": 2,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          },
+          {
+            "points": 2,
+            "label": "Concrete event",
+            "detail": "Reports something that happened (a release, deal, filing)"
+          }
+        ],
+        "quality": [
+          {
+            "points": -5,
+            "label": "Very hard to read",
+            "detail": "Reading ease 0"
+          },
+          {
+            "points": 3,
+            "label": "Solid summary",
+            "detail": "42 words"
+          },
+          {
+            "points": -3,
+            "label": "Overlong headline",
+            "detail": "44 words"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "90% unique words"
+          }
+        ],
+        "wordsAnalyzed": 86
+      },
+      "gradient": [
+        "#7C3AED",
+        "#22D3EE"
+      ],
+      "icon": "brain",
+      "image": "https://avatars.githubusercontent.com/u/351908336?v=4"
+    },
+    {
+      "id": "s1314276794",
+      "title": "GoliathPenguinRun/claude-max-free: Claude Max Free is an artificial intelligence assistant and productivity client designed for generating detailed text, analyzing large documents, and assisting with complex coding tasks. Writers, developers, and researchers use this software to draft content, debug codebases, and synthesize information efficiently.",
+      "blurb": "Claude Max Free is an artificial intelligence assistant and productivity client designed for generating detailed text, analyzing large documents, and assisting with complex coding tasks. Writers, developers, and researchers use this software to draft content, debug codebases, and synthesize information efficiently.",
+      "url": "https://github.com/GoliathPenguinRun/claude-max-free",
+      "sourceName": "GitHub Trending",
+      "sourceType": "opensource",
+      "category": "LLMs & Chatbots",
+      "publishedAt": "2026-12-06T15:15:54.000Z",
+      "factualScore": 77,
+      "qualityScore": 57,
+      "overallScore": 69,
+      "factualVerdict": "Mostly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Open-source project",
+        "factualStart": 72,
+        "qualityStart": 60,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          },
+          {
+            "points": 2,
+            "label": "Concrete event",
+            "detail": "Reports something that happened (a release, deal, filing)"
+          }
+        ],
+        "quality": [
+          {
+            "points": -5,
+            "label": "Very hard to read",
+            "detail": "Reading ease 9"
+          },
+          {
+            "points": 3,
+            "label": "Solid summary",
+            "detail": "41 words"
+          },
+          {
+            "points": -3,
+            "label": "Overlong headline",
+            "detail": "43 words"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "93% unique words"
+          }
+        ],
+        "wordsAnalyzed": 84
+      },
+      "gradient": [
+        "#7C3AED",
+        "#22D3EE"
+      ],
+      "icon": "document",
+      "image": "https://avatars.githubusercontent.com/u/351908281?v=4"
+    },
+    {
+      "id": "s1816518142",
+      "title": "SegmentLeechChant/chatgpt-go-free: ChatGPT Go Free is an artificial intelligence assistant and productivity client designed for generating text, answering complex queries, and automating coding or writing tasks across desktop and mobile platforms. Users rely on this software to draft emails, debug code snippets, and streamline daily research workflows.",
+      "blurb": "ChatGPT Go Free is an artificial intelligence assistant and productivity client designed for generating text, answering complex queries, and automating coding or writing tasks across desktop and mobile platforms. Users rely on this software to draft emails, debug code snippets, and streamline daily research workflows.",
+      "url": "https://github.com/SegmentLeechChant/chatgpt-go-free",
+      "sourceName": "GitHub Trending",
+      "sourceType": "opensource",
+      "category": "LLMs & Chatbots",
+      "publishedAt": "2026-12-06T14:51:53.000Z",
+      "factualScore": 77,
+      "qualityScore": 60,
+      "overallScore": 70,
+      "factualVerdict": "Mostly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Open-source project",
+        "factualStart": 72,
+        "qualityStart": 60,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          },
+          {
+            "points": 2,
+            "label": "Concrete event",
+            "detail": "Reports something that happened (a release, deal, filing)"
+          }
+        ],
+        "quality": [
+          {
+            "points": 3,
+            "label": "Solid summary",
+            "detail": "45 words"
+          },
+          {
+            "points": -3,
+            "label": "Overlong headline",
+            "detail": "47 words"
+          },
+          {
+            "points": -2,
+            "label": "Dense prose",
+            "detail": "Reading ease 24 — heavy jargon"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "93% unique words"
+          }
+        ],
+        "wordsAnalyzed": 92
+      },
+      "gradient": [
+        "#7C3AED",
+        "#22D3EE"
+      ],
+      "icon": "document",
+      "image": "https://avatars.githubusercontent.com/u/351907156?v=4"
+    },
+    {
+      "id": "s849524856",
+      "title": "SignMediatorFlange/luminar-neo-free: Luminar Neo Free is an artificial intelligence photo editing suite designed for retouching portraits, replacing skies, and enhancing lighting with automated adjustment layers. Photographers and digital creators use this software to remove unwanted objects, apply creative presets, and streamline RAW image post-processing.",
+      "blurb": "Luminar Neo Free is an artificial intelligence photo editing suite designed for retouching portraits, replacing skies, and enhancing lighting with automated adjustment layers. Photographers and digital creators use this software to remove unwanted objects, apply creative presets, and streamline RAW image post-processing.",
+      "url": "https://github.com/SignMediatorFlange/luminar-neo-free",
+      "sourceName": "GitHub Trending",
+      "sourceType": "opensource",
+      "category": "AI News",
+      "publishedAt": "2026-12-06T14:08:39.000Z",
+      "factualScore": 77,
+      "qualityScore": 57,
+      "overallScore": 69,
+      "factualVerdict": "Mostly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Open-source project",
+        "factualStart": 72,
+        "qualityStart": 60,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          },
+          {
+            "points": 2,
+            "label": "Concrete event",
+            "detail": "Reports something that happened (a release, deal, filing)"
+          }
+        ],
+        "quality": [
+          {
+            "points": -5,
+            "label": "Very hard to read",
+            "detail": "Reading ease 14"
+          },
+          {
+            "points": 3,
+            "label": "Solid summary",
+            "detail": "42 words"
+          },
+          {
+            "points": -3,
+            "label": "Overlong headline",
+            "detail": "44 words"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "95% unique words"
+          }
+        ],
+        "wordsAnalyzed": 86
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "eye",
+      "image": "https://avatars.githubusercontent.com/u/351907951?v=4"
+    },
+    {
+      "id": "s439918285",
+      "title": "Yottasaboom74/topaz-gigapixel: Topaz Gigapixel is an artificial intelligence image upscaling application designed for enlarging low-resolution photos while reconstructing realistic textures and fine details. Photographers, graphic designers, and archivists use this software to prepare prints, restore cropped images, and enhance digital artwork without pixelation.",
+      "blurb": "Topaz Gigapixel is an artificial intelligence image upscaling application designed for enlarging low-resolution photos while reconstructing realistic textures and fine details. Photographers, graphic designers, and archivists use this software to prepare prints, restore cropped images, and enhance digital artwork without pixelation.",
+      "url": "https://github.com/Yottasaboom74/topaz-gigapixel",
+      "sourceName": "GitHub Trending",
+      "sourceType": "opensource",
+      "category": "AI News",
+      "publishedAt": "2026-12-06T12:35:20.000Z",
+      "factualScore": 77,
+      "qualityScore": 54,
+      "overallScore": 68,
+      "factualVerdict": "Mostly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Open-source project",
+        "factualStart": 72,
+        "qualityStart": 60,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          },
+          {
+            "points": 2,
+            "label": "Concrete event",
+            "detail": "Reports something that happened (a release, deal, filing)"
+          }
+        ],
+        "quality": [
+          {
+            "points": -5,
+            "label": "Very hard to read",
+            "detail": "Reading ease -6"
+          },
+          {
+            "points": 3,
+            "label": "Solid summary",
+            "detail": "41 words"
+          },
+          {
+            "points": -3,
+            "label": "Overlong headline",
+            "detail": "43 words"
+          },
+          {
+            "points": -3,
+            "label": "Vague",
+            "detail": "Few names, products or figures"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "95% unique words"
+          }
+        ],
+        "wordsAnalyzed": 84
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "eye",
+      "image": "https://avatars.githubusercontent.com/u/351908402?v=4"
+    },
+    {
+      "id": "s447286656",
+      "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+      "blurb": "Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches. The post Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text appeared first on MarkTechPost .",
+      "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+      "sourceName": "MarkTechPost",
+      "sourceType": "journalism",
+      "category": "AI News",
+      "publishedAt": "2026-12-06T04:15:25.000Z",
+      "factualScore": 80,
+      "qualityScore": 82,
+      "overallScore": 81,
+      "factualVerdict": "Mostly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "9 figures or measurements cited"
+          },
+          {
+            "points": 2,
+            "label": "Checkable artifact",
+            "detail": "Points to code, weights, a paper or data you can inspect"
+          },
+          {
+            "points": 2,
+            "label": "Concrete event",
+            "detail": "Reports something that happened (a release, deal, filing)"
+          }
+        ],
+        "quality": [
+          {
+            "points": 4,
+            "label": "Easy to read",
+            "detail": "Reading ease 53"
+          },
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": 3,
+            "label": "Solid summary",
+            "detail": "50 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "84% unique words"
+          }
+        ],
+        "wordsAnalyzed": 61
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "globe",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8922-8-scaled.png"
+    },
     {
       "id": "s1382208150",
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -785,7 +1373,7 @@
         "#0EA5E9"
       ],
       "icon": "code",
-      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8922-6-scaled.png"
+      "image": null
     },
     {
       "id": "s1526473157",
@@ -5536,7 +6124,7 @@
         "#0EA5E9"
       ],
       "icon": "rocket",
-      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8922-2-scaled.png"
+      "image": null
     },
     {
       "id": "s1348784381",
@@ -23011,679 +23599,6 @@
         "#0EA5E9"
       ],
       "icon": "document",
-      "image": null
-    },
-    {
-      "id": "s628589201",
-      "title": "DiaCap: Jointly Learning Who Speaks When for Audiovisual Dialogue Captioning",
-      "blurb": "We present DiaCap, an audiovisual LLM for comprehensive dialogue captioning, which produces the transcript, timestamps, and a visual description of the speaker for every utterance in a video. Considering that utterance timing and audiovisual diarization are tightly coupled, DiaCap unifies the tasks in a single model, trained in two complementary stages.…",
-      "url": "https://arxiv.org/abs/2611.33153v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-11-24T18:59:08.000Z",
-      "factualScore": 92,
-      "qualityScore": 81,
-      "overallScore": 88,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "5 figures or measurements cited"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 4,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "158 words"
-          },
-          {
-            "points": 4,
-            "label": "Specific",
-            "detail": "Names people, products and figures"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": -2,
-            "label": "Dense prose",
-            "detail": "Reading ease 21 — heavy jargon"
-          }
-        ],
-        "wordsAnalyzed": 168
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "brain",
-      "image": null
-    },
-    {
-      "id": "s628587279",
-      "title": "BioLoom: Scaling Biomedical Vision-Language Models by Learning from the Structure of Scientific Articles",
-      "blurb": "The development of biomedical vision-language models (VLMs) with contrastive image-text pretraining has been driven by scaling to increasingly large and diverse image-text datasets. Beyond scaling, further progress can come from learning richer representations from existing data. We hypothesize that the structure of scientific literature itself provides an…",
-      "url": "https://arxiv.org/abs/2611.33151v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-11-24T18:59:04.000Z",
-      "factualScore": 98,
-      "qualityScore": 83,
-      "overallScore": 92,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "14 figures or measurements cited"
-          },
-          {
-            "points": 6,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 2,
-            "label": "Checkable artifact",
-            "detail": "Points to code, weights, a paper or data you can inspect"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "229 words"
-          },
-          {
-            "points": 4,
-            "label": "Specific",
-            "detail": "Names people, products and figures"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": -2,
-            "label": "Dense prose",
-            "detail": "Reading ease 19 — heavy jargon"
-          },
-          {
-            "points": 2,
-            "label": "Explains why",
-            "detail": "Connects cause and effect or compares alternatives"
-          }
-        ],
-        "wordsAnalyzed": 242
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "eye",
-      "image": null
-    },
-    {
-      "id": "s628564215",
-      "title": "CoT-Proxy: Cross-Format Transfer for Distilling Long-Horizon Policies",
-      "blurb": "Reasoning models become long-horizon agents through reinforcement learning or, more cheaply, through fine-tuning on a stronger teacher's trajectories, which contain the teacher's chain-of-thought as well as its actions. The standard fine-tuning approach imitates both, yet the strongest teachers are closed models whose chain-of-thought is hidden behind an…",
-      "url": "https://arxiv.org/abs/2611.33148v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-11-24T18:58:53.000Z",
-      "factualScore": 92,
-      "qualityScore": 84,
-      "overallScore": 89,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "16 figures or measurements cited"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 2,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "233 words"
-          },
-          {
-            "points": 4,
-            "label": "Specific",
-            "detail": "Names people, products and figures"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 1,
-            "label": "Readable",
-            "detail": "Reading ease 47"
-          }
-        ],
-        "wordsAnalyzed": 240
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "brain",
-      "image": null
-    },
-    {
-      "id": "s628563254",
-      "title": "One Take, Many Cameras: Audio-Grounded Shot Synthesis for Dialogue Re-Cinematography",
-      "blurb": "Creating a dialogue scene typically requires cutting between multiple views (e.g., close-ups, medium shots, and over-the-shoulder shots) of the actors. Yet capturing such coverage is costly and in many settings unavailable. We study dialogue re-cinematography: synthesizing additional shots from a single wide-angle dialogue video. Existing video generators…",
-      "url": "https://arxiv.org/abs/2611.33147v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "Computer Vision",
-      "publishedAt": "2026-11-24T18:58:32.000Z",
-      "factualScore": 87,
-      "qualityScore": 80,
-      "overallScore": 84,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "4 figures or measurements cited"
-          },
-          {
-            "points": -5,
-            "label": "Opinion language",
-            "detail": "Subjective framing (“should,” “I think,” “the truth about”)"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 4,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "227 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 1,
-            "label": "Readable",
-            "detail": "Reading ease 37"
-          }
-        ],
-        "wordsAnalyzed": 237
-      },
-      "gradient": [
-        "#EC4899",
-        "#6366F1"
-      ],
-      "icon": "eye",
-      "image": null
-    },
-    {
-      "id": "s628561332",
-      "title": "Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild",
-      "blurb": "Embodied Spatial Reasoning (ESR) is central to deploying Vision-Language Models (VLMs) in real-world embodied tasks, yet remains inadequately evaluated. Existing benchmarks primarily assess spatial reasoning in static images or synthetic indoor environments, where semantic shortcuts often suffice, making it difficult to faithfully evaluate spatial…",
-      "url": "https://arxiv.org/abs/2611.33145v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-11-24T18:57:48.000Z",
-      "factualScore": 85,
-      "qualityScore": 76,
-      "overallScore": 81,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 4,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          },
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "205 words"
-          },
-          {
-            "points": -5,
-            "label": "Very hard to read",
-            "detail": "Reading ease -15"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 2,
-            "label": "Explains why",
-            "detail": "Connects cause and effect or compares alternatives"
-          }
-        ],
-        "wordsAnalyzed": 218
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "brain",
-      "image": null
-    },
-    {
-      "id": "s628560371",
-      "title": "PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents",
-      "blurb": "Learning for dexterous manipulation is limited by the scarcity of high-quality demonstrations: retargeting from human video is imprecise, teleoperation gives no force feedback to the operator, and exoskeleton-based collection is hard to scale up. We present PyRUA-Dex, a framework that enables coding agents to develop dexterous manipulation through…",
-      "url": "https://arxiv.org/abs/2611.33144v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "AI Safety & Policy",
-      "publishedAt": "2026-11-24T18:56:44.000Z",
-      "factualScore": 92,
-      "qualityScore": 74,
-      "overallScore": 85,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "4 figures or measurements cited"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 4,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "200 words"
-          },
-          {
-            "points": -5,
-            "label": "Very hard to read",
-            "detail": "Reading ease 15"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          }
-        ],
-        "wordsAnalyzed": 211
-      },
-      "gradient": [
-        "#EF4444",
-        "#7C3AED"
-      ],
-      "icon": "shield",
-      "image": null
-    },
-    {
-      "id": "s628559410",
-      "title": "ROAM-Bench: Evaluating Embodied Active Spatial Intelligence through Evidence Verification",
-      "blurb": "Embodied spatial intelligence requires agents to gather information through exploration and interaction, then use it to reason and act. Existing benchmarks insufficiently distinguish correct outcomes from completion of these task requirements. We introduce ROAM-Bench to evaluate these abilities under robot motion and collision constraints. Independent…",
-      "url": "https://arxiv.org/abs/2611.33143v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-11-24T18:56:22.000Z",
-      "factualScore": 90,
-      "qualityScore": 79,
-      "overallScore": 86,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "5 figures or measurements cited"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 2,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "152 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": -2,
-            "label": "Dense prose",
-            "detail": "Reading ease 22 — heavy jargon"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "78% unique words"
-          }
-        ],
-        "wordsAnalyzed": 161
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "brain",
-      "image": null
-    },
-    {
-      "id": "s628557488",
-      "title": "iWAM: Efficient Action Prediction from World Models without Explicit Future Prediction",
-      "blurb": "World-action models (WAMs) build policies on pretrained video-generation models, on the premise that predicting how a scene evolves helps determine how to act. However, generating future scenes is expensive for real-time control. This motivates efficient proxies for future imagination, but how to train such proxies without sacrificing action-prediction…",
-      "url": "https://arxiv.org/abs/2611.33141v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "Robotics",
-      "publishedAt": "2026-11-24T18:56:04.000Z",
-      "factualScore": 83,
-      "qualityScore": 79,
-      "overallScore": 81,
-      "factualVerdict": "Mostly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 4,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          },
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "204 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": -2,
-            "label": "Dense prose",
-            "detail": "Reading ease 18 — heavy jargon"
-          },
-          {
-            "points": 2,
-            "label": "Explains why",
-            "detail": "Connects cause and effect or compares alternatives"
-          }
-        ],
-        "wordsAnalyzed": 215
-      },
-      "gradient": [
-        "#F97316",
-        "#EAB308"
-      ],
-      "icon": "robot",
-      "image": null
-    },
-    {
-      "id": "s628533463",
-      "title": "Physicl Scenes: An Artist-created 3D Dataset for Learning Perception and Action",
-      "blurb": "We present Physicl Scenes, a high-quality artist-created and curated dataset of 6,499 3D scenes spanning household rooms, public interiors, and outdoor spaces. The dataset combines detailed geometry, physically based materials, and carefully composed environments with object- and part-level semantic annotations, providing rich, joint supervision for visual…",
-      "url": "https://arxiv.org/abs/2611.33137v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "Research Papers",
-      "publishedAt": "2026-11-24T18:55:07.000Z",
-      "factualScore": 93,
-      "qualityScore": 76,
-      "overallScore": 86,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 3,
-            "label": "Some numbers",
-            "detail": "1 figure cited"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "132 words"
-          },
-          {
-            "points": -5,
-            "label": "Very hard to read",
-            "detail": "Reading ease 15"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "77% unique words"
-          }
-        ],
-        "wordsAnalyzed": 143
-      },
-      "gradient": [
-        "#6366F1",
-        "#14B8A6"
-      ],
-      "icon": "eye",
       "image": null
     }
   ]
