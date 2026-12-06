@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T06:55:19.333Z",
+  "generatedAt": "2026-12-06T20:13:48.165Z",
   "news": [
     {
       "market": "sanfrancisco",
@@ -2044,37 +2044,6 @@
           {
             "role": "Tenant",
             "name": "Urban Outfitters"
-          }
-        ]
-      }
-    },
-    {
-      "market": "miami",
-      "assetClass": "general",
-      "title": "JLL Arranges $64M Sale of Office Park in Boca Raton, Florida",
-      "blurb": "BOCA RATON, FLA. — JLL has arranged the $64 million sale of North 40, a 354,376-square-foot office park in Boca Raton. Related Ross purchased the two-building office campus from Mainstreet Capital Partners and Partners Group. Hermen Rodriguez, Matt McCormack, Ike Ojala, Patrick Salata, Blake Koletic and Hunter Smith…",
-      "url": "https://rebusinessonline.com/jll-arranges-64m-sale-of-office-park-in-boca-raton-florida/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-10-22T13:13:18.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": "$64M",
-        "amountValue": 64000000,
-        "pricePerUnit": "$181 / SF",
-        "size": "354,376 SF",
-        "parties": [
-          {
-            "role": "Broker",
-            "name": "JLL"
-          },
-          {
-            "role": "Buyer",
-            "name": "Related Ross"
-          },
-          {
-            "role": "Seller",
-            "name": "Mainstreet Capital Partners"
           }
         ]
       }
