@@ -1,6 +1,41 @@
 {
-  "generatedAt": "2026-12-08T01:43:26.964Z",
+  "generatedAt": "2026-12-08T17:58:44.186Z",
   "news": [
+    {
+      "market": "chicago",
+      "assetClass": "general",
+      "title": "Marcus & Millichap Brokers $6.2M Sale of Childcare Facility in Vernon Hills, Illinois",
+      "blurb": "VERNON HILLS, ILL. — Marcus & Millichap has brokered the $6.2 million sale of a net-leased childcare facility occupied by The Nest Schools in the Chicago suburb of Vernon Hills. The property was formerly a single-story office building that was redeveloped into a newly opened childcare facility. Sam Malato and Dominic…",
+      "deal": {
+        "version": 2,
+        "type": "Sale",
+        "amount": "$6.2M",
+        "amountValue": 6200000,
+        "pricePerUnit": null,
+        "size": null,
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "Marcus & Millichap"
+          },
+          {
+            "role": "Buyer",
+            "name": "1031 exchange"
+          },
+          {
+            "role": "Seller",
+            "name": "developer"
+          },
+          {
+            "role": "Seller",
+            "name": "estate"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/marcus-millichap-brokers-6-2m-sale-of-childcare-facility-in-vernon-hills-illinois/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-08T14:37:40.000Z"
+    },
     {
       "market": "chicago",
       "assetClass": "general",
