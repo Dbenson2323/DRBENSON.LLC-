@@ -1,6 +1,94 @@
 {
-  "generatedAt": "2026-12-07T07:28:47.003Z",
+  "generatedAt": "2026-12-08T01:43:26.964Z",
   "news": [
+    {
+      "market": "chicago",
+      "assetClass": "general",
+      "title": "Illinois Passes Bill That Could Lead to New Chicago Bears Stadium in State",
+      "blurb": "CHICAGO — Illinois lawmakers have approved a bill that establishes a clearer pathway for the Chicago Bears to build a stadium in the state, according to the Associated Press. The Illinois Senate and House passed legislation that creates a structure for Arlington Heights or Chicago to host the facility and surrounding…",
+      "deal": {
+        "version": 2,
+        "type": "Development",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": null,
+        "parties": []
+      },
+      "url": "https://rebusinessonline.com/illinois-passes-bill-that-could-lead-to-new-chicago-bears-stadium-in-state/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-07T14:52:47.000Z"
+    },
+    {
+      "market": "chicago",
+      "assetClass": "industrial",
+      "title": "Principle Construction to Build 611,146 SF Warehouse for Bath Concepts in Libertyville, Illinois",
+      "blurb": "LIBERTYVILLE, ILL. — Principle Construction has broken ground on a 611,146-square-foot manufacturing, warehouse and office facility for Bath Concepts Industries LLC in Libertyville. The manufacturer of acrylic bathtubs and shower walls currently maintains three facilities in Libertyville. The new property will…",
+      "deal": {
+        "version": 2,
+        "type": "Development",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": "611,146 SF",
+        "parties": [
+          {
+            "role": "Developer",
+            "name": "Principle Construction"
+          },
+          {
+            "role": "Architect",
+            "name": "Nelson Worldwide"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/principle-construction-to-build-611146-sf-warehouse-for-bath-concepts-in-libertyville-illinois/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-07T14:48:41.000Z"
+    },
+    {
+      "market": "chicago",
+      "assetClass": "general",
+      "title": "Greenstone Partners Brokers Two Chicago Retail Property Sales Totaling Nearly $9M",
+      "blurb": "CHICAGO — Greenstone Partners has brokered the sales of two fully occupied commercial investment properties in Chicago’s Wicker Park and Lakeview neighborhoods. A 15,600-square-foot, five-unit medical and retail building at 1616 N. Damen Ave. sold for $4.5 million. The property is fully leased to tenants such as…",
+      "deal": {
+        "version": 2,
+        "type": "Sale",
+        "amount": "$9M",
+        "amountValue": 9000000,
+        "pricePerUnit": "$830 / SF",
+        "size": "10,846 SF",
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "Greenstone Partners"
+          },
+          {
+            "role": "Buyer",
+            "name": "investor"
+          },
+          {
+            "role": "Seller",
+            "name": "Damen Ave."
+          },
+          {
+            "role": "Seller",
+            "name": "firm"
+          },
+          {
+            "role": "Seller",
+            "name": "fund"
+          },
+          {
+            "role": "Tenant",
+            "name": "Sola Salon"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/greenstone-partners-brokers-two-chicago-retail-property-sales-totaling-nearly-9m/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-07T14:47:14.000Z"
+    },
     {
       "market": "sanfrancisco",
       "assetClass": "multifamily",
@@ -1890,160 +1978,6 @@
           {
             "role": "Tenant",
             "name": "Duly Health"
-          }
-        ]
-      }
-    },
-    {
-      "market": "denver",
-      "assetClass": "multifamily",
-      "title": "RedPeak Acquires 101-Unit Manchester Apartments in Denver",
-      "blurb": "DENVER — Denver-based RedPeak has purchased The Manchester, a multifamily community located at 2030 E. 11th Ave. in Denver’s Cheesman Park neighborhood. This is the first time the property has sold since it was developed in 1973. Terms of the transaction were not released. Craig Stack, Bill Morkes and Nate Moyer of…",
-      "url": "https://rebusinessonline.com/redpeak-acquires-101-unit-manchester-apartments-in-denver/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-10-23T13:31:51.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": null,
-        "amountValue": null,
-        "pricePerUnit": null,
-        "size": "101 units",
-        "parties": [
-          {
-            "role": "Buyer",
-            "name": "RedPeak"
-          }
-        ]
-      }
-    },
-    {
-      "market": "miami",
-      "assetClass": "industrial",
-      "title": "SRS Arranges $133M Sale of Central Florida Industrial Property Occupied by Sherwin-Williams",
-      "blurb": "WINTER HAVEN, FLA. — SRS Real Estate Partners has arranged the $133 million sale of a 685,000-square-foot, single-tenant industrial property in Winter Haven occupied by Sherwin-Willaims. Situated on nearly 40 acres about 46 miles south of Orlando, the property serves as a major distribution center for…",
-      "url": "https://rebusinessonline.com/srs-arranges-133m-sale-of-central-florida-industrial-property-occupied-by-sherwin-williams/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-10-23T13:26:55.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": "$133M",
-        "amountValue": 133000000,
-        "pricePerUnit": "$194 / SF",
-        "size": "685,000 SF",
-        "parties": [
-          {
-            "role": "Broker",
-            "name": "SRS Real Estate Partners"
-          }
-        ]
-      }
-    },
-    {
-      "market": "denver",
-      "assetClass": "general",
-      "title": "CentrePoint Properties Divests of 52,743 SF Mixed-Use Property in Wheat Ridge, Colorado",
-      "blurb": "WHEAT RIDGE, COLO. — CentrePoint Properties has completed the sale of Wilmore Center, a mixed-use property in Wheat Ridge, to HCA HealthONE for $14.5 million. Jon Hendrickson and Aaron Johnson of Cushman & Wakefield represented the seller in the transaction. Situated on 5 acres at 7615 W. 38th Ave., Wilmore…",
-      "url": "https://rebusinessonline.com/centrepoint-properties-divests-of-52743-sf-mixed-use-property-in-wheat-ridge-colorado/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-10-23T13:23:09.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": "$14.5M",
-        "amountValue": 14500000,
-        "pricePerUnit": null,
-        "size": "52,743 SF",
-        "parties": [
-          {
-            "role": "Broker",
-            "name": "Cushman & Wakefield"
-          },
-          {
-            "role": "Buyer",
-            "name": "HCA HealthONE"
-          },
-          {
-            "role": "Seller",
-            "name": "CentrePoint Properties"
-          }
-        ]
-      }
-    },
-    {
-      "market": "chicago",
-      "assetClass": "industrial",
-      "title": "Thyssenkrupp Inks 769,000 SF Industrial Lease Renewal in Edwardsville, Illinois",
-      "blurb": "EDWARDSVILLE, ILL. — Thyssenkrupp Supply Chain Services has signed a 769,000-square-foot industrial lease renewal and expansion at Lakeview V in Edwardsville near St. Louis. The transaction includes a three-year renewal of 600,000 square feet along with a 169,500-square-foot expansion. The tenant will now occupy the…",
-      "url": "https://rebusinessonline.com/thyssenkrupp-inks-769000-sf-industrial-lease-renewal-in-edwardsville-illinois/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-10-23T13:17:35.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Lease",
-        "amount": null,
-        "amountValue": null,
-        "pricePerUnit": null,
-        "size": "769,000 SF",
-        "parties": [
-          {
-            "role": "Tenant",
-            "name": "Thyssenkrupp"
-          }
-        ]
-      }
-    },
-    {
-      "market": "chicago",
-      "assetClass": "retail",
-      "title": "Mid-America Arranges Sale of 244,924 SF Shopping Center in Wheaton, Illinois",
-      "blurb": "WHEATON, ILL. — Mid-America Real Estate Corp. has arranged the sale of Rice Lake Square, a grocery-anchored shopping center in Wheaton, a western suburb of Chicago. Pete’s Fresh Market anchors the 244,924-square-foot center. Additional tenants include PetSmart, Massage Envy, Pure Barre, Xfinity, Potbelly, 7Brew and…",
-      "url": "https://rebusinessonline.com/mid-america-arranges-sale-of-244924-sf-shopping-center-in-wheaton-illinois/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-10-23T13:16:58.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": null,
-        "amountValue": null,
-        "pricePerUnit": null,
-        "size": "244,924 SF",
-        "parties": [
-          {
-            "role": "Broker",
-            "name": "Mid-America Real Estate Corp."
-          }
-        ]
-      }
-    },
-    {
-      "market": "chicago",
-      "assetClass": "general",
-      "title": "Greenstone Partners Brokers $4.1M Sale of Urban Outfitters-Leased Retail Condo in Chicago",
-      "blurb": "CHICAGO — Greenstone Partners has brokered the $4.1 million sale of a 10,600-square-foot, two-level retail condominium in Chicago’s Wicker Park neighborhood that is fully leased to Urban Outfitters. Danny Spitz and Brewster Hague of Greenstone represented the seller, Newcastle Investors. Spitz also brokered…",
-      "url": "https://rebusinessonline.com/greenstone-partners-brokers-4-1m-sale-of-urban-outfitters-leased-retail-condo-in-chicago/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-10-23T13:15:20.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": "$4.1M",
-        "amountValue": 4099999.9999999995,
-        "pricePerUnit": "$387 / SF",
-        "size": "10,600 SF",
-        "parties": [
-          {
-            "role": "Broker",
-            "name": "Greenstone Partners"
-          },
-          {
-            "role": "Seller",
-            "name": "Newcastle Investors"
-          },
-          {
-            "role": "Tenant",
-            "name": "Urban Outfitters"
           }
         ]
       }
