@@ -1,6 +1,136 @@
 {
-  "generatedAt": "2026-12-09T03:36:48.039Z",
+  "generatedAt": "2026-12-09T20:24:58.618Z",
   "news": [
+    {
+      "market": "denver",
+      "assetClass": "general",
+      "title": "SRS Real Estate Partners Brokers $8.8M Sale of KinderCare-Occupied Property in Colorado Springs, Colorado",
+      "blurb": "COLORADO SPRINGS, COLO. — SRS Real Estate Partners has brokered the $8.8 million sale of a single-tenant property located at 8040 Grandiose Heights in Colorado Springs, about 70 miles north of Denver. An Oregon-based private investor acquired the property from a Denver-based developer. KinderCare occupies the…",
+      "deal": {
+        "version": 2,
+        "type": "Sale",
+        "amount": "$8.8M",
+        "amountValue": 8800000,
+        "pricePerUnit": null,
+        "size": null,
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "SRS Real Estate Partners"
+          },
+          {
+            "role": "Broker",
+            "name": "SRS Capital Markets"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/srs-real-estate-partners-brokers-8-8m-sale-of-kindercare-occupied-property-in-colorado-springs-colorado/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-09T15:10:00.000Z"
+    },
+    {
+      "market": "miami",
+      "assetClass": "general",
+      "title": "SRS Brokers $7.1M Sale-Leaseback of New El Car Wash Retail Property in Pembroke Pines, Florida",
+      "blurb": "PEMBROKE PINES, FLA. — SRS Real Estate Partners has brokered the $7.1 million sale-leaseback of a newly constructed car wash retail property located at 7799 Pines Blvd. in Pembroke Pines, a South Florida city in Broward County. Aron Cline, Calvin Short, Matt Coates and Gary Chou of SRS represented the seller and…",
+      "deal": {
+        "version": 2,
+        "type": "Sale",
+        "amount": "$7.1M",
+        "amountValue": 7100000,
+        "pricePerUnit": null,
+        "size": null,
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "SRS Real Estate Partners"
+          },
+          {
+            "role": "Buyer",
+            "name": "individual"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/srs-brokers-7-1m-sale-leaseback-of-new-el-car-wash-retail-property-in-pembroke-pines-florida/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-09T15:01:00.000Z"
+    },
+    {
+      "market": "chicago",
+      "assetClass": "general",
+      "title": "RREI, West Point Builders to Develop 215-Unit Active Adult Community in Plainfield, Illinois",
+      "blurb": "PLAINFIELD, ILL. — Responsible Real Estate Investment (RREI) and West Point Builders have formed a joint venture to develop active adult build-to-rent communities. The partnership’s first project, The Americana, will bring 215 units to a 54-acre site in Plainfield. Preleasing is expected to begin in mid-2027. An…",
+      "deal": {
+        "version": 2,
+        "type": "Sale",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": "215 units",
+        "parties": [
+          {
+            "role": "Developer",
+            "name": "RREI"
+          },
+          {
+            "role": "Developer",
+            "name": "West Point Builders"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/rrei-west-point-builders-to-build-215-unit-active-adult-community-in-plainfield-illinois/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-09T14:01:43.000Z"
+    },
+    {
+      "market": "chicago",
+      "assetClass": "seniorHousing",
+      "title": "Skender Tops Off Construction of 70-Unit Independent Living Expansion in Metro Chicago",
+      "blurb": "ARLINGTON HEIGHTS, ILL. — General contractor Skender has topped off construction of a 70-unit, 172,000-square-foot independent living expansion at The Moorings of Arlington Heights. The building’s structural framework is complete, paving the way for the final phase of construction. The project team includes…",
+      "deal": {
+        "version": 2,
+        "type": "Expansion",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": "70 units",
+        "parties": []
+      },
+      "url": "https://rebusinessonline.com/skender-tops-off-construction-of-70-unit-independent-living-expansion-in-metro-chicago/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-09T14:00:57.000Z"
+    },
+    {
+      "market": "chicago",
+      "assetClass": "multifamily",
+      "title": "Greenstone Partners Brokers $10M Sale of Apartment, Retail Property in Chicago",
+      "blurb": "CHICAGO — Greenstone Partners has brokered the $10 million sale of a newly redeveloped apartment and retail property at 935 W. Webster Ave. in Chicago’s Lincoln Park neighborhood. The asset underwent a redevelopment in 2024, transforming the single-story retail building into three stories with four large apartment…",
+      "deal": {
+        "version": 2,
+        "type": "Sale",
+        "amount": "$10M",
+        "amountValue": 10000000,
+        "pricePerUnit": null,
+        "size": null,
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "Greenstone Partners"
+          },
+          {
+            "role": "Buyer",
+            "name": "office"
+          },
+          {
+            "role": "Seller",
+            "name": "developer"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/greenstone-partners-brokers-10m-sale-of-apartment-retail-property-in-chicago/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-09T13:58:52.000Z"
+    },
     {
       "market": "chicago",
       "assetClass": "general",
