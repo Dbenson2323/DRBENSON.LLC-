@@ -1,6 +1,83 @@
 {
-  "generatedAt": "2026-12-10T14:00:10.246Z",
+  "generatedAt": "2026-12-11T09:05:04.902Z",
   "news": [
+    {
+      "market": "chicago",
+      "assetClass": "multifamily",
+      "title": "JLL Arranges $84M Refinancing for Luxury Apartment Tower in Chicago’s River North",
+      "blurb": "CHICAGO — JLL Capital Markets has arranged an $84 million refinancing for 3Eleven, a 25-story luxury apartment tower in Chicago’s River North neighborhood. Built in 2018, the property features 245 units and 3,122 square feet of ground-floor commercial space. The LEED Silver-certified building is the first…",
+      "deal": {
+        "version": 2,
+        "type": "Refinancing",
+        "amount": "$84M",
+        "amountValue": 84000000,
+        "pricePerUnit": null,
+        "size": "25 stories",
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "JLL Capital Markets"
+          },
+          {
+            "role": "Developer",
+            "name": "Floor"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/jll-arranges-84m-refinancing-for-luxury-apartment-tower-in-chicagos-river-north/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-10T14:50:06.000Z"
+    },
+    {
+      "market": "chicago",
+      "assetClass": "industrial",
+      "title": "Venture One Acquires 43,700 SF Industrial Building in Lombard, Illinois",
+      "blurb": "LOMBARD, ILL. — Venture One Real Estate, through its acquisition fund VK Industrial VII LP, has acquired a 43,700-square-foot industrial building in Lombard. The single-tenant property was fully leased at the time of sale. Constructed in 1988 and situated on 2.7 acres, the building features a clear height of 18 feet,…",
+      "deal": {
+        "version": 2,
+        "type": "Sale",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": "43,700 SF",
+        "parties": [
+          {
+            "role": "Buyer",
+            "name": "Venture One"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/venture-one-acquires-43700-sf-industrial-building-in-lombard-illinois/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-10T14:48:52.000Z"
+    },
+    {
+      "market": "chicago",
+      "assetClass": "general",
+      "title": "SVN Chicago Commercial Negotiates $3.2M Sale of Truck Maintenance Property in South Holland",
+      "blurb": "SOUTH HOLLAND, ILL. — SVN Chicago Commercial has negotiated the $3.2 million sale of a 14,310-square-foot truck maintenance and fleet service property in South Holland. Situated on 3 acres, the five-bay warehouse features a clear height of 18 feet. Karen Kulczycki of SVN Chicago represented the buyer, a repeat…",
+      "deal": {
+        "version": 2,
+        "type": "Sale",
+        "amount": "$3.2M",
+        "amountValue": 3200000,
+        "pricePerUnit": "$224 / SF",
+        "size": "14,310 SF",
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "SVN Chicago Commercial"
+          },
+          {
+            "role": "Buyer",
+            "name": "client"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/svn-chicago-commercial-negotiates-3-2m-sale-of-truck-maintenance-property-in-south-holland/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-10T14:48:12.000Z"
+    },
     {
       "market": "denver",
       "assetClass": "general",
