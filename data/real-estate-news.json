@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T12:52:35.240Z",
+  "generatedAt": "2026-12-14T07:35:57.401Z",
   "news": [
     {
       "market": "chicago",
@@ -2070,56 +2070,6 @@
           {
             "role": "Buyer",
             "name": "Midloch Investment Partners"
-          }
-        ]
-      }
-    },
-    {
-      "market": "chicago",
-      "assetClass": "industrial",
-      "title": "Venture One, BGO to Break Ground on 719,200 SF Spec Industrial Facility in Geneva, Illinois",
-      "blurb": "GENEVA, ILL. — Venture One Real Estate, in partnership with BGO, will break ground on Venture Park Geneva, a 719,200-square-foot speculative industrial development in Geneva. The project site, spanning 54 acres, is located within the Fox Valley industrial submarket and offers convenient access to I-88 via the full…",
-      "url": "https://rebusinessonline.com/venture-one-bgo-to-break-ground-on-719200-sf-spec-industrial-facility-in-geneva-illinois/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-10-29T13:40:56.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Development",
-        "amount": null,
-        "amountValue": null,
-        "pricePerUnit": null,
-        "size": "719,200 SF",
-        "parties": [
-          {
-            "role": "Developer",
-            "name": "Venture One"
-          },
-          {
-            "role": "Developer",
-            "name": "BGO"
-          }
-        ]
-      }
-    },
-    {
-      "market": "miami",
-      "assetClass": "general",
-      "title": "SRS Negotiates $8.9M Ground Lease Sale of Miami Restaurant Leased to Chick-fil-A",
-      "blurb": "MIAMI — SRS Real Estate Partners has negotiated the $8.9 million ground lease sale of a restaurant property located at 18240 S. Dixie Highway in Miami. Chick-fil-A occupies the 5,399-square-foot property, which was built in 2024, on an absolute triple-net, corporate-guaranteed lease with 13 years remaining on the…",
-      "url": "https://rebusinessonline.com/srs-negotiates-8-9m-ground-lease-sale-of-miami-restaurant-leased-to-chick-fil-a/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-10-29T13:36:51.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": "$8.9M",
-        "amountValue": 8900000,
-        "pricePerUnit": null,
-        "size": null,
-        "parties": [
-          {
-            "role": "Broker",
-            "name": "SRS Real Estate Partners"
           }
         ]
       }
