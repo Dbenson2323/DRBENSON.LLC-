@@ -1,6 +1,79 @@
 {
-  "generatedAt": "2026-12-14T07:35:57.401Z",
+  "generatedAt": "2026-12-15T09:55:18.775Z",
   "news": [
+    {
+      "market": "chicago",
+      "assetClass": "industrial",
+      "title": "Hand2mind to Open 700,000 SF Distribution Center in Vernon Hills, Illinois",
+      "blurb": "VERNON HILLS, ILL. — Hand2mind, a developer of hands-on learning curriculum and educational toys, is building an approximately 700,000-square-foot distribution center on a 35-acre site within the Vernon Hills Industrial Park, formerly the American Hotel Register campus. The facility will feature a clear height of 40…",
+      "deal": {
+        "version": 2,
+        "type": "Expansion",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": "700,000 SF",
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "Cushman & Wakefield"
+          },
+          {
+            "role": "Developer",
+            "name": "Hand2mind"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/hand2mind-to-open-700000-sf-distribution-center-in-vernon-hills-illinois/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-14T15:07:02.000Z"
+    },
+    {
+      "market": "chicago",
+      "assetClass": "general",
+      "title": "Sarah Bush Lincoln Begins Construction of Three-Story Hospital Addition in Mattoon, Illinois",
+      "blurb": "MATTOON, ILL. — Sarah Bush Lincoln health system has broken ground on a three-story addition to Sarah Bush Lincoln Health Center in Mattoon, expanding surgical services and inpatient capacity for patients across East Central Illinois. McCarthy Building Cos. is overseeing construction of the multiphase project, which…",
+      "deal": {
+        "version": 2,
+        "type": "Development",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": null,
+        "parties": [
+          {
+            "role": "Developer",
+            "name": "Sarah Bush Lincoln"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/sarah-bush-lincoln-begins-construction-of-three-story-hospital-addition-in-mattoon-illinois/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-14T15:06:27.000Z"
+    },
+    {
+      "market": "denver",
+      "assetClass": "hospitality",
+      "title": "ACORE Capital Provides $250M Loan for Refinancing of St. Regis Aspen Resort in Colorado",
+      "blurb": "ASPEN, COLO. — ACORE Capital has provided a $250 million first mortgage and mezzanine loan for the refinancing of The St. Regis Aspen Resort in west-central Colorado. The borrower is Aspen-based investment firm Elevated Return. The 280,000-square-foot hotel resort, which sits on a 4-acre site, features 154 guestrooms…",
+      "deal": {
+        "version": 2,
+        "type": "Refinancing",
+        "amount": "$250M",
+        "amountValue": 250000000,
+        "pricePerUnit": "$893 / SF",
+        "size": "280,000 SF",
+        "parties": [
+          {
+            "role": "Lender",
+            "name": "ACORE Capital"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/acore-capital-provides-250m-loan-for-refinancing-of-st-regis-aspen-resort-in-colorado/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-14T14:43:10.000Z"
+    },
     {
       "market": "chicago",
       "assetClass": "industrial",
@@ -2043,33 +2116,6 @@
           {
             "role": "Buyer",
             "name": "1st Liberty Management Inc"
-          }
-        ]
-      }
-    },
-    {
-      "market": "denver",
-      "assetClass": "retail",
-      "title": "Core Acquisitions, Midloch Investment Buy Shopping Center Near Denver for $30.2M",
-      "blurb": "LAKEWOOD, COLO. — Deerfield, Ill.-based Core Acquisitions and Chicago-based Midloch Investment Partners have acquired Lamar Station Plaza, a regional shopping center in Lakewood, approximately five miles west of downtown Denver. An undisclosed seller sold the asset for $30.2 million. Lamar Station Plaza features…",
-      "url": "https://rebusinessonline.com/core-acquisitions-midloch-investment-buy-shopping-center-near-denver-for-30-2m/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-10-30T14:16:36.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": "$30.2M",
-        "amountValue": 30200000,
-        "pricePerUnit": null,
-        "size": null,
-        "parties": [
-          {
-            "role": "Buyer",
-            "name": "Core Acquisitions"
-          },
-          {
-            "role": "Buyer",
-            "name": "Midloch Investment Partners"
           }
         ]
       }
