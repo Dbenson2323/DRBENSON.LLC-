@@ -1,6 +1,64 @@
 {
-  "generatedAt": "2026-12-16T05:48:28.193Z",
+  "generatedAt": "2026-12-16T16:58:17.606Z",
   "news": [
+    {
+      "market": "chicago",
+      "assetClass": "general",
+      "title": "McShane Underway on 40-Unit Affordable Seniors Housing Community in Channahon, Illinois",
+      "blurb": "CHANNAHON, ILL. — McShane Construction Co. is underway on The Talia, a 40-unit affordable housing community for adults age 55 and older in Channahon. Lincoln Avenue Communities is the developer for the three-story project. The property will include one- and two-bedroom units along with amenities such as a community…",
+      "deal": {
+        "version": 2,
+        "type": "Development",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": "40 units",
+        "parties": [
+          {
+            "role": "Architect",
+            "name": "WJW Architects"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/mcshane-underway-on-40-unit-affordable-seniors-housing-community-in-channahon-illinois/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-16T14:47:25.000Z"
+    },
+    {
+      "market": "chicago",
+      "assetClass": "general",
+      "title": "Beacon, TCC Start Construction of ‘Quantum-Ready Suites’ at Hyde Park Labs in Chicago",
+      "blurb": "CHICAGO — Beacon Capital Partners and Trammell Crow Co. have started construction on a dedicated floor of “Quantum-Ready Suites” at Hyde Park Labs in Chicago. A joint venture that includes affiliates of Beacon and TCC owns Hyde Park Labs, a 300-square-foot advanced research and development laboratory building. The…",
+      "deal": {
+        "version": 2,
+        "type": "Development",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": null,
+        "parties": [
+          {
+            "role": "Developer",
+            "name": "Beacon Capital Partners"
+          },
+          {
+            "role": "Developer",
+            "name": "TCC"
+          },
+          {
+            "role": "Developer",
+            "name": "Trammell Crow Co."
+          },
+          {
+            "role": "Tenant",
+            "name": "Hyde Park Labs"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/beacon-tcc-start-construction-of-quantum-ready-suites-at-hyde-park-labs-in-chicago/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-16T14:45:27.000Z"
+    },
     {
       "market": "sanfrancisco",
       "assetClass": "general",
