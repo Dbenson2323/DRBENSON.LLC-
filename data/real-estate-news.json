@@ -1,6 +1,93 @@
 {
-  "generatedAt": "2026-12-15T09:55:18.775Z",
+  "generatedAt": "2026-12-16T05:48:28.193Z",
   "news": [
+    {
+      "market": "sanfrancisco",
+      "assetClass": "general",
+      "title": "CBRE Arranges $93.5M in Acquisition Financing for Silicon Valley Advanced Manufacturing Campus",
+      "blurb": "SAN JOSE, CALIF. — CBRE has arranged $93.5 million in acquisition financing for Automation Power Center, an advanced manufacturing campus in San Jose. Located at 1750-1768 Automation Parkway, the campus features 340,879 square feet spread across four fully leased buildings. The tenants include companies in artificial…",
+      "deal": {
+        "version": 2,
+        "type": "Financing",
+        "amount": "$93.5M",
+        "amountValue": 93500000,
+        "pricePerUnit": null,
+        "size": null,
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "CBRE"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/cbre-arranges-93-5m-in-acquisition-financing-for-silicon-valley-advanced-manufacturing-campus/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-15T16:06:21.000Z"
+    },
+    {
+      "market": "denver",
+      "assetClass": "general",
+      "title": "Marcus & Millichap Brokers Sale of 2,000 SF Retail Building Leased to Bank of America in Colorado Springs",
+      "blurb": "COLORADO SPRINGS, COLO. — Marcus & Millichap has brokered the sale of a 2,000-square-foot retail property located at 805 Citadel Drive E. in Colorado Springs, about 70 miles south of Denver. Bank of America occupies the property, which was built in 2026 on 1.2 acres, on a 15-year corporate-guaranteed, absolute…",
+      "deal": {
+        "version": 2,
+        "type": "Sale",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": "2,000 SF",
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "Marcus & Millichap"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/marcus-millichap-negotiates-sale-of-2000-sf-retail-building-leased-to-bank-of-america-in-colorado-springs/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-15T15:56:36.000Z"
+    },
+    {
+      "market": "miami",
+      "assetClass": "general",
+      "title": "Canyon, JPMorgan Chase Provide $90.3M Loan for Refinancing of Miami Office Campus",
+      "blurb": "MIAMI — Canyon Partners Real Estate LLC and JPMorgan Chase Bank NA have co-originated a $90.3 million loan for the refinancing of Waterford Atrium, a three-building office campus within the 250-acre Waterford Business District in Miami. The borrower, a joint venture between Bain Capital and RealOp Investments, will…",
+      "deal": {
+        "version": 2,
+        "type": "Refinancing",
+        "amount": "$90.3M",
+        "amountValue": 90300000,
+        "pricePerUnit": null,
+        "size": "250 acres",
+        "parties": []
+      },
+      "url": "https://rebusinessonline.com/canyon-jpmorgan-chase-provide-90-3m-loan-for-refinancing-of-miami-office-campus/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-15T15:04:55.000Z"
+    },
+    {
+      "market": "chicago",
+      "assetClass": "industrial",
+      "title": "Logistics Property Co. Completes Lease-up of 664,000 SF Warehouse in Oak Forest, Illinois",
+      "blurb": "OAK FOREST, ILL. — Logistics Property Co. LLC (LogiPropCo) has executed a 431,000-square-foot lease at Oak Forest Logistics Center in Oak Forest with a third-party logistics provider. Combined with a 233,000-square-foot lease executed in late 2025, the property is now fully leased. Aaron Martell and Ben Fish of…",
+      "deal": {
+        "version": 2,
+        "type": "Lease",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": "664,000 SF",
+        "parties": [
+          {
+            "role": "Developer",
+            "name": "Logistics Property Co."
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/logistics-property-co-completes-lease-up-of-664000-sf-warehouse-in-oak-forest-illinois/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-15T14:23:51.000Z"
+    },
     {
       "market": "chicago",
       "assetClass": "industrial",
