@@ -1,6 +1,79 @@
 {
-  "generatedAt": "2026-12-17T12:45:00.009Z",
+  "generatedAt": "2026-12-17T21:57:00.714Z",
   "news": [
+    {
+      "market": "denver",
+      "assetClass": "general",
+      "title": "Continuum Partners Receives $30.7M Loan For Refinancing of Office, Retail Building in Denver",
+      "blurb": "DENVER — Continuum Partners has received a $30.7 million bridge loan for the refinancing of A Block, an office and retail building in Denver. Built in 2017, A Block comprises five stories and totals 59,771 square feet, including 47,047 square feet of office space and 12,724 square feet of ground-floor retail space.…",
+      "deal": {
+        "version": 2,
+        "type": "Refinancing",
+        "amount": "$30.7M",
+        "amountValue": 30700000,
+        "pricePerUnit": null,
+        "size": null,
+        "parties": [
+          {
+            "role": "Borrower",
+            "name": "Continuum Partners"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/continuum-partners-receives-30-7m-loan-for-refinancing-of-office-retail-building-in-denver/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-17T15:14:46.000Z"
+    },
+    {
+      "market": "miami",
+      "assetClass": "retail",
+      "title": "JLL Arranges Sale of 250,000 SF Grocery-Anchored Shopping Center in Margate, Florida",
+      "blurb": "MARGATE, FLA. — JLL has arranged the sale of Peppertree Plaza, a 250,000-square-foot shopping center located at the intersection of Sample Road and State Road 7 in Margate, a city in South Florida’s Broward County. The buyer was Crosspoint Associates, a commercial real estate owner-operator based in New England. The…",
+      "deal": {
+        "version": 2,
+        "type": "Sale",
+        "amount": "$57.3M",
+        "amountValue": 57300000,
+        "pricePerUnit": null,
+        "size": "250,000 SF",
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "JLL"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/jll-arranges-sale-of-250000-sf-grocery-anchored-shopping-center-in-margate-florida/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-17T14:53:10.000Z"
+    },
+    {
+      "market": "chicago",
+      "assetClass": "general",
+      "title": "Joint Venture Breaks Ground on Third Phase of Lathrop Mixed-Income Project in Chicago",
+      "blurb": "CHICAGO — Lathrop Community Partners (LCP), a joint venture between Related Midwest and Bickerdike Redevelopment Corp., has broken ground on the third phase of Lathrop, the ongoing restoration and redevelopment of the historic Julia C. Lathrop Homes on Chicago’s North Side. Known as Phase IC, the third phase will…",
+      "deal": {
+        "version": 2,
+        "type": "Development",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": null,
+        "parties": [
+          {
+            "role": "Developer",
+            "name": "Joint Venture"
+          },
+          {
+            "role": "Developer",
+            "name": "Floor"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/joint-venture-breaks-ground-on-third-phase-of-lathrop-mixed-income-project-in-chicago/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-17T14:11:14.000Z"
+    },
     {
       "market": "chicago",
       "assetClass": "general",
@@ -2172,95 +2245,6 @@
           {
             "role": "Seller",
             "name": "Exposition Properties"
-          }
-        ]
-      }
-    },
-    {
-      "market": "miami",
-      "assetClass": "hospitality",
-      "title": "Gencom, White Bridge Capital Purchase 652-Room InterContinental Miami Hotel",
-      "blurb": "MIAMI — A partnership between Gencom and locally based White Bridge Capital has purchased the InterContinental Miami, a 652-room hotel located at 100 Chopin Plaza in downtown Miami. Strategic Hotels & Resorts sold the hotel. The sales price was not disclosed, but Bloomberg reports it traded for approximately $300…",
-      "url": "https://rebusinessonline.com/gencom-white-bridge-capital-purchase-652-room-intercontinental-miami-hotel/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-11-02T15:40:05.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": null,
-        "amountValue": null,
-        "pricePerUnit": null,
-        "size": "652 rooms",
-        "parties": [
-          {
-            "role": "Buyer",
-            "name": "Gencom"
-          },
-          {
-            "role": "Buyer",
-            "name": "White Bridge Capital"
-          },
-          {
-            "role": "Seller",
-            "name": "Strategic Hotels & Resorts"
-          }
-        ]
-      }
-    },
-    {
-      "market": "chicago",
-      "assetClass": "general",
-      "title": "SAMPA USA to Open 62,000 SF Distribution Facility in Bartlett, Illinois",
-      "blurb": "BARTLETT, ILL. — SAMPA USA is expanding its Midwest presence with a new 62,000-square-foot facility at 2305 Kenyon Road in Bartlett. SAMPA USA, a Turkish company, will relocate from Romeoville and will utilize the new location as its Midwest distribution hub. Dan Brown of Brown Commercial Group represented the…",
-      "url": "https://rebusinessonline.com/sampa-usa-to-open-62000-sf-distribution-facility-in-bartlett-illinois/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-11-02T14:01:00.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Expansion",
-        "amount": null,
-        "amountValue": null,
-        "pricePerUnit": null,
-        "size": "62,000 SF",
-        "parties": [
-          {
-            "role": "Broker",
-            "name": "Brown Commercial Group"
-          },
-          {
-            "role": "Developer",
-            "name": "SAMPA USA"
-          }
-        ]
-      }
-    },
-    {
-      "market": "chicago",
-      "assetClass": "general",
-      "title": "RE/MAX Commercial Arranges $4.5M Sale of Mixed-Use Block in Norridge, Illinois",
-      "blurb": "NORRIDGE, ILL. — Jason Bitton of RE/MAX Commercial has arranged the $4.5 million sale of a mixed-use block totaling roughly 41,000 square feet on 1.9 acres in Norridge. A private investor was the seller. William Gold of Troy Realty Ltd. represented the buyer, Prospect Heights-based 1st Liberty Management Inc. The…",
-      "url": "https://rebusinessonline.com/re-max-commercial-arranges-4-5m-sale-of-mixed-use-block-in-norridge-illinois/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-11-02T14:00:00.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": "$4.5M",
-        "amountValue": 4500000,
-        "pricePerUnit": "$110 / SF",
-        "size": "41,000 SF",
-        "parties": [
-          {
-            "role": "Broker",
-            "name": "RE/MAX Commercial"
-          },
-          {
-            "role": "Broker",
-            "name": "Troy Realty Ltd."
-          },
-          {
-            "role": "Buyer",
-            "name": "1st Liberty Management Inc"
           }
         ]
       }
