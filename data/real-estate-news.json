@@ -1,6 +1,56 @@
 {
-  "generatedAt": "2026-12-18T12:22:55.967Z",
+  "generatedAt": "2026-12-18T21:47:49.341Z",
   "news": [
+    {
+      "market": "denver",
+      "assetClass": "multifamily",
+      "title": "Walker & Dunlop Arranges $71.1M Loan for Refinancing of Multifamily Property in Arvada, Colorado",
+      "blurb": "ARVADA, COLO. — Walker & Dunlop has arranged a $71.1 million loan for the refinancing of Timberline Farms, a garden-style apartment community in Arvada, about 10 miles northwest of Denver. Locally based firm Confluence Cos. was the borrower, and the lender was Northwestern Mutual. Completed in 2018, Timberline Farms…",
+      "deal": {
+        "version": 2,
+        "type": "Refinancing",
+        "amount": "$71.1M",
+        "amountValue": 71100000,
+        "pricePerUnit": null,
+        "size": null,
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "Walker & Dunlop"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/walker-dunlop-facilitates-71-1m-loan-for-the-refinancing-of-apartment-community-in-arvada-colorado/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-18T15:39:50.000Z"
+    },
+    {
+      "market": "chicago",
+      "assetClass": "multifamily",
+      "title": "Shapack, CRG Receive $100M Loan for Refinancing of Chicago Apartment Tower",
+      "blurb": "CHICAGO — Shapack Partners and CRG, together with KMW Communities, have received a $100 million loan from CIBC Bank USA and Old National Bank for Stead 220. The 29-story, 308-unit apartment tower is located at 220 N. Ada St. in Chicago’s Fulton Market District. The new loan replaces the $84 million Pacific Life…",
+      "deal": {
+        "version": 2,
+        "type": "Refinancing",
+        "amount": "$100M",
+        "amountValue": 100000000,
+        "pricePerUnit": "$325K / unit",
+        "size": "308 units",
+        "parties": [
+          {
+            "role": "Developer",
+            "name": "Gensler"
+          },
+          {
+            "role": "Contractor",
+            "name": "Clayco"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/shapack-crg-receive-100m-loan-for-refinancing-of-chicago-apartment-tower/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-18T15:26:40.000Z"
+    },
     {
       "market": "denver",
       "assetClass": "general",
@@ -2187,64 +2237,6 @@
           {
             "role": "Broker",
             "name": "Colliers"
-          }
-        ]
-      }
-    },
-    {
-      "market": "denver",
-      "assetClass": "industrial",
-      "title": "Colliers Secures $8.5M Sale of Industrial Building in Denver",
-      "blurb": "DENVER — Colliers Denver Investment Services Group has arranged the sale of 4001 Holly Street, a multi-tenant industrial building on 2.5 acres in Denver’s North Central submarket. DMS Real Estate sold the asset to Watumull Properties Corp. for $8.5 million. T.J. Smith, Nick Rice and Brad Calbert of Colliers Denver…",
-      "url": "https://rebusinessonline.com/colliers-secures-8-5m-sale-of-industrial-building-in-denver/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-11-03T16:18:13.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": "$8.5M",
-        "amountValue": 8500000,
-        "pricePerUnit": null,
-        "size": "2.5 acres",
-        "parties": [
-          {
-            "role": "Broker",
-            "name": "Colliers Denver Investment Services Group"
-          },
-          {
-            "role": "Buyer",
-            "name": "Watumull Properties Corp."
-          },
-          {
-            "role": "Seller",
-            "name": "DMS Real Estate"
-          }
-        ]
-      }
-    },
-    {
-      "market": "miami",
-      "assetClass": "retail",
-      "title": "Colliers Negotiates $14M Sale of Shopping Center in Gulf Breeze, Florida",
-      "blurb": "GULF BREEZE, FLA. — Colliers has negotiated the $14 million sale of Live Oak Village, a 107,065-square-foot shopping center located at 1151 Gulf Breeze Parkway in Gulf Breeze, a beach town in Florida’s Panhandle. Brad Peterson and Whitaker Leonhardt of Colliers represented the seller, Exposition Properties, in the…",
-      "url": "https://rebusinessonline.com/colliers-negotiates-14m-sale-of-shopping-center-in-gulf-breeze-florida/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-11-03T15:07:07.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": "$14M",
-        "amountValue": 14000000,
-        "pricePerUnit": "$131 / SF",
-        "size": "107,065 SF",
-        "parties": [
-          {
-            "role": "Broker",
-            "name": "Colliers"
-          },
-          {
-            "role": "Seller",
-            "name": "Exposition Properties"
           }
         ]
       }
