@@ -1,4 +1,17 @@
 {
-  "generatedAt": "2026-12-19T04:43:27.375Z",
-  "rates": {}
+  "generatedAt": "2026-12-19T11:46:43.428Z",
+  "rates": {
+    "treasury10Y": {
+      "date": "2026-12-17",
+      "value": 4.99,
+      "label": "10-Year Treasury Constant Maturity Rate",
+      "source": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    "mortgage30Y": {
+      "date": "2026-12-17",
+      "value": 7.15,
+      "label": "30-Year Fixed-Rate Mortgage Average",
+      "source": "https://fred.stlouisfed.org/series/MORTGAGE30US"
+    }
+  }
 }
