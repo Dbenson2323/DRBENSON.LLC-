@@ -1,6 +1,12 @@
 {
-  "generatedAt": "2026-12-19T11:46:43.428Z",
+  "generatedAt": "2026-12-19T16:51:20.078Z",
   "rates": {
+    "fedFundsRate": {
+      "date": "2026-11-01",
+      "value": 3.88,
+      "label": "Effective Federal Funds Rate",
+      "source": "https://fred.stlouisfed.org/series/FEDFUNDS"
+    },
     "treasury10Y": {
       "date": "2026-12-17",
       "value": 4.99,
