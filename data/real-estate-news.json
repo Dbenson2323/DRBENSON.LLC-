@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:54:12.994Z",
+  "generatedAt": "2026-12-20T17:06:31.707Z",
   "news": [
     {
       "market": "denver",
@@ -2114,106 +2114,6 @@
           {
             "role": "Broker",
             "name": "SLIB"
-          }
-        ]
-      }
-    },
-    {
-      "market": "denver",
-      "assetClass": "retail",
-      "title": "Continental Realty Buys Quebec Village Shopping Center Near Denver for $31M",
-      "blurb": "CENTENNIAL, COLO. — Continental Realty Corp. (CRC) has acquired Quebec Village Shopping Center, located at 8223 S. Quebec St. in Centennial, from Kensington Development Partners for $31 million. This adds to CRC’s regional portfolio, which includes the 266,000-square-foot Thornton Town Center that the company…",
-      "url": "https://rebusinessonline.com/continental-realty-buys-quebec-village-shopping-center-near-denver-for-31m/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-11-05T14:48:26.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": "$31M",
-        "amountValue": 31000000,
-        "pricePerUnit": null,
-        "size": null,
-        "parties": [
-          {
-            "role": "Buyer",
-            "name": "Continental Realty"
-          }
-        ]
-      }
-    },
-    {
-      "market": "chicago",
-      "assetClass": "general",
-      "title": "R2 Cos., Lagfin Complete Office-to-Residential Conversion Project in Chicago",
-      "blurb": "CHICAGO — R2 Cos. and Lagfin, the building’s owner, have completed development of the office-to-residential conversion at 79 W. Monroe in downtown Chicago’s Loop. Ware Malcomb’s Chicago office provided architecture and interior design services for the renovation of the historic 14-story building, which included…",
-      "url": "https://rebusinessonline.com/r2-cos-lagfin-complete-office-to-residential-conversion-project-in-chicago/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-11-05T14:38:43.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Conversion",
-        "amount": null,
-        "amountValue": null,
-        "pricePerUnit": null,
-        "size": null,
-        "parties": [
-          {
-            "role": "Developer",
-            "name": "R2 Cos."
-          },
-          {
-            "role": "Developer",
-            "name": "Lagfin"
-          },
-          {
-            "role": "Architect",
-            "name": "Ware Malcomb"
-          }
-        ]
-      }
-    },
-    {
-      "market": "chicago",
-      "assetClass": "multifamily",
-      "title": "JLL Arranges $25M Sale of FourNorth Apartments in Metro Chicago",
-      "blurb": "ARLINGTON HEIGHTS, ILL. — JLL Capital Markets has arranged the $25 million sale of FourNorth Apartments, a 76-unit boutique community in Arlington Heights. Completed in 2024, the property offers studio, one- and two-bedroom floor plans averaging 796 square feet. Amenities include a fitness center, resident lounge…",
-      "url": "https://rebusinessonline.com/jll-arranges-25m-sale-of-fournorth-apartments-in-metro-chicago/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-11-05T14:37:27.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": "$25M",
-        "amountValue": 25000000,
-        "pricePerUnit": "$329K / unit",
-        "size": "76 units",
-        "parties": [
-          {
-            "role": "Broker",
-            "name": "JLL Capital Markets"
-          }
-        ]
-      }
-    },
-    {
-      "market": "chicago",
-      "assetClass": "industrial",
-      "title": "Meridian Constructs 50,463 SF Industrial Build-to-Suit Project in Bartlett, Illinois",
-      "blurb": "BARTLETT, ILL. — Meridian Design Build has completed a 50,463-square-foot truck maintenance and tire storage facility for Pava Logistics within Blue Heron Business Park in Bartlett. The building marks the third build-to-suit project that Meridian has constructed within the park, which is owned by Abbott Land &…",
-      "url": "https://rebusinessonline.com/meridian-completes-50463-sf-industrial-build-to-suit-project-in-bartlett-illinois/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-11-05T14:34:26.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Development",
-        "amount": null,
-        "amountValue": null,
-        "pricePerUnit": null,
-        "size": "50,463 SF",
-        "parties": [
-          {
-            "role": "Developer",
-            "name": "Meridian Design Build"
           }
         ]
       }
