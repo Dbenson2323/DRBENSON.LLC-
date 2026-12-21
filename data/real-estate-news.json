@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:57:59.002Z",
+  "generatedAt": "2026-12-21T14:46:47.095Z",
   "news": [
     {
       "market": "denver",
@@ -2056,64 +2056,6 @@
           {
             "role": "Broker",
             "name": "Newmark"
-          }
-        ]
-      }
-    },
-    {
-      "market": "chicago",
-      "assetClass": "office",
-      "title": "Cushman & Wakefield Arranges $115M Sale of Chicago Office Tower",
-      "blurb": "CHICAGO — Cushman & Wakefield has brokered the $115 million sale of 225 W. Wacker Drive, a Class A office tower overlooking the Chicago River in downtown Chicago. Prime Finance and Hines purchased the property from Spear Street Capital. The 31-story, 651,000-square-foot building is situated where Chicago’s West…",
-      "url": "https://rebusinessonline.com/cushman-wakefield-arranges-115m-sale-of-chicago-office-tower/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-11-06T14:43:54.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": "$115M",
-        "amountValue": 115000000,
-        "pricePerUnit": "$177 / SF",
-        "size": "651,000 SF",
-        "parties": [
-          {
-            "role": "Broker",
-            "name": "Cushman & Wakefield"
-          },
-          {
-            "role": "Buyer",
-            "name": "Prime Finance"
-          },
-          {
-            "role": "Buyer",
-            "name": "Hines"
-          },
-          {
-            "role": "Seller",
-            "name": "Spear Street Capital"
-          }
-        ]
-      }
-    },
-    {
-      "market": "denver",
-      "assetClass": "seniorHousing",
-      "title": "SLIB Arranges Sale of 126-Bed Skilled Nursing Facility in Castle Rock, Colorado",
-      "blurb": "CASTLE ROCK, COLO. — Senior Living Investment Brokerage (SLIB) has arranged the sale of Brookside Inn, a skilled nursing facility located in Castle Rock, about 30 miles southeast of downtown Denver. A California-based skilled nursing operator acquired the asset from a Colorado-based entity, which has owned and…",
-      "url": "https://rebusinessonline.com/slib-arranges-sale-of-126-bed-skilled-nursing-facility-in-castle-rock-colorado/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-11-06T13:57:04.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": null,
-        "amountValue": null,
-        "pricePerUnit": null,
-        "size": "126 beds",
-        "parties": [
-          {
-            "role": "Broker",
-            "name": "SLIB"
           }
         ]
       }
