@@ -1,6 +1,83 @@
 {
-  "generatedAt": "2026-12-21T14:46:47.095Z",
+  "generatedAt": "2026-12-22T00:18:04.641Z",
   "news": [
+    {
+      "market": "chicago",
+      "assetClass": "hospitality",
+      "title": "Gencom Acquires 1,218-Room Hotel on Chicago Riverwalk from Marriott",
+      "blurb": "CHICAGO — Gencom has acquired the 1,218-room Sheraton Grand Chicago Riverwalk located at 301 E. North Water St. on the Chicago Riverwalk. The Miami-based investment and development firm purchased the hotel from Marriott International (Nasdaq: MAR) for an undisclosed price. Marriott will continue to operate the hotel…",
+      "deal": {
+        "version": 2,
+        "type": "Sale",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": "1,218 rooms",
+        "parties": [
+          {
+            "role": "Buyer",
+            "name": "Gencom"
+          },
+          {
+            "role": "Seller",
+            "name": "Marriott International"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/gencom-acquires-1218-room-hotel-on-chicago-riverwalk-from-marriott/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-21T17:39:45.000Z"
+    },
+    {
+      "market": "chicago",
+      "assetClass": "general",
+      "title": "Newmark Arranges $33M Sale of Retail Property Along Chicago’s Magnificent Mile",
+      "blurb": "CHICAGO — Newmark has arranged the sale of a 52,283-square-foot retail component at 625 North Michigan, a mixed-use asset along Chicago’s Magnificent Mile. Chicago-based North American Real Estate purchased the property for $33 million, according to Crain’s Chicago Business. Newmark’s Keely Polczynski represented the…",
+      "deal": {
+        "version": 2,
+        "type": "Sale",
+        "amount": "$33M",
+        "amountValue": 33000000,
+        "pricePerUnit": "$631 / SF",
+        "size": "52,283 SF",
+        "parties": [
+          {
+            "role": "Broker",
+            "name": "Newmark"
+          },
+          {
+            "role": "Seller",
+            "name": "Crain’s reports is Barings"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/newmark-arranges-33m-sale-of-retail-property-along-chicagos-magnificent-mile/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-21T15:30:55.000Z"
+    },
+    {
+      "market": "chicago",
+      "assetClass": "industrial",
+      "title": "Ryan Cos. Secures 120,000 SF Industrial Lease at Phase III of Pullman Crossings in Chicago",
+      "blurb": "CHICAGO — Ryan Cos. US Inc. has secured a 120,000-square-foot industrial lease with a Chicago-based transportation provider at Phase III of Pullman Crossings. The tenant plans to take occupancy in February. The 170,000-square-foot speculative facility, developed and built by Ryan, earned Green Globes certification…",
+      "deal": {
+        "version": 2,
+        "type": "Lease",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": "120,000 SF",
+        "parties": [
+          {
+            "role": "Borrower",
+            "name": "Ryan Cos."
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/ryan-cos-secures-120000-sf-industrial-lease-at-phase-iii-of-pullman-crossings-in-chicago/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-21T15:26:51.000Z"
+    },
     {
       "market": "denver",
       "assetClass": "multifamily",
