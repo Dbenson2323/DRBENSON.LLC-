@@ -1,6 +1,29 @@
 {
-  "generatedAt": "2026-12-23T05:37:24.890Z",
+  "generatedAt": "2026-12-23T13:29:12.721Z",
   "news": [
+    {
+      "market": "miami",
+      "assetClass": "general",
+      "title": "Landmark to Develop 1,115-Bed Student Housing Community Near University of Miami",
+      "blurb": "CORAL GABLES, FLA. — Landmark Properties has announced plans to develop The Mark Coral Gables, a 1,115-bed student housing property located on a 3-acre site adjacent to the University of Miami in Coral Gables. Landmark Construction, the in-house construction arm of Athens, Ga.-based Landmark Properties, will serve as…",
+      "deal": {
+        "version": 2,
+        "type": "Expansion",
+        "amount": null,
+        "amountValue": null,
+        "pricePerUnit": null,
+        "size": "1,115 beds",
+        "parties": [
+          {
+            "role": "Developer",
+            "name": "Landmark"
+          }
+        ]
+      },
+      "url": "https://rebusinessonline.com/landmark-to-develop-1115-bed-student-housing-community-near-university-of-miami/",
+      "sourceName": "REBusinessOnline",
+      "publishedAt": "2026-12-23T13:27:57.000Z"
+    },
     {
       "market": "chicago",
       "assetClass": "multifamily",
