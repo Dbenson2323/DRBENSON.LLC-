@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:36:23.780Z",
+  "generatedAt": "2026-12-24T22:39:39.339Z",
   "news": [
     {
       "market": "chicago",
@@ -2160,52 +2160,6 @@
           {
             "role": "Buyer",
             "name": "Endeavor Hotels"
-          }
-        ]
-      }
-    },
-    {
-      "market": "chicago",
-      "assetClass": "industrial",
-      "title": "LogiPropCo to Build 1.3 MSF Industrial Facility in Joliet, Illinois",
-      "blurb": "JOLIET, ILL. — Logistics Property Co. LLC (LogiPropCo) has purchased a 74-acre site at 23960 S. Houbolt Road in Joliet. Located in the I-80 corridor, the site offers immediate proximity to BNSF’s Logistics Park Chicago Intermodal and Union Pacific’s Global 4 Intermodal Terminal. Construction will commence in spring…",
-      "url": "https://rebusinessonline.com/logipropco-to-build-1-3-msf-industrial-facility-in-joliet-illinois/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-11-09T14:10:18.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Development",
-        "amount": null,
-        "amountValue": null,
-        "pricePerUnit": null,
-        "size": "1.3M SF",
-        "parties": [
-          {
-            "role": "Developer",
-            "name": "LogiPropCo"
-          }
-        ]
-      }
-    },
-    {
-      "market": "chicago",
-      "assetClass": "industrial",
-      "title": "Newmark Brokers Sale of 79,540 SF Industrial Building in Aurora, Illinois",
-      "blurb": "AURORA, ILL. — Newmark has brokered the sale of a 79,540-square-foot industrial building located at 3615 Exchange Ave. in Aurora. Corey Chase of Newmark arranged the sale. Situated within Meridian Business Park, the property sits on 4 acres and offers convenient access to I-88. The buyer plans to utilize the facility…",
-      "url": "https://rebusinessonline.com/newmark-brokers-sale-of-79540-sf-industrial-building-in-aurora-illinois/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-11-09T14:06:46.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": null,
-        "amountValue": null,
-        "pricePerUnit": null,
-        "size": "79,540 SF",
-        "parties": [
-          {
-            "role": "Broker",
-            "name": "Newmark"
           }
         ]
       }
