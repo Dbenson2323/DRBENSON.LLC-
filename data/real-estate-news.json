@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:45:17.678Z",
+  "generatedAt": "2026-12-26T21:37:06.753Z",
   "news": [
     {
       "market": "chicago",
@@ -2077,64 +2077,6 @@
       "deal": {
         "version": 2,
         "type": "Commentary"
-      }
-    },
-    {
-      "market": "sanfrancisco",
-      "assetClass": "multifamily",
-      "title": "Northmarq Arranges $105M Refinancing for Madrone Apartments in Silicon Valley",
-      "blurb": "MOUNTAIN VIEW, CALIF. — Northmarq has arranged a $105 million refinancing of Madrone Apartments, a 272-unit community at 111 N. Rengstorff Ave. in Mountain View, 35 miles south of San Francisco. Nathan Prouty and Andrew Slaton of Northmarq arranged the financing on behalf of Prometheus Real Estate Group. New York…",
-      "url": "https://rebusinessonline.com/northmarq-arranges-105m-refinancing-for-madrone-apartments-in-silicon-valley/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-11-11T14:33:09.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Refinancing",
-        "amount": "$105M",
-        "amountValue": 105000000,
-        "pricePerUnit": "$386K / unit",
-        "size": "272 units",
-        "parties": [
-          {
-            "role": "Broker",
-            "name": "Northmarq"
-          },
-          {
-            "role": "Borrower",
-            "name": "Prometheus Real Estate Group"
-          }
-        ]
-      }
-    },
-    {
-      "market": "chicago",
-      "assetClass": "office",
-      "title": "Cushman & Wakefield Brokers Sale of 41-Story Office Tower in Chicago",
-      "blurb": "CHICAGO — Cushman & Wakefield has brokered the sale of 121 W. Wacker, a 41-story office tower overlooking the Chicago River. The buyers, Chicago-based investors Ken Buckman and Robert Castillo, intend to invest substantial capital to re-energize the nearly century-old building. Planned enhancements include a…",
-      "url": "https://rebusinessonline.com/cushman-wakefield-brokers-sale-of-41-story-office-tower-in-chicago/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-11-11T14:14:45.000Z",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": null,
-        "amountValue": null,
-        "pricePerUnit": null,
-        "size": "41 stories",
-        "parties": [
-          {
-            "role": "Broker",
-            "name": "Cushman & Wakefield"
-          },
-          {
-            "role": "Buyer",
-            "name": "Ken Buckman"
-          },
-          {
-            "role": "Buyer",
-            "name": "Robert Castillo"
-          }
-        ]
       }
     }
   ]
