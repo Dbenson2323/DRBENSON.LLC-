@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:44:04.195Z",
+  "generatedAt": "2026-12-28T16:02:35.223Z",
   "news": [
     {
       "market": "chicago",
@@ -1934,37 +1934,6 @@
       "url": "https://rebusinessonline.com/marcus-millichap-brokers-8-9m-sale-of-retail-strip-center-in-eustis-florida/",
       "sourceName": "REBusinessOnline",
       "publishedAt": "2026-11-16T14:00:00.000Z"
-    },
-    {
-      "market": "miami",
-      "assetClass": "general",
-      "title": "JLL Arranges Sale of 296,419 SF Lifestyle Mixed-Use Center in Coconut Creek, Florida",
-      "blurb": "COCONUT CREEK, FLA. — JLL Capital Markets has arranged the sale of Promenade at Coconut Creek, a 296,419-square-foot lifestyle center located at 4467 Lyons Road in Coconut Creek, a city in South Florida’s Broward County. Danny Finkle, Jorge Portela and Kim Flores of JLL represented the seller, AEW, in the…",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": null,
-        "amountValue": null,
-        "pricePerUnit": null,
-        "size": "296,419 SF",
-        "parties": [
-          {
-            "role": "Broker",
-            "name": "JLL Capital Markets"
-          },
-          {
-            "role": "Buyer",
-            "name": "Investments Limited"
-          },
-          {
-            "role": "Seller",
-            "name": "AEW"
-          }
-        ]
-      },
-      "url": "https://rebusinessonline.com/jll-arranges-sale-of-296419-sf-lifestyle-mixed-use-center-in-coconut-creek-florida/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-11-13T15:52:40.000Z"
     }
   ]
 }
