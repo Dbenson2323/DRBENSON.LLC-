@@ -1,6 +1,616 @@
 {
-  "generatedAt": "2026-12-27T18:23:26.807Z",
+  "generatedAt": "2026-12-28T23:14:21.345Z",
   "stories": [
+    {
+      "id": "s868780805",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "blurb": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "journalism",
+      "category": "AI News",
+      "publishedAt": "2026-12-28T22:30:28.000Z",
+      "factualScore": 64,
+      "qualityScore": 64,
+      "overallScore": 64,
+      "factualVerdict": "Mixed",
+      "confidence": "Medium",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          },
+          {
+            "points": -3,
+            "label": "Speculative language",
+            "detail": "1 hedge like “could,” “reportedly,” “expected to”"
+          }
+        ],
+        "quality": [
+          {
+            "points": -3,
+            "label": "Brief summary",
+            "detail": "Only 27 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": -3,
+            "label": "Vague",
+            "detail": "Few names, products or figures"
+          },
+          {
+            "points": 1,
+            "label": "Readable",
+            "detail": "Reading ease 32"
+          }
+        ],
+        "wordsAnalyzed": 40
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "globe",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801"
+    },
+    {
+      "id": "s1115511060",
+      "title": "What Is a Token Factory? How It Works, Costs and Limits",
+      "blurb": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and buy, and how to test a provider. The post What Is a Token Factory? How It Works, Costs and Limits appeared first on…",
+      "url": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
+      "sourceName": "MarkTechPost",
+      "sourceType": "journalism",
+      "category": "AI News",
+      "publishedAt": "2026-12-28T21:47:17.000Z",
+      "factualScore": 67,
+      "qualityScore": 82,
+      "overallScore": 73,
+      "factualVerdict": "Mixed",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          }
+        ],
+        "quality": [
+          {
+            "points": 4,
+            "label": "Easy to read",
+            "detail": "Reading ease 68"
+          },
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": 3,
+            "label": "Solid summary",
+            "detail": "64 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "75% unique words"
+          }
+        ],
+        "wordsAnalyzed": 75
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "chip",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-token-factory-01-meaning.png"
+    },
+    {
+      "id": "s1648880330",
+      "title": "Can a word-guessing game keep AI under control?",
+      "blurb": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "journalism",
+      "category": "AI News",
+      "publishedAt": "2026-12-28T21:27:00.000Z",
+      "factualScore": 62,
+      "qualityScore": 67,
+      "overallScore": 64,
+      "factualVerdict": "Mixed",
+      "confidence": "Medium",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": -5,
+            "label": "Question headline",
+            "detail": "Headlines posed as questions usually signal speculation"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          }
+        ],
+        "quality": [
+          {
+            "points": -3,
+            "label": "Brief summary",
+            "detail": "Only 21 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 1,
+            "label": "Readable",
+            "detail": "Reading ease 36"
+          }
+        ],
+        "wordsAnalyzed": 29
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "globe",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800"
+    },
+    {
+      "id": "s1143578373",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "blurb": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "journalism",
+      "category": "AI News",
+      "publishedAt": "2026-12-28T20:33:01.000Z",
+      "factualScore": 75,
+      "qualityScore": 73,
+      "overallScore": 74,
+      "factualVerdict": "Mostly factual",
+      "confidence": "Medium",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": 3,
+            "label": "Some numbers",
+            "detail": "1 figure cited"
+          },
+          {
+            "points": 2,
+            "label": "Concrete event",
+            "detail": "Reports something that happened (a release, deal, filing)"
+          }
+        ],
+        "quality": [
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": -3,
+            "label": "Brief summary",
+            "detail": "Only 30 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "93% unique words"
+          },
+          {
+            "points": 1,
+            "label": "Readable",
+            "detail": "Reading ease 33"
+          }
+        ],
+        "wordsAnalyzed": 42
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "globe",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800"
+    },
+    {
+      "id": "s1762347836",
+      "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
+      "blurb": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. The post What Is MCP? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost .",
+      "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+      "sourceName": "MarkTechPost",
+      "sourceType": "journalism",
+      "category": "AI News",
+      "publishedAt": "2026-12-28T16:51:35.000Z",
+      "factualScore": 67,
+      "qualityScore": 82,
+      "overallScore": 73,
+      "factualVerdict": "Mixed",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          }
+        ],
+        "quality": [
+          {
+            "points": 4,
+            "label": "Easy to read",
+            "detail": "Reading ease 83"
+          },
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": 3,
+            "label": "Solid summary",
+            "detail": "54 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "78% unique words"
+          }
+        ],
+        "wordsAnalyzed": 67
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "globe",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-mcp-01-meaning.png"
+    },
+    {
+      "id": "s1645624150",
+      "title": "QuantumQuipu/Quantum-Artificial-Intelligence: Quantum AI Workshop 2026",
+      "blurb": "Quantum AI Workshop 2026",
+      "url": "https://github.com/QuantumQuipu/Quantum-Artificial-Intelligence",
+      "sourceName": "GitHub Trending",
+      "sourceType": "opensource",
+      "category": "AI News",
+      "publishedAt": "2026-12-28T14:20:02.000Z",
+      "factualScore": 71,
+      "qualityScore": 55,
+      "overallScore": 65,
+      "factualVerdict": "Mostly factual",
+      "confidence": "Low",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Open-source project",
+        "factualStart": 72,
+        "qualityStart": 60,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": -4,
+            "label": "Too little text",
+            "detail": "Not enough detail to support the claims"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          }
+        ],
+        "quality": [
+          {
+            "points": -8,
+            "label": "Very thin summary",
+            "detail": "Only 4 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          }
+        ],
+        "wordsAnalyzed": 10
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "globe",
+      "image": "https://avatars.githubusercontent.com/u/141567859?v=4"
+    },
+    {
+      "id": "s1183332036",
+      "title": "What Is a Decision Model? How It Works, Best Models and Limits",
+      "blurb": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail. The post What Is a Decision Model? How It Works, Best Models and Limits appeared first on MarkTechPost .",
+      "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
+      "sourceName": "MarkTechPost",
+      "sourceType": "journalism",
+      "category": "LLMs & Chatbots",
+      "publishedAt": "2026-12-28T09:55:58.000Z",
+      "factualScore": 67,
+      "qualityScore": 82,
+      "overallScore": 73,
+      "factualVerdict": "Mixed",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          }
+        ],
+        "quality": [
+          {
+            "points": 4,
+            "label": "Easy to read",
+            "detail": "Reading ease 71"
+          },
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": 3,
+            "label": "Solid summary",
+            "detail": "57 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "75% unique words"
+          }
+        ],
+        "wordsAnalyzed": 69
+      },
+      "gradient": [
+        "#7C3AED",
+        "#22D3EE"
+      ],
+      "icon": "brain",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-decision-model-01-meaning.png"
+    },
+    {
+      "id": "s1389542558",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "blurb": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "journalism",
+      "category": "AI News",
+      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "factualScore": 63,
+      "qualityScore": 71,
+      "overallScore": 66,
+      "factualVerdict": "Mixed",
+      "confidence": "Medium",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": -6,
+            "label": "Speculative language",
+            "detail": "2 hedges like “could,” “reportedly,” “expected to”"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          },
+          {
+            "points": 2,
+            "label": "Attributed claims",
+            "detail": "Says who the information comes from"
+          }
+        ],
+        "quality": [
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": -3,
+            "label": "Brief summary",
+            "detail": "Only 26 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 1,
+            "label": "Readable",
+            "detail": "Reading ease 34"
+          }
+        ],
+        "wordsAnalyzed": 39
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "chip",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024"
+    },
+    {
+      "id": "s703114990",
+      "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
+      "blurb": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks. The post From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026 appeared first on MarkTechPost .",
+      "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+      "sourceName": "MarkTechPost",
+      "sourceType": "journalism",
+      "category": "AI News",
+      "publishedAt": "2026-12-27T21:30:22.000Z",
+      "factualScore": 76,
+      "qualityScore": 82,
+      "overallScore": 78,
+      "factualVerdict": "Mostly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "3 figures or measurements cited"
+          }
+        ],
+        "quality": [
+          {
+            "points": 4,
+            "label": "Easy to read",
+            "detail": "Reading ease 73"
+          },
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": 3,
+            "label": "Solid summary",
+            "detail": "50 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "74% unique words"
+          }
+        ],
+        "wordsAnalyzed": 64
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "globe",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/voice-ai-technologies-2026-01-full-duplex-voice-models.png"
+    },
+    {
+      "id": "s1214276289",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "blurb": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "journalism",
+      "category": "LLMs & Chatbots",
+      "publishedAt": "2026-12-27T19:32:22.000Z",
+      "factualScore": 69,
+      "qualityScore": 61,
+      "overallScore": 66,
+      "factualVerdict": "Mixed",
+      "confidence": "Medium",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          },
+          {
+            "points": 2,
+            "label": "Attributed claims",
+            "detail": "Says who the information comes from"
+          }
+        ],
+        "quality": [
+          {
+            "points": -8,
+            "label": "Very thin summary",
+            "detail": "Only 19 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          }
+        ],
+        "wordsAnalyzed": 30
+      },
+      "gradient": [
+        "#7C3AED",
+        "#22D3EE"
+      ],
+      "icon": "shield",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823"
+    },
     {
       "id": "s1905129310",
       "title": "Asia-Pacific ends 2026 on high cyber alert",
@@ -319,7 +929,7 @@
         "#22D3EE"
       ],
       "icon": "code",
-      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-99288-2-scaled.png"
+      "image": null
     },
     {
       "id": "s1440488400",
@@ -381,12 +991,12 @@
         "#22D3EE"
       ],
       "icon": "brain",
-      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-99288-1-scaled.png"
+      "image": null
     },
     {
       "id": "s1398320512",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "blurb": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "blurb": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "sourceName": "TechCrunch AI",
       "sourceType": "journalism",
@@ -438,7 +1048,7 @@
           {
             "points": 1,
             "label": "Readable",
-            "detail": "Reading ease 43"
+            "detail": "Reading ease 40"
           }
         ],
         "wordsAnalyzed": 45
@@ -9970,6 +10580,58 @@
       "image": null
     },
     {
+      "id": "s199686329",
+      "title": "priyapranavpaul27n-coder/Artificial-Intelligence-Individual-Assignment: new AI project",
+      "blurb": "priyapranavpaul27n-coder/Artificial-Intelligence-Individual-Assignment: new AI project",
+      "url": "https://github.com/priyapranavpaul27n-coder/Artificial-Intelligence-Individual-Assignment",
+      "sourceName": "GitHub Trending",
+      "sourceType": "opensource",
+      "category": "AI News",
+      "publishedAt": "2026-12-22T16:45:42.000Z",
+      "factualScore": 71,
+      "qualityScore": 52,
+      "overallScore": 63,
+      "factualVerdict": "Mostly factual",
+      "confidence": "Low",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Open-source project",
+        "factualStart": 72,
+        "qualityStart": 60,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": -4,
+            "label": "Too little text",
+            "detail": "Not enough detail to support the claims"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          }
+        ],
+        "quality": [
+          {
+            "points": -8,
+            "label": "Very thin summary",
+            "detail": "Headline only"
+          }
+        ],
+        "wordsAnalyzed": 5
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "globe",
+      "image": "https://avatars.githubusercontent.com/u/372400654?v=4"
+    },
+    {
       "id": "s444151542",
       "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
       "blurb": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
@@ -15410,6 +16072,68 @@
       ],
       "icon": "globe",
       "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-5-1-scaled.png"
+    },
+    {
+      "id": "s1808655916",
+      "title": "Hemanth-DP18/forever-language: A universal programming language for software development and artificial intelligence.",
+      "blurb": "A universal programming language for software development and artificial intelligence.",
+      "url": "https://github.com/Hemanth-DP18/forever-language",
+      "sourceName": "GitHub Trending",
+      "sourceType": "opensource",
+      "category": "AI News",
+      "publishedAt": "2026-12-19T05:16:07.000Z",
+      "factualScore": 71,
+      "qualityScore": 52,
+      "overallScore": 63,
+      "factualVerdict": "Mostly factual",
+      "confidence": "Low",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Open-source project",
+        "factualStart": 72,
+        "qualityStart": 60,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": -4,
+            "label": "Too little text",
+            "detail": "Not enough detail to support the claims"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          }
+        ],
+        "quality": [
+          {
+            "points": -8,
+            "label": "Very thin summary",
+            "detail": "Only 10 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": -3,
+            "label": "Vague",
+            "detail": "Few names, products or figures"
+          }
+        ],
+        "wordsAnalyzed": 22
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "globe",
+      "image": "https://avatars.githubusercontent.com/u/152935598?v=4"
     },
     {
       "id": "s1326781032",
@@ -23510,755 +24234,6 @@
         "#22D3EE"
       ],
       "icon": "chip",
-      "image": null
-    },
-    {
-      "id": "s1568133889",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "blurb": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "journalism",
-      "category": "AI Safety & Policy",
-      "publishedAt": "2026-12-17T00:21:58.000Z",
-      "factualScore": 67,
-      "qualityScore": 67,
-      "overallScore": 67,
-      "factualVerdict": "Mixed",
-      "confidence": "Medium",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Tech journalism",
-        "factualStart": 70,
-        "qualityStart": 66,
-        "factual": [
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          }
-        ],
-        "quality": [
-          {
-            "points": -5,
-            "label": "Very hard to read",
-            "detail": "Reading ease -5"
-          },
-          {
-            "points": 4,
-            "label": "Specific",
-            "detail": "Names people, products and figures"
-          },
-          {
-            "points": -3,
-            "label": "Brief summary",
-            "detail": "Only 31 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "97% unique words"
-          }
-        ],
-        "wordsAnalyzed": 44
-      },
-      "gradient": [
-        "#EF4444",
-        "#7C3AED"
-      ],
-      "icon": "shield",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021"
-    },
-    {
-      "id": "s2060514243",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "blurb": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "sourceName": "OpenAI",
-      "sourceType": "official",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "factualScore": 66,
-      "qualityScore": 73,
-      "overallScore": 69,
-      "factualVerdict": "Mixed",
-      "confidence": "Medium",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Lab / company announcement",
-        "factualStart": 74,
-        "qualityStart": 68,
-        "factual": [
-          {
-            "points": -5,
-            "label": "Self-promotion",
-            "detail": "A company describing its own product; claims aren't independently checked"
-          },
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          }
-        ],
-        "quality": [
-          {
-            "points": 4,
-            "label": "Specific",
-            "detail": "Names people, products and figures"
-          },
-          {
-            "points": -3,
-            "label": "Brief summary",
-            "detail": "Only 25 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 1,
-            "label": "Readable",
-            "detail": "Reading ease 36"
-          }
-        ],
-        "wordsAnalyzed": 31
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "brain",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&amp;h=900&amp;fit=fill"
-    },
-    {
-      "id": "s1659309821",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "blurb": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "sourceName": "Hugging Face",
-      "sourceType": "opensource",
-      "category": "Industry & Business",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "factualScore": 73,
-      "qualityScore": 55,
-      "overallScore": 66,
-      "factualVerdict": "Mostly factual",
-      "confidence": "Low",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Open-source project",
-        "factualStart": 72,
-        "qualityStart": 60,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": -4,
-            "label": "Too little text",
-            "detail": "Not enough detail to support the claims"
-          },
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          },
-          {
-            "points": 2,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          }
-        ],
-        "quality": [
-          {
-            "points": -8,
-            "label": "Very thin summary",
-            "detail": "Headline only"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          }
-        ],
-        "wordsAnalyzed": 9
-      },
-      "gradient": [
-        "#0EA5E9",
-        "#A855F7"
-      ],
-      "icon": "rocket",
-      "image": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png"
-    },
-    {
-      "id": "s181671284",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "blurb": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "sourceName": "Hugging Face",
-      "sourceType": "opensource",
-      "category": "AI News",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "factualScore": 71,
-      "qualityScore": 55,
-      "overallScore": 65,
-      "factualVerdict": "Mostly factual",
-      "confidence": "Low",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Open-source project",
-        "factualStart": 72,
-        "qualityStart": 60,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": -4,
-            "label": "Too little text",
-            "detail": "Not enough detail to support the claims"
-          },
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          }
-        ],
-        "quality": [
-          {
-            "points": -8,
-            "label": "Very thin summary",
-            "detail": "Headline only"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          }
-        ],
-        "wordsAnalyzed": 6
-      },
-      "gradient": [
-        "#14B8A6",
-        "#22D3EE"
-      ],
-      "icon": "globe",
-      "image": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png"
-    },
-    {
-      "id": "s381484935",
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "blurb": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "journalism",
-      "category": "AI News",
-      "publishedAt": "2026-12-16T22:01:11.000Z",
-      "factualScore": 71,
-      "qualityScore": 58,
-      "overallScore": 66,
-      "factualVerdict": "Mostly factual",
-      "confidence": "Medium",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Tech journalism",
-        "factualStart": 70,
-        "qualityStart": 66,
-        "factual": [
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          },
-          {
-            "points": 2,
-            "label": "Attributed claims",
-            "detail": "Says who the information comes from"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": -5,
-            "label": "Very hard to read",
-            "detail": "Reading ease 6"
-          },
-          {
-            "points": -3,
-            "label": "Brief summary",
-            "detail": "Only 24 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": -3,
-            "label": "Vague",
-            "detail": "Few names, products or figures"
-          }
-        ],
-        "wordsAnalyzed": 33
-      },
-      "gradient": [
-        "#14B8A6",
-        "#22D3EE"
-      ],
-      "icon": "document",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024"
-    },
-    {
-      "id": "s623612096",
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "blurb": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "journalism",
-      "category": "AI Safety & Policy",
-      "publishedAt": "2026-12-16T20:48:54.000Z",
-      "factualScore": 67,
-      "qualityScore": 63,
-      "overallScore": 65,
-      "factualVerdict": "Mixed",
-      "confidence": "Medium",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Tech journalism",
-        "factualStart": 70,
-        "qualityStart": 66,
-        "factual": [
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          }
-        ],
-        "quality": [
-          {
-            "points": -5,
-            "label": "Very hard to read",
-            "detail": "Reading ease 4"
-          },
-          {
-            "points": -3,
-            "label": "Brief summary",
-            "detail": "Only 30 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "97% unique words"
-          }
-        ],
-        "wordsAnalyzed": 43
-      },
-      "gradient": [
-        "#EF4444",
-        "#7C3AED"
-      ],
-      "icon": "shield",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692"
-    },
-    {
-      "id": "s1622016237",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "blurb": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "journalism",
-      "category": "AI News",
-      "publishedAt": "2026-12-16T20:40:00.000Z",
-      "factualScore": 63,
-      "qualityScore": 65,
-      "overallScore": 64,
-      "factualVerdict": "Mixed",
-      "confidence": "Low",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Tech journalism",
-        "factualStart": 70,
-        "qualityStart": 66,
-        "factual": [
-          {
-            "points": -4,
-            "label": "Too little text",
-            "detail": "Not enough detail to support the claims"
-          },
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          }
-        ],
-        "quality": [
-          {
-            "points": -8,
-            "label": "Very thin summary",
-            "detail": "Only 16 words"
-          },
-          {
-            "points": 4,
-            "label": "Specific",
-            "detail": "Names people, products and figures"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          }
-        ],
-        "wordsAnalyzed": 23
-      },
-      "gradient": [
-        "#14B8A6",
-        "#22D3EE"
-      ],
-      "icon": "globe",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024"
-    },
-    {
-      "id": "s409764438",
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "blurb": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "journalism",
-      "category": "AI News",
-      "publishedAt": "2026-12-16T20:38:07.000Z",
-      "factualScore": 67,
-      "qualityScore": 71,
-      "overallScore": 69,
-      "factualVerdict": "Mixed",
-      "confidence": "Medium",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Tech journalism",
-        "factualStart": 70,
-        "qualityStart": 66,
-        "factual": [
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          }
-        ],
-        "quality": [
-          {
-            "points": 4,
-            "label": "Specific",
-            "detail": "Names people, products and figures"
-          },
-          {
-            "points": -3,
-            "label": "Brief summary",
-            "detail": "Only 21 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 1,
-            "label": "Readable",
-            "detail": "Reading ease 49"
-          }
-        ],
-        "wordsAnalyzed": 30
-      },
-      "gradient": [
-        "#14B8A6",
-        "#22D3EE"
-      ],
-      "icon": "globe",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/mark-zuckerberg-ray-bans.png?resize=1200,653"
-    },
-    {
-      "id": "s1853270124",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "blurb": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "sourceName": "Google DeepMind",
-      "sourceType": "official",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-12-16T20:03:38.000Z",
-      "factualScore": 79,
-      "qualityScore": 63,
-      "overallScore": 73,
-      "factualVerdict": "Mostly factual",
-      "confidence": "Low",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Lab / company announcement",
-        "factualStart": 74,
-        "qualityStart": 68,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": -4,
-            "label": "Too little text",
-            "detail": "Not enough detail to support the claims"
-          },
-          {
-            "points": 3,
-            "label": "Some numbers",
-            "detail": "2 figures cited"
-          }
-        ],
-        "quality": [
-          {
-            "points": -8,
-            "label": "Very thin summary",
-            "detail": "Headline only"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          }
-        ],
-        "wordsAnalyzed": 15
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "brain",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
-    },
-    {
-      "id": "s1134572337",
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "blurb": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "journalism",
-      "category": "AI Safety & Policy",
-      "publishedAt": "2026-12-16T19:13:34.000Z",
-      "factualScore": 75,
-      "qualityScore": 67,
-      "overallScore": 72,
-      "factualVerdict": "Mostly factual",
-      "confidence": "Medium",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Tech journalism",
-        "factualStart": 70,
-        "qualityStart": 66,
-        "factual": [
-          {
-            "points": 3,
-            "label": "Some numbers",
-            "detail": "2 figures cited"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": -3,
-            "label": "Brief summary",
-            "detail": "Only 21 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 1,
-            "label": "Readable",
-            "detail": "Reading ease 49"
-          }
-        ],
-        "wordsAnalyzed": 31
-      },
-      "gradient": [
-        "#EF4444",
-        "#7C3AED"
-      ],
-      "icon": "shield",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800"
-    },
-    {
-      "id": "s1950990322",
-      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-      "blurb": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the…",
-      "url": "https://arxiv.org/abs/2612.27231v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "Computer Vision",
-      "publishedAt": "2026-12-16T18:59:56.000Z",
-      "factualScore": 81,
-      "qualityScore": 76,
-      "overallScore": 79,
-      "factualVerdict": "Mostly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "161 words"
-          },
-          {
-            "points": -5,
-            "label": "Very hard to read",
-            "detail": "Reading ease 13"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "75% unique words"
-          }
-        ],
-        "wordsAnalyzed": 174
-      },
-      "gradient": [
-        "#EC4899",
-        "#6366F1"
-      ],
-      "icon": "eye",
-      "image": null
-    },
-    {
-      "id": "s1951012425",
-      "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
-      "blurb": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An…",
-      "url": "https://arxiv.org/abs/2612.27229v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "Robotics",
-      "publishedAt": "2026-12-16T18:59:53.000Z",
-      "factualScore": 91,
-      "qualityScore": 83,
-      "overallScore": 88,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "7 figures or measurements cited"
-          },
-          {
-            "points": -5,
-            "label": "Opinion language",
-            "detail": "Subjective framing (“should,” “I think,” “the truth about”)"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 4,
-            "label": "Checkable artifact",
-            "detail": "Points to code, weights, a paper or data you can inspect"
-          },
-          {
-            "points": 2,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "188 words"
-          },
-          {
-            "points": 4,
-            "label": "Easy to read",
-            "detail": "Reading ease 55"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          }
-        ],
-        "wordsAnalyzed": 198
-      },
-      "gradient": [
-        "#F97316",
-        "#EAB308"
-      ],
-      "icon": "robot",
       "image": null
     }
   ]
