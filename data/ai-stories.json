@@ -1,6 +1,254 @@
 {
-  "generatedAt": "2026-12-28T23:14:21.345Z",
+  "generatedAt": "2026-12-29T20:40:31.717Z",
   "stories": [
+    {
+      "id": "s220716154",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "blurb": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "journalism",
+      "category": "Robotics",
+      "publishedAt": "2026-12-29T16:05:00.000Z",
+      "factualScore": 73,
+      "qualityScore": 70,
+      "overallScore": 72,
+      "factualVerdict": "Mostly factual",
+      "confidence": "Medium",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": 3,
+            "label": "Some numbers",
+            "detail": "1 figure cited"
+          }
+        ],
+        "quality": [
+          {
+            "points": 4,
+            "label": "Easy to read",
+            "detail": "Reading ease 67"
+          },
+          {
+            "points": -3,
+            "label": "Brief summary",
+            "detail": "Only 26 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          }
+        ],
+        "wordsAnalyzed": 37
+      },
+      "gradient": [
+        "#F97316",
+        "#EAB308"
+      ],
+      "icon": "robot",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024"
+    },
+    {
+      "id": "s946012241",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "blurb": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "journalism",
+      "category": "AI News",
+      "publishedAt": "2026-12-29T15:45:00.000Z",
+      "factualScore": 67,
+      "qualityScore": 63,
+      "overallScore": 65,
+      "factualVerdict": "Mixed",
+      "confidence": "Medium",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          }
+        ],
+        "quality": [
+          {
+            "points": -3,
+            "label": "Brief summary",
+            "detail": "Only 30 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": -3,
+            "label": "Vague",
+            "detail": "Few names, products or figures"
+          },
+          {
+            "points": -2,
+            "label": "Dense prose",
+            "detail": "Reading ease 21 — heavy jargon"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "87% unique words"
+          }
+        ],
+        "wordsAnalyzed": 42
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "globe",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800"
+    },
+    {
+      "id": "s339084665",
+      "title": "yasemin-fahed1/Human-Intelligence-and-Artificial-Intelligence: Artificial intelligence can process information at remarkable speed, while human intelligence brings creativity, judgment, and imagination. The future of innovation depends on how effectively we combine these capabilities. Technology becomes more meaningful when it supports human potential.",
+      "blurb": "Artificial intelligence can process information at remarkable speed, while human intelligence brings creativity, judgment, and imagination. The future of innovation depends on how effectively we combine these capabilities. Technology becomes more meaningful when it supports human potential.",
+      "url": "https://github.com/yasemin-fahed1/Human-Intelligence-and-Artificial-Intelligence",
+      "sourceName": "GitHub Trending",
+      "sourceType": "opensource",
+      "category": "AI News",
+      "publishedAt": "2026-12-29T11:55:08.000Z",
+      "factualScore": 75,
+      "qualityScore": 48,
+      "overallScore": 64,
+      "factualVerdict": "Mostly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Open-source project",
+        "factualStart": 72,
+        "qualityStart": 60,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          }
+        ],
+        "quality": [
+          {
+            "points": -5,
+            "label": "Very hard to read",
+            "detail": "Reading ease -5"
+          },
+          {
+            "points": -3,
+            "label": "Brief summary",
+            "detail": "Only 37 words"
+          },
+          {
+            "points": -3,
+            "label": "Overlong headline",
+            "detail": "39 words"
+          },
+          {
+            "points": -3,
+            "label": "Vague",
+            "detail": "Few names, products or figures"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "95% unique words"
+          }
+        ],
+        "wordsAnalyzed": 76
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "globe",
+      "image": "https://avatars.githubusercontent.com/u/375049496?v=4"
+    },
+    {
+      "id": "s389091465",
+      "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+      "blurb": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is published. The post Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon appeared first on MarkTechPost .",
+      "url": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+      "sourceName": "MarkTechPost",
+      "sourceType": "journalism",
+      "category": "LLMs & Chatbots",
+      "publishedAt": "2026-12-29T03:48:13.000Z",
+      "factualScore": 69,
+      "qualityScore": 76,
+      "overallScore": 72,
+      "factualVerdict": "Mixed",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Tech journalism",
+        "factualStart": 70,
+        "qualityStart": 66,
+        "factual": [
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          },
+          {
+            "points": 2,
+            "label": "Concrete event",
+            "detail": "Reports something that happened (a release, deal, filing)"
+          }
+        ],
+        "quality": [
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": 3,
+            "label": "Solid summary",
+            "detail": "51 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": -2,
+            "label": "Dense prose",
+            "detail": "Reading ease 29 — heavy jargon"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "76% unique words"
+          }
+        ],
+        "wordsAnalyzed": 61
+      },
+      "gradient": [
+        "#7C3AED",
+        "#22D3EE"
+      ],
+      "icon": "document",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-99288-3-scaled.png"
+    },
     {
       "id": "s868780805",
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -248,6 +496,2556 @@
       ],
       "icon": "globe",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800"
+    },
+    {
+      "id": "s232138034",
+      "title": "Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
+      "blurb": "Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace this failure to state representation: these models passively cache past observations rather than modeling an underlying world, so unseen dynamics cannot…",
+      "url": "https://arxiv.org/abs/2612.45392v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "Computer Vision",
+      "publishedAt": "2026-12-28T18:59:52.000Z",
+      "factualScore": 83,
+      "qualityScore": 79,
+      "overallScore": 81,
+      "factualVerdict": "Mostly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": 4,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "240 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": -2,
+            "label": "Dense prose",
+            "detail": "Reading ease 21 — heavy jargon"
+          },
+          {
+            "points": 2,
+            "label": "Explains why",
+            "detail": "Connects cause and effect or compares alternatives"
+          }
+        ],
+        "wordsAnalyzed": 251
+      },
+      "gradient": [
+        "#EC4899",
+        "#6366F1"
+      ],
+      "icon": "eye",
+      "image": null
+    },
+    {
+      "id": "s232138995",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "blurb": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's…",
+      "url": "https://arxiv.org/abs/2612.45391v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "Computer Vision",
+      "publishedAt": "2026-12-28T18:59:43.000Z",
+      "factualScore": 87,
+      "qualityScore": 74,
+      "overallScore": 82,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "3 figures or measurements cited"
+          },
+          {
+            "points": -5,
+            "label": "Opinion language",
+            "detail": "Subjective framing (“should,” “I think,” “the truth about”)"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": 4,
+            "label": "Checkable artifact",
+            "detail": "Points to code, weights, a paper or data you can inspect"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "242 words"
+          },
+          {
+            "points": -2,
+            "label": "Dense prose",
+            "detail": "Reading ease 25 — heavy jargon"
+          }
+        ],
+        "wordsAnalyzed": 247
+      },
+      "gradient": [
+        "#EC4899",
+        "#6366F1"
+      ],
+      "icon": "eye",
+      "image": null
+    },
+    {
+      "id": "s232163020",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "blurb": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination…",
+      "url": "https://arxiv.org/abs/2612.45387v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "Robotics",
+      "publishedAt": "2026-12-28T18:59:09.000Z",
+      "factualScore": 94,
+      "qualityScore": 82,
+      "overallScore": 89,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "3 figures or measurements cited"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": 4,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          },
+          {
+            "points": 2,
+            "label": "Checkable artifact",
+            "detail": "Points to code, weights, a paper or data you can inspect"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "172 words"
+          },
+          {
+            "points": -5,
+            "label": "Very hard to read",
+            "detail": "Reading ease 1"
+          },
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "73% unique words"
+          },
+          {
+            "points": 2,
+            "label": "Explains why",
+            "detail": "Connects cause and effect or compares alternatives"
+          }
+        ],
+        "wordsAnalyzed": 185
+      },
+      "gradient": [
+        "#F97316",
+        "#EAB308"
+      ],
+      "icon": "brain",
+      "image": null
+    },
+    {
+      "id": "s232162059",
+      "title": "Beyond Invariance: Learning Typed Multiview Representations",
+      "blurb": "Vision foundation models provide powerful representations for a wide range of visual tasks. Recent multiview approaches improve their cross-view consistency by enforcing feature invariance across viewpoints. However, this suppresses view-dependent geometric information. In this work, we propose typed multiview representations that explicitly separate…",
+      "url": "https://arxiv.org/abs/2612.45388v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "AI News",
+      "publishedAt": "2026-12-28T18:59:09.000Z",
+      "factualScore": 87,
+      "qualityScore": 76,
+      "overallScore": 83,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": 3,
+            "label": "Some numbers",
+            "detail": "1 figure cited"
+          },
+          {
+            "points": 2,
+            "label": "Attributed claims",
+            "detail": "Says who the information comes from"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "113 words"
+          },
+          {
+            "points": -5,
+            "label": "Very hard to read",
+            "detail": "Reading ease -1"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "80% unique words"
+          }
+        ],
+        "wordsAnalyzed": 119
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "eye",
+      "image": null
+    },
+    {
+      "id": "s232163981",
+      "title": "CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images",
+      "blurb": "Mathematical reasoning often requires visual constructions, such as auxiliary lines or function plots. Text-only reasoning cannot directly inspect these constructions, while generating images in pixel space offers limited control over geometric relationships. We present CodePlot-CoT-R1, a framework that interleaves mathematical reasoning with executable…",
+      "url": "https://arxiv.org/abs/2612.45386v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "AI Safety & Policy",
+      "publishedAt": "2026-12-28T18:59:05.000Z",
+      "factualScore": 96,
+      "qualityScore": 83,
+      "overallScore": 91,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "5 figures or measurements cited"
+          },
+          {
+            "points": 6,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": 2,
+            "label": "Concrete event",
+            "detail": "Reports something that happened (a release, deal, filing)"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "176 words"
+          },
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": -2,
+            "label": "Dense prose",
+            "detail": "Reading ease 17 — heavy jargon"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "74% unique words"
+          }
+        ],
+        "wordsAnalyzed": 186
+      },
+      "gradient": [
+        "#EF4444",
+        "#7C3AED"
+      ],
+      "icon": "brain",
+      "image": null
+    },
+    {
+      "id": "s232164942",
+      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+      "blurb": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compact GPU-resident module. LexA selects informative lexical…",
+      "url": "https://arxiv.org/abs/2612.45385v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "LLMs & Chatbots",
+      "publishedAt": "2026-12-28T18:59:05.000Z",
+      "factualScore": 98,
+      "qualityScore": 83,
+      "overallScore": 92,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "11 figures or measurements cited"
+          },
+          {
+            "points": 6,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": 4,
+            "label": "Checkable artifact",
+            "detail": "Points to code, weights, a paper or data you can inspect"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "171 words"
+          },
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": -2,
+            "label": "Dense prose",
+            "detail": "Reading ease 15 — heavy jargon"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "74% unique words"
+          }
+        ],
+        "wordsAnalyzed": 179
+      },
+      "gradient": [
+        "#7C3AED",
+        "#22D3EE"
+      ],
+      "icon": "chip",
+      "image": null
+    },
+    {
+      "id": "s232169747",
+      "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
+      "blurb": "Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accepts and marks correct, by 9.11 percentage points, yet lowers extracted-answer accuracy by 10.89 points on the same questions. We introduce the Paired…",
+      "url": "https://arxiv.org/abs/2612.45380v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "LLMs & Chatbots",
+      "publishedAt": "2026-12-28T18:58:01.000Z",
+      "factualScore": 96,
+      "qualityScore": 86,
+      "overallScore": 92,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "13 figures or measurements cited"
+          },
+          {
+            "points": 6,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": 2,
+            "label": "Concrete event",
+            "detail": "Reports something that happened (a release, deal, filing)"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "195 words"
+          },
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 2,
+            "label": "Explains why",
+            "detail": "Connects cause and effect or compares alternatives"
+          },
+          {
+            "points": 1,
+            "label": "Readable",
+            "detail": "Reading ease 43"
+          }
+        ],
+        "wordsAnalyzed": 210
+      },
+      "gradient": [
+        "#7C3AED",
+        "#22D3EE"
+      ],
+      "icon": "chip",
+      "image": null
+    },
+    {
+      "id": "s232192811",
+      "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+      "blurb": "Enabling robots to perform long-horizon manipulation requires combining high-level visual-language reasoning with low-level control. End-to-end policies, i.e., vision-language-action models (VLAs) and world-action models (WAMs), entangle 3D geometry and kinematics inside their weights and degrade under spatial perturbations. Frontier-model agents incur…",
+      "url": "https://arxiv.org/abs/2612.45377v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "LLMs & Chatbots",
+      "publishedAt": "2026-12-28T18:57:20.000Z",
+      "factualScore": 85,
+      "qualityScore": 88,
+      "overallScore": 86,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "20 figures or measurements cited"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": -3,
+            "label": "Speculative language",
+            "detail": "1 hedge like “could,” “reportedly,” “expected to”"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "277 words"
+          },
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": 4,
+            "label": "Explains why",
+            "detail": "Connects cause and effect or compares alternatives"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 1,
+            "label": "Readable",
+            "detail": "Reading ease 40"
+          }
+        ],
+        "wordsAnalyzed": 287
+      },
+      "gradient": [
+        "#7C3AED",
+        "#22D3EE"
+      ],
+      "icon": "brain",
+      "image": null
+    },
+    {
+      "id": "s232193772",
+      "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+      "blurb": "Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it can be unscrambled. Between two copies, training mixes thousands of responses into one weight change. Each trained response pushes its…",
+      "url": "https://arxiv.org/abs/2612.45376v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "LLMs & Chatbots",
+      "publishedAt": "2026-12-28T18:56:44.000Z",
+      "factualScore": 90,
+      "qualityScore": 83,
+      "overallScore": 87,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "13 figures or measurements cited"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": 2,
+            "label": "Attributed claims",
+            "detail": "Says who the information comes from"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "278 words"
+          },
+          {
+            "points": 4,
+            "label": "Easy to read",
+            "detail": "Reading ease 68"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          }
+        ],
+        "wordsAnalyzed": 289
+      },
+      "gradient": [
+        "#7C3AED",
+        "#22D3EE"
+      ],
+      "icon": "chip",
+      "image": null
+    },
+    {
+      "id": "s232196655",
+      "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+      "blurb": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from the stronger, larger model to the smaller student, whenever the larger model is…",
+      "url": "https://arxiv.org/abs/2612.45373v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "LLMs & Chatbots",
+      "publishedAt": "2026-12-28T18:56:11.000Z",
+      "factualScore": 79,
+      "qualityScore": 80,
+      "overallScore": 79,
+      "factualVerdict": "Mostly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "151 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 1,
+            "label": "Readable",
+            "detail": "Reading ease 37"
+          }
+        ],
+        "wordsAnalyzed": 160
+      },
+      "gradient": [
+        "#7C3AED",
+        "#22D3EE"
+      ],
+      "icon": "brain",
+      "image": null
+    },
+    {
+      "id": "s232220680",
+      "title": "Inferring Purpose from Visual Gaze",
+      "blurb": "What do you actually look at when admiring artwork, locating a misplaced pen, or finding the correct matching repair part? In 1967 Yarbus detailed eye movements that humans make when viewing paintings to answer different questions about them and concluded that eye movements reflect human thought processes. He did not go so far as to characterizing their…",
+      "url": "https://arxiv.org/abs/2612.45369v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "Robotics",
+      "publishedAt": "2026-12-28T18:54:54.000Z",
+      "factualScore": 85,
+      "qualityScore": 77,
+      "overallScore": 82,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "3 figures or measurements cited"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": -3,
+            "label": "Speculative language",
+            "detail": "1 hedge like “could,” “reportedly,” “expected to”"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "282 words"
+          },
+          {
+            "points": 1,
+            "label": "Readable",
+            "detail": "Reading ease 43"
+          }
+        ],
+        "wordsAnalyzed": 287
+      },
+      "gradient": [
+        "#F97316",
+        "#EAB308"
+      ],
+      "icon": "robot",
+      "image": null
+    },
+    {
+      "id": "s232228368",
+      "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
+      "blurb": "Machine-learned force fields (MLFFs) have substantially reduced the cost of predicting quantum-mechanical forces, yet molecular dynamics remains limited by the need for sequential femtosecond integration steps. Here, we show that the same static datasets used to train general-purpose MLFFs suffice to train a transferable, large-timestep molecular…",
+      "url": "https://arxiv.org/abs/2612.45361v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "Research Papers",
+      "publishedAt": "2026-12-28T18:50:34.000Z",
+      "factualScore": 89,
+      "qualityScore": 76,
+      "overallScore": 84,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": 4,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          },
+          {
+            "points": 3,
+            "label": "Some numbers",
+            "detail": "2 figures cited"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "185 words"
+          },
+          {
+            "points": -5,
+            "label": "Very hard to read",
+            "detail": "Reading ease 1"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "73% unique words"
+          }
+        ],
+        "wordsAnalyzed": 195
+      },
+      "gradient": [
+        "#6366F1",
+        "#14B8A6"
+      ],
+      "icon": "rocket",
+      "image": null
+    },
+    {
+      "id": "s232250471",
+      "title": "A predictive framework for non-stationary change-point detection",
+      "blurb": "We study sequential change detection when the post-change distribution is unknown and evolves with time since the change. We propose a predictive framework that combines CUSUM with window-limited estimation. For each candidate change point, the detector maintains a separate predictor based on either plug-in estimation or Bayesian posterior prediction. We…",
+      "url": "https://arxiv.org/abs/2612.45359v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "Open Source & Tools",
+      "publishedAt": "2026-12-28T18:49:54.000Z",
+      "factualScore": 79,
+      "qualityScore": 74,
+      "overallScore": 77,
+      "factualVerdict": "Mostly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "153 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": -3,
+            "label": "Vague",
+            "detail": "Few names, products or figures"
+          },
+          {
+            "points": -2,
+            "label": "Dense prose",
+            "detail": "Reading ease 18 — heavy jargon"
+          }
+        ],
+        "wordsAnalyzed": 160
+      },
+      "gradient": [
+        "#22C55E",
+        "#0EA5E9"
+      ],
+      "icon": "document",
+      "image": null
+    },
+    {
+      "id": "s232251432",
+      "title": "MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes",
+      "blurb": "Training one whole-body humanoid tracking policy on a hundred thousand motions involves two time scales: pose error is local and correctable as it appears, while falls often stem from yaw or gait-phase drift begun seconds earlier. Short-window differentiable simulation gives accurate gradients but cannot see such drift, so existing methods screen the…",
+      "url": "https://arxiv.org/abs/2612.45358v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "Robotics",
+      "publishedAt": "2026-12-28T18:49:14.000Z",
+      "factualScore": 82,
+      "qualityScore": 77,
+      "overallScore": 80,
+      "factualVerdict": "Mostly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": -10,
+            "label": "Opinion language",
+            "detail": "Subjective framing (“should,” “I think,” “the truth about”)"
+          },
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "5 figures or measurements cited"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": 2,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          },
+          {
+            "points": 2,
+            "label": "Concrete event",
+            "detail": "Reports something that happened (a release, deal, filing)"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "201 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": -2,
+            "label": "Dense prose",
+            "detail": "Reading ease 28 — heavy jargon"
+          }
+        ],
+        "wordsAnalyzed": 215
+      },
+      "gradient": [
+        "#F97316",
+        "#EAB308"
+      ],
+      "icon": "robot",
+      "image": null
+    },
+    {
+      "id": "s232252393",
+      "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
+      "blurb": "We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, calibration, and inference latency on 94 days of LOBSTER data for AAPL, TSLA, and NVDA. To isolate the representation, we fix an LSTM and a Transformer classifier…",
+      "url": "https://arxiv.org/abs/2612.45357v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "Research Papers",
+      "publishedAt": "2026-12-28T18:49:10.000Z",
+      "factualScore": 94,
+      "qualityScore": 78,
+      "overallScore": 88,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "7 figures or measurements cited"
+          },
+          {
+            "points": 6,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "248 words"
+          },
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": -3,
+            "label": "Shouty formatting",
+            "detail": "All-caps words or excess punctuation"
+          },
+          {
+            "points": -2,
+            "label": "Dense prose",
+            "detail": "Reading ease 23 — heavy jargon"
+          }
+        ],
+        "wordsAnalyzed": 266
+      },
+      "gradient": [
+        "#6366F1",
+        "#14B8A6"
+      ],
+      "icon": "brain",
+      "image": null
+    },
+    {
+      "id": "s232255276",
+      "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
+      "blurb": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restricting the drafter to a local window bounds both costs but can exclude earlier passages that recur later in generation.…",
+      "url": "https://arxiv.org/abs/2612.45354v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "Research Papers",
+      "publishedAt": "2026-12-28T18:48:13.000Z",
+      "factualScore": 89,
+      "qualityScore": 84,
+      "overallScore": 87,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "8 figures or measurements cited"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": 4,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          },
+          {
+            "points": -3,
+            "label": "Speculative language",
+            "detail": "1 hedge like “could,” “reportedly,” “expected to”"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "197 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "73% unique words"
+          },
+          {
+            "points": 2,
+            "label": "Explains why",
+            "detail": "Connects cause and effect or compares alternatives"
+          },
+          {
+            "points": 1,
+            "label": "Readable",
+            "detail": "Reading ease 35"
+          }
+        ],
+        "wordsAnalyzed": 205
+      },
+      "gradient": [
+        "#6366F1",
+        "#14B8A6"
+      ],
+      "icon": "shield",
+      "image": null
+    },
+    {
+      "id": "s232259120",
+      "title": "Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles",
+      "blurb": "We address the problem of registering infrared image tiles to a high-resolution color image, without known tile positions or lens distortion. Infrared reflectography, widely used in cultural heritage imaging, reveals artists' preparatory sketches through reduced absorption and scattering of paint in the near and shortwave infrared. Comparing the…",
+      "url": "https://arxiv.org/abs/2612.45350v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "AI Safety & Policy",
+      "publishedAt": "2026-12-28T18:47:21.000Z",
+      "factualScore": 87,
+      "qualityScore": 79,
+      "overallScore": 84,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "6 figures or measurements cited"
+          },
+          {
+            "points": -5,
+            "label": "Opinion language",
+            "detail": "Subjective framing (“should,” “I think,” “the truth about”)"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": 4,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "255 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": -2,
+            "label": "Dense prose",
+            "detail": "Reading ease 16 — heavy jargon"
+          },
+          {
+            "points": 2,
+            "label": "Explains why",
+            "detail": "Connects cause and effect or compares alternatives"
+          }
+        ],
+        "wordsAnalyzed": 265
+      },
+      "gradient": [
+        "#EF4444",
+        "#7C3AED"
+      ],
+      "icon": "eye",
+      "image": null
+    },
+    {
+      "id": "s232280262",
+      "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
+      "blurb": "Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not their structure. SWWC-BNF (Six-Writings Word Coding in Backus-Naur Form) makes this structure explicit, writing each compound as a tree of operators; with its…",
+      "url": "https://arxiv.org/abs/2612.45349v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "LLMs & Chatbots",
+      "publishedAt": "2026-12-28T18:46:47.000Z",
+      "factualScore": 90,
+      "qualityScore": 84,
+      "overallScore": 88,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "13 figures or measurements cited"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": 2,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "236 words"
+          },
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 1,
+            "label": "Readable",
+            "detail": "Reading ease 42"
+          }
+        ],
+        "wordsAnalyzed": 253
+      },
+      "gradient": [
+        "#7C3AED",
+        "#22D3EE"
+      ],
+      "icon": "document",
+      "image": null
+    },
+    {
+      "id": "s232281223",
+      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+      "blurb": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with…",
+      "url": "https://arxiv.org/abs/2612.45348v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "Computer Vision",
+      "publishedAt": "2026-12-28T18:46:40.000Z",
+      "factualScore": 92,
+      "qualityScore": 80,
+      "overallScore": 87,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "6 figures or measurements cited"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": 2,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          },
+          {
+            "points": 2,
+            "label": "Concrete event",
+            "detail": "Reports something that happened (a release, deal, filing)"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "195 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 1,
+            "label": "Readable",
+            "detail": "Reading ease 48"
+          }
+        ],
+        "wordsAnalyzed": 205
+      },
+      "gradient": [
+        "#EC4899",
+        "#6366F1"
+      ],
+      "icon": "eye",
+      "image": null
+    },
+    {
+      "id": "s232286028",
+      "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+      "blurb": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, running self-improvement to completion (the full-run baseline) can yield fewer…",
+      "url": "https://arxiv.org/abs/2612.45343v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "AI News",
+      "publishedAt": "2026-12-28T18:43:47.000Z",
+      "factualScore": 94,
+      "qualityScore": 80,
+      "overallScore": 88,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "3 figures or measurements cited"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": 4,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          },
+          {
+            "points": 2,
+            "label": "Checkable artifact",
+            "detail": "Points to code, weights, a paper or data you can inspect"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "233 words"
+          },
+          {
+            "points": 4,
+            "label": "Easy to read",
+            "detail": "Reading ease 52"
+          }
+        ],
+        "wordsAnalyzed": 238
+      },
+      "gradient": [
+        "#14B8A6",
+        "#22D3EE"
+      ],
+      "icon": "globe",
+      "image": null
+    },
+    {
+      "id": "s232286989",
+      "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
+      "blurb": "Long-context modeling is a core capability of large language models. Continued pretraining on long-context data is a standard approach for extending model context windows. Effective long-context extension requires data with strong long-range dependencies, but simply increasing the length of training sequences does not reliably improve long-context…",
+      "url": "https://arxiv.org/abs/2612.45342v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "LLMs & Chatbots",
+      "publishedAt": "2026-12-28T18:43:22.000Z",
+      "factualScore": 83,
+      "qualityScore": 74,
+      "overallScore": 79,
+      "factualVerdict": "Mostly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          },
+          {
+            "points": 2,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          },
+          {
+            "points": 2,
+            "label": "Checkable artifact",
+            "detail": "Points to code, weights, a paper or data you can inspect"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "194 words"
+          },
+          {
+            "points": -5,
+            "label": "Very hard to read",
+            "detail": "Reading ease 7"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          }
+        ],
+        "wordsAnalyzed": 202
+      },
+      "gradient": [
+        "#7C3AED",
+        "#22D3EE"
+      ],
+      "icon": "document",
+      "image": null
+    },
+    {
+      "id": "s232287950",
+      "title": "VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos",
+      "blurb": "We present VAMANA4D, a feed-forward 4D Gaussian splatting method that converts an unposed casual video into a compact representation averaging 4.3MB (16Mbps). Existing methods face a trade-off. Per-scene optimization produces high-quality results but takes several minutes to hours, while feed-forward methods are fast but produce large representations that…",
+      "url": "https://arxiv.org/abs/2612.45341v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "Research Papers",
+      "publishedAt": "2026-12-28T18:40:53.000Z",
+      "factualScore": 91,
+      "qualityScore": 82,
+      "overallScore": 87,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": 3,
+            "label": "Some numbers",
+            "detail": "2 figures cited"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "157 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "75% unique words"
+          },
+          {
+            "points": 1,
+            "label": "Readable",
+            "detail": "Reading ease 31"
+          }
+        ],
+        "wordsAnalyzed": 165
+      },
+      "gradient": [
+        "#6366F1",
+        "#14B8A6"
+      ],
+      "icon": "eye",
+      "image": null
+    },
+    {
+      "id": "s232311975",
+      "title": "When a Phonological Deficit Becomes Dyslexia: Grain Size as Cost Minimization Across Orthographies",
+      "blurb": "The same phonological deficit may lead to dyslexia in one writing system but not another. The granularity-and-transparency hypothesis predicts this from the size of written units and how consistently they map to sounds. We formalize this account as a cost readers minimize by choosing a grain size, the unit size used to pronounce every word. A grain's cost…",
+      "url": "https://arxiv.org/abs/2612.45337v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "Industry & Business",
+      "publishedAt": "2026-12-28T18:37:24.000Z",
+      "factualScore": 81,
+      "qualityScore": 82,
+      "overallScore": 81,
+      "factualVerdict": "Mostly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          },
+          {
+            "points": 2,
+            "label": "Concrete event",
+            "detail": "Reports something that happened (a release, deal, filing)"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "308 words"
+          },
+          {
+            "points": 4,
+            "label": "Easy to read",
+            "detail": "Reading ease 57"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": -3,
+            "label": "Vague",
+            "detail": "Few names, products or figures"
+          },
+          {
+            "points": 2,
+            "label": "Explains why",
+            "detail": "Connects cause and effect or compares alternatives"
+          }
+        ],
+        "wordsAnalyzed": 321
+      },
+      "gradient": [
+        "#0EA5E9",
+        "#A855F7"
+      ],
+      "icon": "rocket",
+      "image": null
+    },
+    {
+      "id": "s232313897",
+      "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
+      "blurb": "Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to answer a question make hard decisions on each perception, discarding its uncertainty, while methods that keep perceptions uncertain follow a fixed evidence…",
+      "url": "https://arxiv.org/abs/2612.45335v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "LLMs & Chatbots",
+      "publishedAt": "2026-12-28T18:35:53.000Z",
+      "factualScore": 94,
+      "qualityScore": 77,
+      "overallScore": 87,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "5 figures or measurements cited"
+          },
+          {
+            "points": 6,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "181 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": -2,
+            "label": "Dense prose",
+            "detail": "Reading ease 26 — heavy jargon"
+          }
+        ],
+        "wordsAnalyzed": 189
+      },
+      "gradient": [
+        "#7C3AED",
+        "#22D3EE"
+      ],
+      "icon": "brain",
+      "image": null
+    },
+    {
+      "id": "s232339844",
+      "title": "Low-Data Visual Adaptation with Strong Full Fine-Tuning and Ensembling Baselines",
+      "blurb": "Vision foundation models adapted using parameter-efficient fine-tuning (PEFT) have been reported to outperform conventional full fine-tuning (FFT) baselines on low-data benchmarks such as VTAB-1K. This has been attributed to overfitting caused by tuning all parameters of a model on limited data, a problem thought to be avoided by PEFT's restriction on…",
+      "url": "https://arxiv.org/abs/2612.45329v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "Research Papers",
+      "publishedAt": "2026-12-28T18:34:11.000Z",
+      "factualScore": 96,
+      "qualityScore": 77,
+      "overallScore": 88,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "6 figures or measurements cited"
+          },
+          {
+            "points": 6,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": 2,
+            "label": "Concrete event",
+            "detail": "Reports something that happened (a release, deal, filing)"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "183 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": -2,
+            "label": "Dense prose",
+            "detail": "Reading ease 28 — heavy jargon"
+          }
+        ],
+        "wordsAnalyzed": 193
+      },
+      "gradient": [
+        "#6366F1",
+        "#14B8A6"
+      ],
+      "icon": "eye",
+      "image": null
+    },
+    {
+      "id": "s232340805",
+      "title": "AcceleGrad#: Adaptive Geometry-Aware Acceleration",
+      "blurb": "Modern neural-network optimizers occupy a three-way design space: online adaptivity, architecture-aware geometry, and acceleration. We introduce AcceleGrad#, an accelerated linear-coupling template that couples an adaptive anchor with a norm-induced sharp, mirror, or linear-minimization geometry branch. The scalar-anchor specialization recovers the…",
+      "url": "https://arxiv.org/abs/2612.45328v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "LLMs & Chatbots",
+      "publishedAt": "2026-12-28T18:34:09.000Z",
+      "factualScore": 88,
+      "qualityScore": 73,
+      "overallScore": 82,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "6 figures or measurements cited"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "123 words"
+          },
+          {
+            "points": -5,
+            "label": "Very hard to read",
+            "detail": "Reading ease -6"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "76% unique words"
+          }
+        ],
+        "wordsAnalyzed": 127
+      },
+      "gradient": [
+        "#7C3AED",
+        "#22D3EE"
+      ],
+      "icon": "brain",
+      "image": null
+    },
+    {
+      "id": "s232346571",
+      "title": "CoDiet: What went wrong? A methodological retrospective",
+      "blurb": "CoDiet undertook to develop causal models from its initial study and use them to guide personalised nutrition. A search through 28 December 2026 found no paper identifying the effect of a specified dietary change on a biological or disease endpoint from the observational pilot. The project's own reports explain the failure. The investigators fitted…",
+      "url": "https://arxiv.org/abs/2612.45322v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "Research Papers",
+      "publishedAt": "2026-12-28T18:32:30.000Z",
+      "factualScore": 82,
+      "qualityScore": 79,
+      "overallScore": 81,
+      "factualVerdict": "Mostly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "4 figures or measurements cited"
+          },
+          {
+            "points": -5,
+            "label": "Opinion language",
+            "detail": "Subjective framing (“should,” “I think,” “the truth about”)"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": -3,
+            "label": "Speculative language",
+            "detail": "1 hedge like “could,” “reportedly,” “expected to”"
+          },
+          {
+            "points": 2,
+            "label": "Checkable artifact",
+            "detail": "Points to code, weights, a paper or data you can inspect"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "184 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": -2,
+            "label": "Dense prose",
+            "detail": "Reading ease 23 — heavy jargon"
+          },
+          {
+            "points": 2,
+            "label": "Varied wording",
+            "detail": "77% unique words"
+          }
+        ],
+        "wordsAnalyzed": 191
+      },
+      "gradient": [
+        "#6366F1",
+        "#14B8A6"
+      ],
+      "icon": "document",
+      "image": null
+    },
+    {
+      "id": "s232370596",
+      "title": "ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation",
+      "blurb": "Learning manipulation policies that generalize across objects and environments requires diverse interaction data at scale. Real-world data collection is costly due to the substantial robot time, skilled labor, and repeated scene setup involved. Simulation offers a scalable alternative through the reuse and reconfiguration of virtual environments, but…",
+      "url": "https://arxiv.org/abs/2612.45318v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "Robotics",
+      "publishedAt": "2026-12-28T18:29:30.000Z",
+      "factualScore": 92,
+      "qualityScore": 76,
+      "overallScore": 86,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "5 figures or measurements cited"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": 2,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          },
+          {
+            "points": 2,
+            "label": "Checkable artifact",
+            "detail": "Points to code, weights, a paper or data you can inspect"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "206 words"
+          },
+          {
+            "points": -5,
+            "label": "Very hard to read",
+            "detail": "Reading ease 10"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 2,
+            "label": "Explains why",
+            "detail": "Connects cause and effect or compares alternatives"
+          }
+        ],
+        "wordsAnalyzed": 216
+      },
+      "gradient": [
+        "#F97316",
+        "#EAB308"
+      ],
+      "icon": "robot",
+      "image": null
+    },
+    {
+      "id": "s232371557",
+      "title": "$η_0$-RL Towards General Embodied Intelligence",
+      "blurb": "Building embodied agents that generalize reliably across tasks, environments, and robots has long centered on specialist policies trained from robot demonstrations. Recent frontier multimodal agents point to a complementary paradigm: treating physical manipulation as a native agentic domain solved through perception, code, and tools, so that embodied…",
+      "url": "https://arxiv.org/abs/2612.45317v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "Robotics",
+      "publishedAt": "2026-12-28T18:29:10.000Z",
+      "factualScore": 88,
+      "qualityScore": 75,
+      "overallScore": 83,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "4 figures or measurements cited"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "157 words"
+          },
+          {
+            "points": -5,
+            "label": "Very hard to read",
+            "detail": "Reading ease -6"
+          },
+          {
+            "points": 4,
+            "label": "Explains why",
+            "detail": "Connects cause and effect or compares alternatives"
+          }
+        ],
+        "wordsAnalyzed": 162
+      },
+      "gradient": [
+        "#F97316",
+        "#EAB308"
+      ],
+      "icon": "brain",
+      "image": null
+    },
+    {
+      "id": "s232372518",
+      "title": "Nearly Minimax Optimal Reinforcement Learning for Two-Player Zero-Sum Linear Markov Games",
+      "blurb": "We study online reinforcement learning in episodic two-player zero-sum Markov games with linear function approximation, where the transition kernel and the reward function are linear in a known $d$-dimensional feature map. For $K$ episodes of horizon $H$, the best known computationally efficient algorithm has $\\tilde{O}(d^{3/2}H^2\\sqrt{K})$ regret, which…",
+      "url": "https://arxiv.org/abs/2612.45316v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "Research Papers",
+      "publishedAt": "2026-12-28T18:27:41.000Z",
+      "factualScore": 88,
+      "qualityScore": 79,
+      "overallScore": 84,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "6 figures or measurements cited"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "244 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": -2,
+            "label": "Dense prose",
+            "detail": "Reading ease 22 — heavy jargon"
+          },
+          {
+            "points": 2,
+            "label": "Explains why",
+            "detail": "Connects cause and effect or compares alternatives"
+          }
+        ],
+        "wordsAnalyzed": 255
+      },
+      "gradient": [
+        "#6366F1",
+        "#14B8A6"
+      ],
+      "icon": "document",
+      "image": null
+    },
+    {
+      "id": "s232373479",
+      "title": "Hybrid Reinforcement Learning and Planning for Whole-Body Contact-Rich Manipulation",
+      "blurb": "Whole-body contact-rich manipulation, in which a robot interacts with an object through multiple contacts along its links, involves intermittent contacts that are difficult to reason about explicitly, making reinforcement learning (RL) a promising approach. However, before and in-between contacts, the robot must often perform contact-free motions around…",
+      "url": "https://arxiv.org/abs/2612.45315v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "Robotics",
+      "publishedAt": "2026-12-28T18:27:09.000Z",
+      "factualScore": 76,
+      "qualityScore": 80,
+      "overallScore": 78,
+      "factualVerdict": "Mostly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": -5,
+            "label": "Opinion language",
+            "detail": "Subjective framing (“should,” “I think,” “the truth about”)"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          },
+          {
+            "points": 2,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "198 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 1,
+            "label": "Readable",
+            "detail": "Reading ease 32"
+          }
+        ],
+        "wordsAnalyzed": 207
+      },
+      "gradient": [
+        "#F97316",
+        "#EAB308"
+      ],
+      "icon": "robot",
+      "image": null
+    },
+    {
+      "id": "s232402309",
+      "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+      "blurb": "LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spontaneous overreach. Policy guards may rely on evidence selected by the agent itself. When this evidence is incomplete or selectively surfaced, even correctly…",
+      "url": "https://arxiv.org/abs/2612.45306v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "LLMs & Chatbots",
+      "publishedAt": "2026-12-28T18:23:32.000Z",
+      "factualScore": 90,
+      "qualityScore": 74,
+      "overallScore": 84,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "11 figures or measurements cited"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": 2,
+            "label": "Concrete event",
+            "detail": "Reports something that happened (a release, deal, filing)"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "242 words"
+          },
+          {
+            "points": -5,
+            "label": "Very hard to read",
+            "detail": "Reading ease -1"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          }
+        ],
+        "wordsAnalyzed": 254
+      },
+      "gradient": [
+        "#7C3AED",
+        "#22D3EE"
+      ],
+      "icon": "shield",
+      "image": null
+    },
+    {
+      "id": "s232405192",
+      "title": "Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models",
+      "blurb": "In multi-hop question answering, an agent must combine facts from different passages to answer a user's question. As the agent builds a world model from these passages, its predictions can influence which facts it records. Greater agreement between predictions and recorded facts may therefore reflect better anticipation or more selective evidence…",
+      "url": "https://arxiv.org/abs/2612.45303v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "LLMs & Chatbots",
+      "publishedAt": "2026-12-28T18:23:00.000Z",
+      "factualScore": 85,
+      "qualityScore": 80,
+      "overallScore": 83,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "4 figures or measurements cited"
+          },
+          {
+            "points": -5,
+            "label": "Opinion language",
+            "detail": "Subjective framing (“should,” “I think,” “the truth about”)"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": 2,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "286 words"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": 1,
+            "label": "Readable",
+            "detail": "Reading ease 44"
+          }
+        ],
+        "wordsAnalyzed": 300
+      },
+      "gradient": [
+        "#7C3AED",
+        "#22D3EE"
+      ],
+      "icon": "rocket",
+      "image": null
+    },
+    {
+      "id": "s232408075",
+      "title": "FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines",
+      "blurb": "Testing a local edit to a scheduler, memory pool, or GPU kernel on a serving engine costs minutes of cold restarts as workers reload unchanged weights and recapture CUDA graphs. Without a queueing model, coding agents waste GPU trials, while serial host work leaves GPUs underutilized; live patching risks stale graph replay, and replacing the engine breaks…",
+      "url": "https://arxiv.org/abs/2612.45300v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "LLMs & Chatbots",
+      "publishedAt": "2026-12-28T18:20:44.000Z",
+      "factualScore": 94,
+      "qualityScore": 81,
+      "overallScore": 89,
+      "factualVerdict": "Strongly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": 6,
+            "label": "Hard numbers",
+            "detail": "25 figures or measurements cited"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": 4,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          },
+          {
+            "points": 2,
+            "label": "Checkable artifact",
+            "detail": "Points to code, weights, a paper or data you can inspect"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "275 words"
+          },
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          },
+          {
+            "points": -2,
+            "label": "Dense prose",
+            "detail": "Reading ease 29 — heavy jargon"
+          }
+        ],
+        "wordsAnalyzed": 286
+      },
+      "gradient": [
+        "#7C3AED",
+        "#22D3EE"
+      ],
+      "icon": "eye",
+      "image": null
+    },
+    {
+      "id": "s233058672",
+      "title": "Comparative Performance Analysis of Classical and AI-Based Launch Adapter Ring Detection for Robotic On-Orbit Servicing",
+      "blurb": "The Launch Adapter Ring (LAR) is a structural landmark that serves as a grasping interface and a distinct visual feature. Accurate and real-time detection of LAR is crucial for a successful robotic on-orbit servicing (OOS) mission. This paper conducts a comparative analysis of a classical computer vision (CV) approach vs a deep learning (DL)-based approach…",
+      "url": "https://arxiv.org/abs/2612.45295v1",
+      "sourceName": "arXiv",
+      "sourceType": "paper",
+      "category": "Robotics",
+      "publishedAt": "2026-12-28T18:17:19.000Z",
+      "factualScore": 83,
+      "qualityScore": 78,
+      "overallScore": 81,
+      "factualVerdict": "Mostly factual",
+      "confidence": "High",
+      "scoring": {
+        "version": 3,
+        "sourceLabel": "Research preprint",
+        "factualStart": 80,
+        "qualityStart": 70,
+        "factual": [
+          {
+            "points": 6,
+            "label": "Primary source",
+            "detail": "Comes straight from the people who did the work"
+          },
+          {
+            "points": -4,
+            "label": "Not yet peer-reviewed",
+            "detail": "arXiv preprints are posted before formal review"
+          },
+          {
+            "points": -3,
+            "label": "No figures",
+            "detail": "No numbers or measurements to check"
+          },
+          {
+            "points": 2,
+            "label": "Measured results",
+            "detail": "Refers to benchmarks, datasets or evaluations"
+          },
+          {
+            "points": 2,
+            "label": "Checkable artifact",
+            "detail": "Points to code, weights, a paper or data you can inspect"
+          }
+        ],
+        "quality": [
+          {
+            "points": 6,
+            "label": "In-depth summary",
+            "detail": "130 words"
+          },
+          {
+            "points": -5,
+            "label": "Very hard to read",
+            "detail": "Reading ease 14"
+          },
+          {
+            "points": 4,
+            "label": "Specific",
+            "detail": "Names people, products and figures"
+          },
+          {
+            "points": 3,
+            "label": "Clear headline",
+            "detail": "Well-sized and descriptive"
+          }
+        ],
+        "wordsAnalyzed": 145
+      },
+      "gradient": [
+        "#F97316",
+        "#EAB308"
+      ],
+      "icon": "brain",
+      "image": null
     },
     {
       "id": "s1762347836",
@@ -929,7 +3727,7 @@
         "#22D3EE"
       ],
       "icon": "code",
-      "image": null
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-99288-2-scaled.png"
     },
     {
       "id": "s1440488400",
@@ -991,7 +3789,7 @@
         "#22D3EE"
       ],
       "icon": "brain",
-      "image": null
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-99288-1-scaled.png"
     },
     {
       "id": "s1398320512",
@@ -21651,2589 +24449,6 @@
         "#22D3EE"
       ],
       "icon": "shield",
-      "image": null
-    },
-    {
-      "id": "s1891942638",
-      "title": "CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination",
-      "blurb": "Generating multi-person motion requires modeling both individual behavior and group-level social coordination. Existing methods either compose pairwise interactions, limiting global coordination, or jointly generate full-body motion, increasing complexity with group size. Our key insight is that social coordination can be modeled jointly in a compact,…",
-      "url": "https://arxiv.org/abs/2612.29413v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "Computer Vision",
-      "publishedAt": "2026-12-17T18:56:38.000Z",
-      "factualScore": 89,
-      "qualityScore": 74,
-      "overallScore": 83,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 3,
-            "label": "Some numbers",
-            "detail": "2 figures cited"
-          },
-          {
-            "points": 2,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "205 words"
-          },
-          {
-            "points": -5,
-            "label": "Very hard to read",
-            "detail": "Reading ease 1"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          }
-        ],
-        "wordsAnalyzed": 214
-      },
-      "gradient": [
-        "#EC4899",
-        "#6366F1"
-      ],
-      "icon": "eye",
-      "image": null
-    },
-    {
-      "id": "s1891944560",
-      "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
-      "blurb": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theoretic framework for quantifying observability in offline robot demonstrations,…",
-      "url": "https://arxiv.org/abs/2612.29411v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "Robotics",
-      "publishedAt": "2026-12-17T18:56:28.000Z",
-      "factualScore": 87,
-      "qualityScore": 74,
-      "overallScore": 82,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 3,
-            "label": "Some numbers",
-            "detail": "2 figures cited"
-          },
-          {
-            "points": 2,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "175 words"
-          },
-          {
-            "points": -5,
-            "label": "Very hard to read",
-            "detail": "Reading ease -2"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          }
-        ],
-        "wordsAnalyzed": 186
-      },
-      "gradient": [
-        "#F97316",
-        "#EAB308"
-      ],
-      "icon": "robot",
-      "image": null
-    },
-    {
-      "id": "s1891945521",
-      "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
-      "blurb": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem. The task of evaluating attribution quality, or faithfulness to the source text, goes beyond the traditional idea of…",
-      "url": "https://arxiv.org/abs/2612.29410v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-12-17T18:55:38.000Z",
-      "factualScore": 80,
-      "qualityScore": 77,
-      "overallScore": 79,
-      "factualVerdict": "Mostly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          },
-          {
-            "points": -5,
-            "label": "Opinion language",
-            "detail": "Subjective framing (“should,” “I think,” “the truth about”)"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "206 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": -2,
-            "label": "Dense prose",
-            "detail": "Reading ease 25 — heavy jargon"
-          }
-        ],
-        "wordsAnalyzed": 214
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "shield",
-      "image": null
-    },
-    {
-      "id": "s1891967624",
-      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-      "blurb": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision…",
-      "url": "https://arxiv.org/abs/2612.29408v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-12-17T18:54:49.000Z",
-      "factualScore": 87,
-      "qualityScore": 83,
-      "overallScore": 85,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "7 figures or measurements cited"
-          },
-          {
-            "points": -5,
-            "label": "Question headline",
-            "detail": "Headlines posed as questions usually signal speculation"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 4,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "197 words"
-          },
-          {
-            "points": 4,
-            "label": "Specific",
-            "detail": "Names people, products and figures"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": -2,
-            "label": "Dense prose",
-            "detail": "Reading ease 16 — heavy jargon"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "74% unique words"
-          }
-        ],
-        "wordsAnalyzed": 206
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "eye",
-      "image": null
-    },
-    {
-      "id": "s1891970507",
-      "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
-      "blurb": "Front-door adjustment identifies causal effects from observational data even when the treatment and the outcome share unobserved confounders. Pearl's front-door criterion gives sufficient, but not necessary, graphical conditions for the validity of the front-door formula. Recently, Wu and Robeva proposed a generalized front-door criterion that admits…",
-      "url": "https://arxiv.org/abs/2612.29405v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "Research Papers",
-      "publishedAt": "2026-12-17T18:54:10.000Z",
-      "factualScore": 79,
-      "qualityScore": 77,
-      "overallScore": 78,
-      "factualVerdict": "Mostly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "272 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": -2,
-            "label": "Dense prose",
-            "detail": "Reading ease 30 — heavy jargon"
-          }
-        ],
-        "wordsAnalyzed": 283
-      },
-      "gradient": [
-        "#6366F1",
-        "#14B8A6"
-      ],
-      "icon": "document",
-      "image": null
-    },
-    {
-      "id": "s1891972429",
-      "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
-      "blurb": "Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorrect, this number can reward a verifier that reads no reasoning but knows where a step sits in a solution. Pooled over several corpora, it also…",
-      "url": "https://arxiv.org/abs/2612.29403v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "Industry & Business",
-      "publishedAt": "2026-12-17T18:53:52.000Z",
-      "factualScore": 85,
-      "qualityScore": 85,
-      "overallScore": 85,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "14 figures or measurements cited"
-          },
-          {
-            "points": -5,
-            "label": "Question headline",
-            "detail": "Headlines posed as questions usually signal speculation"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "277 words"
-          },
-          {
-            "points": 4,
-            "label": "Easy to read",
-            "detail": "Reading ease 52"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 2,
-            "label": "Explains why",
-            "detail": "Connects cause and effect or compares alternatives"
-          }
-        ],
-        "wordsAnalyzed": 287
-      },
-      "gradient": [
-        "#0EA5E9",
-        "#A855F7"
-      ],
-      "icon": "brain",
-      "image": null
-    },
-    {
-      "id": "s1892622065",
-      "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
-      "blurb": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under free generation and the intervention changes what the chain implies. Neither…",
-      "url": "https://arxiv.org/abs/2612.29399v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "Research Papers",
-      "publishedAt": "2026-12-17T18:52:22.000Z",
-      "factualScore": 94,
-      "qualityScore": 80,
-      "overallScore": 88,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "20 figures or measurements cited"
-          },
-          {
-            "points": 6,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "294 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 1,
-            "label": "Readable",
-            "detail": "Reading ease 48"
-          }
-        ],
-        "wordsAnalyzed": 301
-      },
-      "gradient": [
-        "#6366F1",
-        "#14B8A6"
-      ],
-      "icon": "brain",
-      "image": null
-    },
-    {
-      "id": "s1892623026",
-      "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
-      "blurb": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine…",
-      "url": "https://arxiv.org/abs/2612.29398v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "Robotics",
-      "publishedAt": "2026-12-17T18:52:19.000Z",
-      "factualScore": 90,
-      "qualityScore": 77,
-      "overallScore": 85,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "3 figures or measurements cited"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 2,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "307 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": -3,
-            "label": "Vague",
-            "detail": "Few names, products or figures"
-          },
-          {
-            "points": 1,
-            "label": "Readable",
-            "detail": "Reading ease 46"
-          }
-        ],
-        "wordsAnalyzed": 315
-      },
-      "gradient": [
-        "#F97316",
-        "#EAB308"
-      ],
-      "icon": "robot",
-      "image": null
-    },
-    {
-      "id": "s1892623987",
-      "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
-      "blurb": "Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. However, group-based RL algorithms such as GRPO generate and optimize multiple trajectories sharing the same visual prompts, incurring substantial computational…",
-      "url": "https://arxiv.org/abs/2612.29397v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-12-17T18:52:00.000Z",
-      "factualScore": 96,
-      "qualityScore": 76,
-      "overallScore": 88,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "4 figures or measurements cited"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 4,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          },
-          {
-            "points": 2,
-            "label": "Checkable artifact",
-            "detail": "Points to code, weights, a paper or data you can inspect"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "152 words"
-          },
-          {
-            "points": -5,
-            "label": "Very hard to read",
-            "detail": "Reading ease -1"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "75% unique words"
-          }
-        ],
-        "wordsAnalyzed": 161
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "eye",
-      "image": null
-    },
-    {
-      "id": "s1892625909",
-      "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
-      "blurb": "Agentic AI acts autonomously in the world on behalf of users, and thus raises principal-agent problems, which the legal system addresses through duties of loyalty and care. Corresponding proposals to govern agentic AI work only if loyalty and care can be verified by an external auditor. We ask under what conditions an external verifier can determine that…",
-      "url": "https://arxiv.org/abs/2612.29395v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-12-17T18:51:12.000Z",
-      "factualScore": 76,
-      "qualityScore": 80,
-      "overallScore": 78,
-      "factualVerdict": "Mostly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": -5,
-            "label": "Opinion language",
-            "detail": "Subjective framing (“should,” “I think,” “the truth about”)"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "176 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 1,
-            "label": "Readable",
-            "detail": "Reading ease 31"
-          }
-        ],
-        "wordsAnalyzed": 186
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "rocket",
-      "image": null
-    },
-    {
-      "id": "s1892627831",
-      "title": "Benchmarking Embodied Fluid Intelligence",
-      "blurb": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person…",
-      "url": "https://arxiv.org/abs/2612.29393v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-12-17T18:51:00.000Z",
-      "factualScore": 87,
-      "qualityScore": 74,
-      "overallScore": 82,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "7 figures or measurements cited"
-          },
-          {
-            "points": -5,
-            "label": "Opinion language",
-            "detail": "Subjective framing (“should,” “I think,” “the truth about”)"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 2,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "165 words"
-          },
-          {
-            "points": -2,
-            "label": "Dense prose",
-            "detail": "Reading ease 25 — heavy jargon"
-          }
-        ],
-        "wordsAnalyzed": 169
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "eye",
-      "image": null
-    },
-    {
-      "id": "s1892629753",
-      "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
-      "blurb": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding. Softmax attention has the form of the Boltzmann distribution and…",
-      "url": "https://arxiv.org/abs/2612.29391v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-12-17T18:50:48.000Z",
-      "factualScore": 92,
-      "qualityScore": 77,
-      "overallScore": 86,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "32 figures or measurements cited"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 4,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "233 words"
-          },
-          {
-            "points": -5,
-            "label": "Very hard to read",
-            "detail": "Reading ease 5"
-          },
-          {
-            "points": 4,
-            "label": "Specific",
-            "detail": "Names people, products and figures"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": -3,
-            "label": "Run-on sentences",
-            "detail": "39 words per sentence on average"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "78% unique words"
-          }
-        ],
-        "wordsAnalyzed": 243
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "chip",
-      "image": null
-    },
-    {
-      "id": "s1892630714",
-      "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
-      "blurb": "Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine's cache-disabled (all-miss) throughput, steady-state service requires high KV-cache hit rates. On SGLang and vLLM under FCFS scheduling above this rate, a 1-minute surge of 200 sessions triggered persistent KV-cache thrashing…",
-      "url": "https://arxiv.org/abs/2612.29390v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-12-17T18:50:32.000Z",
-      "factualScore": 90,
-      "qualityScore": 84,
-      "overallScore": 88,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "37 figures or measurements cited"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 2,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "288 words"
-          },
-          {
-            "points": 4,
-            "label": "Specific",
-            "detail": "Names people, products and figures"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 1,
-            "label": "Readable",
-            "detail": "Reading ease 48"
-          }
-        ],
-        "wordsAnalyzed": 299
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "chip",
-      "image": null
-    },
-    {
-      "id": "s1892654739",
-      "title": "LatentSurflo: Generative Model of Consistent 3D Surface Flows",
-      "blurb": "We introduce LatentSurflo, a feed-forward model that reconstructs complete and sharp 3D scenes, unseen parts included, from one or more unposed images. LatentSurflo models a distribution over surface distributions via two coupled flow-matching models. First, conditioned on the input images, a latent flow generates a scene latent describing one coherent,…",
-      "url": "https://arxiv.org/abs/2612.29386v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "Research Papers",
-      "publishedAt": "2026-12-17T18:50:09.000Z",
-      "factualScore": 91,
-      "qualityScore": 79,
-      "overallScore": 86,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 3,
-            "label": "Some numbers",
-            "detail": "2 figures cited"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "137 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": -2,
-            "label": "Dense prose",
-            "detail": "Reading ease 27 — heavy jargon"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "74% unique words"
-          }
-        ],
-        "wordsAnalyzed": 145
-      },
-      "gradient": [
-        "#6366F1",
-        "#14B8A6"
-      ],
-      "icon": "document",
-      "image": null
-    },
-    {
-      "id": "s1892655700",
-      "title": "Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint",
-      "blurb": "Deep one-class classification (DOCC) maps normal samples toward a fixed center, yet at test time it must distinguish unseen normal and anomalous inputs. How DOCC training shapes representations of inputs that never appear in the training objective remains poorly understood. We study the training dynamics of DOCC under gradient descent and derive a…",
-      "url": "https://arxiv.org/abs/2612.29385v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "Research Papers",
-      "publishedAt": "2026-12-17T18:50:02.000Z",
-      "factualScore": 74,
-      "qualityScore": 74,
-      "overallScore": 74,
-      "factualVerdict": "Mostly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": -5,
-            "label": "Opinion language",
-            "detail": "Subjective framing (“should,” “I think,” “the truth about”)"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "183 words"
-          },
-          {
-            "points": -5,
-            "label": "Very hard to read",
-            "detail": "Reading ease 11"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          }
-        ],
-        "wordsAnalyzed": 190
-      },
-      "gradient": [
-        "#6366F1",
-        "#14B8A6"
-      ],
-      "icon": "eye",
-      "image": null
-    },
-    {
-      "id": "s1892656661",
-      "title": "Self-Induced Livelock in LLM Agent Harnesses",
-      "blurb": "A coding agent can read the right files yet never see them together. Its harness calls the language model and runs its tools. To shorten the conversation, the harness replaces older messages with a summary. This compaction can discard a file the model needs. Reading it again can trigger another compaction that discards a different file. We replaced the…",
-      "url": "https://arxiv.org/abs/2612.29384v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-12-17T18:49:50.000Z",
-      "factualScore": 92,
-      "qualityScore": 83,
-      "overallScore": 88,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "16 figures or measurements cited"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 2,
-            "label": "Checkable artifact",
-            "detail": "Points to code, weights, a paper or data you can inspect"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "326 words"
-          },
-          {
-            "points": 4,
-            "label": "Easy to read",
-            "detail": "Reading ease 74"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          }
-        ],
-        "wordsAnalyzed": 332
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "rocket",
-      "image": null
-    },
-    {
-      "id": "s1892685491",
-      "title": "WAMology: What Matters in World Action Modeling",
-      "blurb": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of…",
-      "url": "https://arxiv.org/abs/2612.29375v1",
-      "sourceName": "arXiv",
-      "sourceType": "paper",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-12-17T18:47:30.000Z",
-      "factualScore": 92,
-      "qualityScore": 82,
-      "overallScore": 88,
-      "factualVerdict": "Strongly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Research preprint",
-        "factualStart": 80,
-        "qualityStart": 70,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "8 figures or measurements cited"
-          },
-          {
-            "points": -4,
-            "label": "Not yet peer-reviewed",
-            "detail": "arXiv preprints are posted before formal review"
-          },
-          {
-            "points": 4,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          }
-        ],
-        "quality": [
-          {
-            "points": 6,
-            "label": "In-depth summary",
-            "detail": "277 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 2,
-            "label": "Explains why",
-            "detail": "Connects cause and effect or compares alternatives"
-          },
-          {
-            "points": 1,
-            "label": "Readable",
-            "detail": "Reading ease 30"
-          }
-        ],
-        "wordsAnalyzed": 284
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "robot",
-      "image": null
-    },
-    {
-      "id": "s1980133100",
-      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "blurb": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "journalism",
-      "category": "AI News",
-      "publishedAt": "2026-12-17T18:29:37.000Z",
-      "factualScore": 77,
-      "qualityScore": 70,
-      "overallScore": 74,
-      "factualVerdict": "Mostly factual",
-      "confidence": "Medium",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Tech journalism",
-        "factualStart": 70,
-        "qualityStart": 66,
-        "factual": [
-          {
-            "points": 3,
-            "label": "Some numbers",
-            "detail": "1 figure cited"
-          },
-          {
-            "points": 2,
-            "label": "Checkable artifact",
-            "detail": "Points to code, weights, a paper or data you can inspect"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": 4,
-            "label": "Specific",
-            "detail": "Names people, products and figures"
-          },
-          {
-            "points": -3,
-            "label": "Brief summary",
-            "detail": "Only 30 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": -2,
-            "label": "Dense prose",
-            "detail": "Reading ease 30 — heavy jargon"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "93% unique words"
-          }
-        ],
-        "wordsAnalyzed": 42
-      },
-      "gradient": [
-        "#14B8A6",
-        "#22D3EE"
-      ],
-      "icon": "globe",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800"
-    },
-    {
-      "id": "s2095804118",
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "blurb": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "journalism",
-      "category": "AI News",
-      "publishedAt": "2026-12-17T18:09:35.000Z",
-      "factualScore": 67,
-      "qualityScore": 70,
-      "overallScore": 68,
-      "factualVerdict": "Mixed",
-      "confidence": "Medium",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Tech journalism",
-        "factualStart": 70,
-        "qualityStart": 66,
-        "factual": [
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          }
-        ],
-        "quality": [
-          {
-            "points": 4,
-            "label": "Easy to read",
-            "detail": "Reading ease 56"
-          },
-          {
-            "points": -3,
-            "label": "Brief summary",
-            "detail": "Only 24 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          }
-        ],
-        "wordsAnalyzed": 34
-      },
-      "gradient": [
-        "#14B8A6",
-        "#22D3EE"
-      ],
-      "icon": "globe",
-      "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200"
-    },
-    {
-      "id": "s1902589023",
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "blurb": "The same model powering Muse's voice interactions is now available to developers.",
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "journalism",
-      "category": "AI News",
-      "publishedAt": "2026-12-17T18:00:31.000Z",
-      "factualScore": 63,
-      "qualityScore": 61,
-      "overallScore": 62,
-      "factualVerdict": "Mixed",
-      "confidence": "Low",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Tech journalism",
-        "factualStart": 70,
-        "qualityStart": 66,
-        "factual": [
-          {
-            "points": -4,
-            "label": "Too little text",
-            "detail": "Not enough detail to support the claims"
-          },
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          }
-        ],
-        "quality": [
-          {
-            "points": -8,
-            "label": "Very thin summary",
-            "detail": "Only 12 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          }
-        ],
-        "wordsAnalyzed": 22
-      },
-      "gradient": [
-        "#14B8A6",
-        "#22D3EE"
-      ],
-      "icon": "globe",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
-    },
-    {
-      "id": "s571945846",
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "blurb": "Claude can also now live translate a conversation with another person.",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "journalism",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-12-17T18:00:08.000Z",
-      "factualScore": 63,
-      "qualityScore": 58,
-      "overallScore": 61,
-      "factualVerdict": "Mixed",
-      "confidence": "Low",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Tech journalism",
-        "factualStart": 70,
-        "qualityStart": 66,
-        "factual": [
-          {
-            "points": -4,
-            "label": "Too little text",
-            "detail": "Not enough detail to support the claims"
-          },
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          }
-        ],
-        "quality": [
-          {
-            "points": -8,
-            "label": "Very thin summary",
-            "detail": "Only 11 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": -3,
-            "label": "Vague",
-            "detail": "Few names, products or figures"
-          }
-        ],
-        "wordsAnalyzed": 23
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "brain",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675"
-    },
-    {
-      "id": "s331977194",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "blurb": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "sourceName": "Hugging Face",
-      "sourceType": "opensource",
-      "category": "AI News",
-      "publishedAt": "2026-12-17T17:52:43.000Z",
-      "factualScore": 77,
-      "qualityScore": 55,
-      "overallScore": 68,
-      "factualVerdict": "Mostly factual",
-      "confidence": "Low",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Open-source project",
-        "factualStart": 72,
-        "qualityStart": 60,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": -4,
-            "label": "Too little text",
-            "detail": "Not enough detail to support the claims"
-          },
-          {
-            "points": 3,
-            "label": "Some numbers",
-            "detail": "1 figure cited"
-          }
-        ],
-        "quality": [
-          {
-            "points": -8,
-            "label": "Very thin summary",
-            "detail": "Headline only"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          }
-        ],
-        "wordsAnalyzed": 9
-      },
-      "gradient": [
-        "#14B8A6",
-        "#22D3EE"
-      ],
-      "icon": "globe",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png"
-    },
-    {
-      "id": "s1213165331",
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "blurb": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "journalism",
-      "category": "AI News",
-      "publishedAt": "2026-12-17T17:42:57.000Z",
-      "factualScore": 69,
-      "qualityScore": 61,
-      "overallScore": 66,
-      "factualVerdict": "Mixed",
-      "confidence": "Medium",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Tech journalism",
-        "factualStart": 70,
-        "qualityStart": 66,
-        "factual": [
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          },
-          {
-            "points": 2,
-            "label": "Attributed claims",
-            "detail": "Says who the information comes from"
-          }
-        ],
-        "quality": [
-          {
-            "points": -8,
-            "label": "Very thin summary",
-            "detail": "Only 15 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          }
-        ],
-        "wordsAnalyzed": 26
-      },
-      "gradient": [
-        "#14B8A6",
-        "#22D3EE"
-      ],
-      "icon": "chip",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024"
-    },
-    {
-      "id": "s698536702",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "blurb": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving…",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "sourceName": "NVIDIA Blog",
-      "sourceType": "official",
-      "category": "AI News",
-      "publishedAt": "2026-12-17T17:00:35.000Z",
-      "factualScore": 66,
-      "qualityScore": 76,
-      "overallScore": 70,
-      "factualVerdict": "Mixed",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Lab / company announcement",
-        "factualStart": 74,
-        "qualityStart": 68,
-        "factual": [
-          {
-            "points": -5,
-            "label": "Self-promotion",
-            "detail": "A company describing its own product; claims aren't independently checked"
-          },
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          }
-        ],
-        "quality": [
-          {
-            "points": 4,
-            "label": "Specific",
-            "detail": "Names people, products and figures"
-          },
-          {
-            "points": 3,
-            "label": "Solid summary",
-            "detail": "54 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": -2,
-            "label": "Dense prose",
-            "detail": "Reading ease 18 — heavy jargon"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "89% unique words"
-          },
-          {
-            "points": -2,
-            "label": "Cut-off text",
-            "detail": "Source summary is truncated"
-          }
-        ],
-        "wordsAnalyzed": 67
-      },
-      "gradient": [
-        "#14B8A6",
-        "#22D3EE"
-      ],
-      "icon": "globe",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png"
-    },
-    {
-      "id": "s75590829",
-      "title": "Global post-election report",
-      "blurb": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "url": "https://openai.com/index/global-post-election-report",
-      "sourceName": "OpenAI",
-      "sourceType": "official",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "factualScore": 66,
-      "qualityScore": 65,
-      "overallScore": 66,
-      "factualVerdict": "Mixed",
-      "confidence": "Medium",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Lab / company announcement",
-        "factualStart": 74,
-        "qualityStart": 68,
-        "factual": [
-          {
-            "points": -5,
-            "label": "Self-promotion",
-            "detail": "A company describing its own product; claims aren't independently checked"
-          },
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          }
-        ],
-        "quality": [
-          {
-            "points": -4,
-            "label": "Vague headline",
-            "detail": "Too short to say what happened"
-          },
-          {
-            "points": 4,
-            "label": "Easy to read",
-            "detail": "Reading ease 52"
-          },
-          {
-            "points": -3,
-            "label": "Brief summary",
-            "detail": "Only 23 words"
-          }
-        ],
-        "wordsAnalyzed": 26
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "brain",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&amp;h=900&amp;fit=fill"
-    },
-    {
-      "id": "s965049978",
-      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-      "blurb": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "journalism",
-      "category": "Industry & Business",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "factualScore": 78,
-      "qualityScore": 70,
-      "overallScore": 75,
-      "factualVerdict": "Mostly factual",
-      "confidence": "Medium",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Tech journalism",
-        "factualStart": 70,
-        "qualityStart": 66,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "5 figures or measurements cited"
-          },
-          {
-            "points": 2,
-            "label": "Attributed claims",
-            "detail": "Says who the information comes from"
-          }
-        ],
-        "quality": [
-          {
-            "points": 4,
-            "label": "Easy to read",
-            "detail": "Reading ease 63"
-          },
-          {
-            "points": -3,
-            "label": "Brief summary",
-            "detail": "Only 26 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          }
-        ],
-        "wordsAnalyzed": 43
-      },
-      "gradient": [
-        "#0EA5E9",
-        "#A855F7"
-      ],
-      "icon": "rocket",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675"
-    },
-    {
-      "id": "s1309493891",
-      "title": "treysarkar/AISOME-FIRE-2026: Evaluation Dataset used for Artificial Intelligence on Social Media (AISOME) track at FIRE 2026",
-      "blurb": "Evaluation Dataset used for Artificial Intelligence on Social Media (AISOME) track at FIRE 2026",
-      "url": "https://github.com/treysarkar/AISOME-FIRE-2026",
-      "sourceName": "GitHub Trending",
-      "sourceType": "opensource",
-      "category": "Industry & Business",
-      "publishedAt": "2026-12-17T16:37:20.000Z",
-      "factualScore": 79,
-      "qualityScore": 56,
-      "overallScore": 70,
-      "factualVerdict": "Mostly factual",
-      "confidence": "Medium",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Open-source project",
-        "factualStart": 72,
-        "qualityStart": 60,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 4,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          },
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          }
-        ],
-        "quality": [
-          {
-            "points": -8,
-            "label": "Very thin summary",
-            "detail": "Only 14 words"
-          },
-          {
-            "points": 4,
-            "label": "Specific",
-            "detail": "Names people, products and figures"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": -3,
-            "label": "Shouty formatting",
-            "detail": "All-caps words or excess punctuation"
-          }
-        ],
-        "wordsAnalyzed": 30
-      },
-      "gradient": [
-        "#0EA5E9",
-        "#A855F7"
-      ],
-      "icon": "rocket",
-      "image": "https://avatars.githubusercontent.com/u/114014605?v=4"
-    },
-    {
-      "id": "s979089541",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "blurb": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "journalism",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-12-17T15:21:16.000Z",
-      "factualScore": 67,
-      "qualityScore": 67,
-      "overallScore": 67,
-      "factualVerdict": "Mixed",
-      "confidence": "Medium",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Tech journalism",
-        "factualStart": 70,
-        "qualityStart": 66,
-        "factual": [
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          }
-        ],
-        "quality": [
-          {
-            "points": 4,
-            "label": "Easy to read",
-            "detail": "Reading ease 53"
-          },
-          {
-            "points": -3,
-            "label": "Brief summary",
-            "detail": "Only 21 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": -3,
-            "label": "Vague",
-            "detail": "Few names, products or figures"
-          }
-        ],
-        "wordsAnalyzed": 32
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "shield",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1609818039.jpg?resize=1200,814"
-    },
-    {
-      "id": "s689872603",
-      "title": "reisenx/2110477-AI-FINAL-PROJECT: 2110477 ARTIFICIAL INTELLIGENCE II Course Final Project in Chulalongkorn University (2023)",
-      "blurb": "2110477 ARTIFICIAL INTELLIGENCE II Course Final Project in Chulalongkorn University (2023)",
-      "url": "https://github.com/reisenx/2110477-AI-FINAL-PROJECT",
-      "sourceName": "GitHub Trending",
-      "sourceType": "opensource",
-      "category": "AI News",
-      "publishedAt": "2026-12-17T15:18:29.000Z",
-      "factualScore": 80,
-      "qualityScore": 56,
-      "overallScore": 70,
-      "factualVerdict": "Mostly factual",
-      "confidence": "Low",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Open-source project",
-        "factualStart": 72,
-        "qualityStart": 60,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "3 figures or measurements cited"
-          },
-          {
-            "points": -4,
-            "label": "Too little text",
-            "detail": "Not enough detail to support the claims"
-          }
-        ],
-        "quality": [
-          {
-            "points": -8,
-            "label": "Very thin summary",
-            "detail": "Only 11 words"
-          },
-          {
-            "points": 4,
-            "label": "Specific",
-            "detail": "Names people, products and figures"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": -3,
-            "label": "Shouty formatting",
-            "detail": "All-caps words or excess punctuation"
-          }
-        ],
-        "wordsAnalyzed": 24
-      },
-      "gradient": [
-        "#14B8A6",
-        "#22D3EE"
-      ],
-      "icon": "globe",
-      "image": "https://avatars.githubusercontent.com/u/56445756?v=4"
-    },
-    {
-      "id": "s409972069",
-      "title": "Vire-ndra09/SMART-AI-PARKING: Smart AI Parking System uses Artificial Intelligence and Computer Vision to detect vacant and occupied parking slots in real time. It helps drivers find available spaces quickly, reduces traffic congestion, saves time and fuel, and improves parking space management through smart and automated slot allocation.",
-      "blurb": "Smart AI Parking System uses Artificial Intelligence and Computer Vision to detect vacant and occupied parking slots in real time. It helps drivers find available spaces quickly, reduces traffic congestion, saves time and fuel, and improves parking space management through smart and automated slot allocation.",
-      "url": "https://github.com/Vire-ndra09/SMART-AI-PARKING",
-      "sourceName": "GitHub Trending",
-      "sourceType": "opensource",
-      "category": "AI News",
-      "publishedAt": "2026-12-17T15:16:28.000Z",
-      "factualScore": 75,
-      "qualityScore": 67,
-      "overallScore": 72,
-      "factualVerdict": "Mostly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Open-source project",
-        "factualStart": 72,
-        "qualityStart": 60,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Primary source",
-            "detail": "Comes straight from the people who did the work"
-          },
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          }
-        ],
-        "quality": [
-          {
-            "points": 4,
-            "label": "Specific",
-            "detail": "Names people, products and figures"
-          },
-          {
-            "points": 3,
-            "label": "Solid summary",
-            "detail": "45 words"
-          },
-          {
-            "points": -3,
-            "label": "Overlong headline",
-            "detail": "47 words"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "84% unique words"
-          },
-          {
-            "points": 1,
-            "label": "Readable",
-            "detail": "Reading ease 34"
-          }
-        ],
-        "wordsAnalyzed": 92
-      },
-      "gradient": [
-        "#14B8A6",
-        "#22D3EE"
-      ],
-      "icon": "eye",
-      "image": "https://avatars.githubusercontent.com/u/221391268?v=4"
-    },
-    {
-      "id": "s1376280948",
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "blurb": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "journalism",
-      "category": "AI News",
-      "publishedAt": "2026-12-17T14:30:22.000Z",
-      "factualScore": 67,
-      "qualityScore": 65,
-      "overallScore": 66,
-      "factualVerdict": "Mixed",
-      "confidence": "Medium",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Tech journalism",
-        "factualStart": 70,
-        "qualityStart": 66,
-        "factual": [
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          }
-        ],
-        "quality": [
-          {
-            "points": -5,
-            "label": "Very hard to read",
-            "detail": "Reading ease 11"
-          },
-          {
-            "points": 4,
-            "label": "Specific",
-            "detail": "Names people, products and figures"
-          },
-          {
-            "points": -3,
-            "label": "Brief summary",
-            "detail": "Only 29 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          }
-        ],
-        "wordsAnalyzed": 42
-      },
-      "gradient": [
-        "#14B8A6",
-        "#22D3EE"
-      ],
-      "icon": "globe",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick.png?resize=1200,790"
-    },
-    {
-      "id": "s996204580",
-      "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
-      "blurb": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task. TL;DR Size: 321B total parameters, 8 of 288 experts active per token, 1M-token context. […] The post Perplexity Releases…",
-      "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
-      "sourceName": "MarkTechPost",
-      "sourceType": "journalism",
-      "category": "AI News",
-      "publishedAt": "2026-12-17T14:14:33.000Z",
-      "factualScore": 80,
-      "qualityScore": 82,
-      "overallScore": 81,
-      "factualVerdict": "Mostly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Tech journalism",
-        "factualStart": 70,
-        "qualityStart": 66,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "10 figures or measurements cited"
-          },
-          {
-            "points": 2,
-            "label": "Checkable artifact",
-            "detail": "Points to code, weights, a paper or data you can inspect"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": 4,
-            "label": "Easy to read",
-            "detail": "Reading ease 64"
-          },
-          {
-            "points": 4,
-            "label": "Specific",
-            "detail": "Names people, products and figures"
-          },
-          {
-            "points": 3,
-            "label": "Solid summary",
-            "detail": "72 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "79% unique words"
-          }
-        ],
-        "wordsAnalyzed": 82
-      },
-      "gradient": [
-        "#14B8A6",
-        "#22D3EE"
-      ],
-      "icon": "document",
-      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-6-scaled.png"
-    },
-    {
-      "id": "s659524017",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "blurb": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "sourceName": "MIT Technology Review",
-      "sourceType": "journalism",
-      "category": "AI News",
-      "publishedAt": "2026-12-17T09:40:09.000Z",
-      "factualScore": 73,
-      "qualityScore": 78,
-      "overallScore": 75,
-      "factualVerdict": "Mostly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Tech journalism",
-        "factualStart": 70,
-        "qualityStart": 66,
-        "factual": [
-          {
-            "points": 3,
-            "label": "Some numbers",
-            "detail": "1 figure cited"
-          }
-        ],
-        "quality": [
-          {
-            "points": 4,
-            "label": "Easy to read",
-            "detail": "Reading ease 57"
-          },
-          {
-            "points": 3,
-            "label": "Solid summary",
-            "detail": "55 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "84% unique words"
-          }
-        ],
-        "wordsAnalyzed": 65
-      },
-      "gradient": [
-        "#14B8A6",
-        "#22D3EE"
-      ],
-      "icon": "globe",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600"
-    },
-    {
-      "id": "s405759457",
-      "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
-      "blurb": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31. The post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support appeared first on MarkTechPost .",
-      "url": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
-      "sourceName": "MarkTechPost",
-      "sourceType": "journalism",
-      "category": "AI News",
-      "publishedAt": "2026-12-17T09:25:17.000Z",
-      "factualScore": 78,
-      "qualityScore": 82,
-      "overallScore": 80,
-      "factualVerdict": "Mostly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Tech journalism",
-        "factualStart": 70,
-        "qualityStart": 66,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "9 figures or measurements cited"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": 4,
-            "label": "Easy to read",
-            "detail": "Reading ease 63"
-          },
-          {
-            "points": 4,
-            "label": "Specific",
-            "detail": "Names people, products and figures"
-          },
-          {
-            "points": 3,
-            "label": "Solid summary",
-            "detail": "50 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "80% unique words"
-          }
-        ],
-        "wordsAnalyzed": 60
-      },
-      "gradient": [
-        "#14B8A6",
-        "#22D3EE"
-      ],
-      "icon": "globe",
-      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-1-3-scaled.png"
-    },
-    {
-      "id": "s1079731477",
-      "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
-      "blurb": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens. The post Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection appeared first on MarkTechPost .",
-      "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
-      "sourceName": "MarkTechPost",
-      "sourceType": "journalism",
-      "category": "Research Papers",
-      "publishedAt": "2026-12-17T05:25:14.000Z",
-      "factualScore": 80,
-      "qualityScore": 79,
-      "overallScore": 80,
-      "factualVerdict": "Mostly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Tech journalism",
-        "factualStart": 70,
-        "qualityStart": 66,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "7 figures or measurements cited"
-          },
-          {
-            "points": 2,
-            "label": "Measured results",
-            "detail": "Refers to benchmarks, datasets or evaluations"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": 4,
-            "label": "Specific",
-            "detail": "Names people, products and figures"
-          },
-          {
-            "points": 3,
-            "label": "Solid summary",
-            "detail": "53 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "81% unique words"
-          },
-          {
-            "points": 1,
-            "label": "Readable",
-            "detail": "Reading ease 45"
-          }
-        ],
-        "wordsAnalyzed": 65
-      },
-      "gradient": [
-        "#6366F1",
-        "#14B8A6"
-      ],
-      "icon": "document",
-      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-5-scaled.png"
-    },
-    {
-      "id": "s340107237",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "blurb": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "journalism",
-      "category": "AI News",
-      "publishedAt": "2026-12-17T04:53:24.000Z",
-      "factualScore": 67,
-      "qualityScore": 70,
-      "overallScore": 68,
-      "factualVerdict": "Mixed",
-      "confidence": "Medium",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Tech journalism",
-        "factualStart": 70,
-        "qualityStart": 66,
-        "factual": [
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          }
-        ],
-        "quality": [
-          {
-            "points": 4,
-            "label": "Easy to read",
-            "detail": "Reading ease 51"
-          },
-          {
-            "points": -3,
-            "label": "Brief summary",
-            "detail": "Only 20 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          }
-        ],
-        "wordsAnalyzed": 29
-      },
-      "gradient": [
-        "#14B8A6",
-        "#22D3EE"
-      ],
-      "icon": "globe",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/yerzat_dulat-Higghsfiled-CTO-cofounder-.webp?w=1200"
-    },
-    {
-      "id": "s588452710",
-      "title": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
-      "blurb": "We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights. The post Best AI Decision Models in 2026: 10 Models Ranked and Compared appeared first on MarkTechPost .",
-      "url": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
-      "sourceName": "MarkTechPost",
-      "sourceType": "journalism",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-12-17T02:26:09.000Z",
-      "factualScore": 78,
-      "qualityScore": 82,
-      "overallScore": 80,
-      "factualVerdict": "Mostly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Tech journalism",
-        "factualStart": 70,
-        "qualityStart": 66,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "7 figures or measurements cited"
-          },
-          {
-            "points": 2,
-            "label": "Checkable artifact",
-            "detail": "Points to code, weights, a paper or data you can inspect"
-          }
-        ],
-        "quality": [
-          {
-            "points": 4,
-            "label": "Easy to read",
-            "detail": "Reading ease 74"
-          },
-          {
-            "points": 4,
-            "label": "Specific",
-            "detail": "Names people, products and figures"
-          },
-          {
-            "points": 3,
-            "label": "Solid summary",
-            "detail": "53 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "74% unique words"
-          }
-        ],
-        "wordsAnalyzed": 64
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "brain",
-      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/How-an-AI-decision-model-works.png"
-    },
-    {
-      "id": "s2041730316",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "blurb": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "journalism",
-      "category": "AI News",
-      "publishedAt": "2026-12-17T01:09:22.000Z",
-      "factualScore": 67,
-      "qualityScore": 70,
-      "overallScore": 68,
-      "factualVerdict": "Mixed",
-      "confidence": "Medium",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Tech journalism",
-        "factualStart": 70,
-        "qualityStart": 66,
-        "factual": [
-          {
-            "points": -3,
-            "label": "No figures",
-            "detail": "No numbers or measurements to check"
-          }
-        ],
-        "quality": [
-          {
-            "points": 4,
-            "label": "Easy to read",
-            "detail": "Reading ease 53"
-          },
-          {
-            "points": -3,
-            "label": "Brief summary",
-            "detail": "Only 21 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          }
-        ],
-        "wordsAnalyzed": 35
-      },
-      "gradient": [
-        "#14B8A6",
-        "#22D3EE"
-      ],
-      "icon": "globe",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
-    },
-    {
-      "id": "s640429392",
-      "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
-      "blurb": "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output. The post Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA appeared first on MarkTechPost .",
-      "url": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
-      "sourceName": "MarkTechPost",
-      "sourceType": "journalism",
-      "category": "LLMs & Chatbots",
-      "publishedAt": "2026-12-17T01:08:19.000Z",
-      "factualScore": 78,
-      "qualityScore": 79,
-      "overallScore": 78,
-      "factualVerdict": "Mostly factual",
-      "confidence": "High",
-      "scoring": {
-        "version": 3,
-        "sourceLabel": "Tech journalism",
-        "factualStart": 70,
-        "qualityStart": 66,
-        "factual": [
-          {
-            "points": 6,
-            "label": "Hard numbers",
-            "detail": "8 figures or measurements cited"
-          },
-          {
-            "points": 2,
-            "label": "Concrete event",
-            "detail": "Reports something that happened (a release, deal, filing)"
-          }
-        ],
-        "quality": [
-          {
-            "points": 4,
-            "label": "Specific",
-            "detail": "Names people, products and figures"
-          },
-          {
-            "points": 3,
-            "label": "Solid summary",
-            "detail": "53 words"
-          },
-          {
-            "points": 3,
-            "label": "Clear headline",
-            "detail": "Well-sized and descriptive"
-          },
-          {
-            "points": 2,
-            "label": "Varied wording",
-            "detail": "75% unique words"
-          },
-          {
-            "points": 1,
-            "label": "Readable",
-            "detail": "Reading ease 42"
-          }
-        ],
-        "wordsAnalyzed": 65
-      },
-      "gradient": [
-        "#7C3AED",
-        "#22D3EE"
-      ],
-      "icon": "chip",
       "image": null
     }
   ]
