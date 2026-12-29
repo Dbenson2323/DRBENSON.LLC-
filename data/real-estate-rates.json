@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:49:45.455Z",
+  "generatedAt": "2026-12-29T23:20:20.534Z",
   "rates": {
     "fedFundsRate": {
       "date": "2026-11-01",
@@ -8,7 +8,7 @@
       "source": "https://fred.stlouisfed.org/series/FEDFUNDS"
     },
     "treasury10Y": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "value": 5.04,
       "label": "10-Year Treasury Constant Maturity Rate",
       "source": "https://fred.stlouisfed.org/series/DGS10"
