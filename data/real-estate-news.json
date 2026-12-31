@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T05:50:13.911Z",
+  "generatedAt": "2026-12-31T14:12:22.042Z",
   "news": [
     {
       "market": "chicago",
@@ -1907,33 +1907,6 @@
       "url": "https://rebusinessonline.com/newmark-arranges-101m-loan-for-refinancing-of-downtown-miami-office-tower/",
       "sourceName": "REBusinessOnline",
       "publishedAt": "2026-11-16T14:37:20.000Z"
-    },
-    {
-      "market": "miami",
-      "assetClass": "general",
-      "title": "Marcus & Millichap Brokers $8.9M Sale of Retail Strip Center in Eustis, Florida",
-      "blurb": "EUSTIS, FLA. —Marcus & Millichap has negotiated the sale of Lake Hills Plaza, a 93,703-square-foot retail strip center located in Eustis, about 35 miles northwest of Orlando. The undisclosed buyer purchased the center for $8.9 million in a bank-owned REO transaction. Drew Kristol and Kirk Olson of Marcus & Millichap…",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": "$8.9M",
-        "amountValue": 8900000,
-        "pricePerUnit": "$95 / SF",
-        "size": "93,703 SF",
-        "parties": [
-          {
-            "role": "Broker",
-            "name": "Marcus & Millichap"
-          },
-          {
-            "role": "Seller",
-            "name": "firm"
-          }
-        ]
-      },
-      "url": "https://rebusinessonline.com/marcus-millichap-brokers-8-9m-sale-of-retail-strip-center-in-eustis-florida/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-11-16T14:00:00.000Z"
     }
   ]
 }
