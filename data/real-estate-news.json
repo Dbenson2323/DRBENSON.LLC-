@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:12:22.042Z",
+  "generatedAt": "2026-12-31T23:21:07.556Z",
   "news": [
     {
       "market": "chicago",
@@ -1830,83 +1830,6 @@
       "url": "https://rebusinessonline.com/rockefeller-group-summit-capital-dispose-of-250-unit-high-rise-apartment-complex-in-denver/",
       "sourceName": "REBusinessOnline",
       "publishedAt": "2026-11-17T14:58:13.000Z"
-    },
-    {
-      "market": "sanfrancisco",
-      "assetClass": "office",
-      "title": "Joint Venture Buys Google-Occupied, 49,560 SF Office Building in Downtown San Francisco",
-      "blurb": "SAN FRANCISCO — A joint venture between affiliates of 1754 Properties and Vander Capital Partners has acquired 40 Jessie Street, an office building in downtown San Francisco. Terms of the transaction were not released. Google fully occupies the 49,560-square-foot building. Google and its predecessor affiliate has…",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": null,
-        "amountValue": null,
-        "pricePerUnit": null,
-        "size": "49,560 SF",
-        "parties": [
-          {
-            "role": "Buyer",
-            "name": "Joint Venture"
-          }
-        ]
-      },
-      "url": "https://rebusinessonline.com/joint-venture-buys-google-occupied-49560-sf-office-building-in-downtown-san-francisco/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-11-16T15:19:09.000Z"
-    },
-    {
-      "market": "chicago",
-      "assetClass": "multifamily",
-      "title": "Newmark Brokers Sale of 226-Unit Ashford at Geneva Apartments in Metro Chicago",
-      "blurb": "GENEVA, ILL. — Newmark has arranged the sale of Ashford at Geneva, a 226-unit multifamily property in Geneva. Susan Lawson, Liz Gagliardi and Chuck Johanns of Newmark represented the seller, an investment entity controlled by Oak Residential Partners. The buyer was an affiliate of Equus Capital Partners Ltd. The…",
-      "deal": {
-        "version": 2,
-        "type": "Sale",
-        "amount": null,
-        "amountValue": null,
-        "pricePerUnit": null,
-        "size": "226 units",
-        "parties": [
-          {
-            "role": "Broker",
-            "name": "Newmark"
-          },
-          {
-            "role": "Seller",
-            "name": "Oak Residential Partners"
-          }
-        ]
-      },
-      "url": "https://rebusinessonline.com/newmark-brokers-sale-of-226-unit-ashford-at-geneva-apartments-in-metro-chicago/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-11-16T14:58:48.000Z"
-    },
-    {
-      "market": "miami",
-      "assetClass": "office",
-      "title": "Newmark Arranges $101M Loan for Refinancing of Downtown Miami Office Tower",
-      "blurb": "MIAMI — Newmark has arranged a $101 million loan for the refinancing of 100 Biscayne Boulevard, a 317,000-square-foot office tower located in downtown Miami. Jordan Roeschlaub, Nick Scribani, Adam Spies and Josh King of Newmark secured the loan through Derby Lane Partners and Axonic Capital on behalf of the owner,…",
-      "deal": {
-        "version": 2,
-        "type": "Refinancing",
-        "amount": "$101M",
-        "amountValue": 101000000,
-        "pricePerUnit": "$319 / SF",
-        "size": "317,000 SF",
-        "parties": [
-          {
-            "role": "Broker",
-            "name": "Newmark"
-          },
-          {
-            "role": "Owner",
-            "name": "RFR"
-          }
-        ]
-      },
-      "url": "https://rebusinessonline.com/newmark-arranges-101m-loan-for-refinancing-of-downtown-miami-office-tower/",
-      "sourceName": "REBusinessOnline",
-      "publishedAt": "2026-11-16T14:37:20.000Z"
     }
   ]
 }
